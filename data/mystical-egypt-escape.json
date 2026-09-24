@@ -1,0 +1,70 @@
+{
+  "slug": "mystical-egypt-escape",
+  "description": "Experience the magic of Egypt with RL Tours & Travels. Begin in Cairo with a Nile dinner cruise, the Pyramids, Sphinx, Egyptian Museum, and a day trip to Alexandria. Fly to Sharm El Sheikh for desert jeep safaris, the Colored Canyon, snorkeling at the Blue Hole, and adventures in Dahab. Relax by pristine beaches, enjoy a glass boat ride, and try parasailing over the Red Sea before returning to Cairo.",
+  "highlights": [
+    "* Cairo: Pyramids, Sphinx, Egyptian Museum, Khan El Khalili Bazaar, Nile Dinner Cruise.",
+    "* Alexandria: Catacombs, Roman Theater, Pompey’s Pillar, Qaitbay Citadel (outside view).",
+    "* Sharm El Sheikh: Farsha Café sunset, Colored Canyon jeep safari, Blue Hole snorkeling, Dahab tour.",
+    "* Adventure Add-ons: Camel ride, quad biking, glass boat ride, parasailing."
+  ],
+  "variants": [
+    {
+      "name": "6 nights / 7 days",
+      "days": 7,
+      "nights": 6,
+      "itinerary": [
+        {
+          "title": "DAY 01: ARRIVAL IN CAIRO",
+          "description": "Arrive at Cairo Airport. \nTransfer to hotel and check-in. \nDinner cruise on the Nile with a belly dance show. (Dinner) \nOvernight stay at hotel in Cairo."
+        },
+        {
+          "title": "DAY 2 – CAIRO",
+          "description": "Breakfast at the hotel. \nVisit the Pyramids. \nVisit the Sphinx. \nTour the Egyptian Museum. \nExplore Khan El Khalil Bazaar. \nOvernight stay at hotel in Cairo."
+        },
+        {
+          "title": "DAY 03: CAIRO- ALEXANDRIA DAY TRIP",
+          "description": "Early morning after breakfast at 07:00 am. \nTransfer by A/C vehicle on private basis to Alexandria (Cairo/Alexandria 225 K.M around 02:30 h.) \nFull day visits of Catacomb, Roman Theater, Pompeys’ Pillar, view of Citadel of Qait bay from outside. \nAfter visits transfer back to Cairo. (at around 06:00 pm) \nCheck-in your hotel and overnight at hotel Cairo"
+        },
+        {
+          "title": "DAY 4 – CAIRO TO SHARM EL SHEIKH",
+          "description": "Breakfast at the hotel. \nTransfer to Cairo Airport for the flight to Sharm El Sheikh. \nArrive in Sharm El Sheikh and check-in at the hotel. \nFree time to relax or explore. \nIn the evening, visit Farsha Cafe for a unique dining experience with stunning views. \nOvernight stay at hotel in Sharm El Sheikh. (Dinner at hotel is included)"
+        },
+        {
+          "title": "DAY 05: SHARM EL SHEIKH: COLORED CANYON, BLUE HOLE & DAHAB TOUR",
+          "description": "Jeep Safari & Canyon Exploration: Ride through the desert in an air-conditioned jeep and explore the stunning Colored Canyon (Salama Canyon). \nBlue Hole Snorkeling: Enjoy snorkeling at the famous Blue Hole (snorkeling equipment can be rented or purchased on-site). \nCamel Ride & Quad Adventure: Experience a camel ride and an optional quad ride along the sea. \nDahab City Visit: Explore Dahab city and enjoy shopping"
+        },
+        {
+          "title": "DAY 6 – SHARM EL SHEIKH+ TRANSFER TO CAIRO",
+          "description": "Enjoy a delicious breakfast at the hotel. \nIn the Moring, relax by the pristine beaches and take in the serene coastal views. \nExperience an exciting glass boat ride followed by an exhilarating parasailing adventure. \nTransfer to Airport to catch your flight back to Cairo"
+        },
+        {
+          "title": "DAY 07: DEPARTURE TO INDIA",
+          "description": "After breakfast, Check out from the hotel and transfer to Cairo international airport for departure."
+        }
+      ],
+      "inclusions": [
+        "International Airfare",
+        "02 Night’s accommodation in Sharm El Sheikh",
+        "Meal plan on Breakfast basis",
+        "Dinner on mentioned days",
+        "All transfers in A/C vehicles",
+        "Tours and Transfers As itinerary",
+        "Lunch & Dinner only on mentioned days",
+        "Internal Flight tickets",
+        "Applicable all the taxes",
+        "Visa"
+      ],
+      "exclusions": [
+        "Personal expenses",
+        "Travel insurance",
+        "Extra Meals that are not mentioned above",
+        "Any other expense not mentioned in the inclusions"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/mystical-egypt-escape.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a056182f76dbeac98d9318",
+  "checkedOn": "2026-09-09"
+}

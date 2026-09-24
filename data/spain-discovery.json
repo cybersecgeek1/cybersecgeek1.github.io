@@ -1,0 +1,82 @@
+{
+  "slug": "spain-discovery",
+  "description": "Barcelona – Marvel at Gaudí’s Sagrada Familia, Park Güell, and stroll the lively Las Ramblas. Ibiza – Unwind on golden beaches, watch magical sunsets at Café del Mar, and dance the night away at world-famous clubs and yacht parties. Madrid – Walk down Gran Vía, experience an authentic Flamenco show, visit the Prado Museum and Royal Palace, and explore the historic cities of Ávila & Segovia.",
+  "highlights": [
+    "* Explore Las Ramblas & city vibes.",
+    "* Guided tour of Gaudí highlights – Sagrada Familia, Park Güell, Casa Batlló & Casa Milà.",
+    "* Beach leisure & nightlife.",
+    "* Ibiza Yacht Party with live DJs, unlimited drinks & after-party entry.",
+    "* Sunset at Café del Mar / Old Town stroll.",
+    "* Gran Vía walk & Flamenco night with Tapas.",
+    "* Prado Museum & Royal Palace guided tour.",
+    "* Visit to Retiro Park & Crystal Palace.",
+    "* Full-day excursion to Ávila & Segovia.",
+    "* Shopping & leisure time in Madrid."
+  ],
+  "variants": [
+    {
+      "name": "7 nights / 8 days",
+      "days": 8,
+      "nights": 7,
+      "itinerary": [
+        {
+          "title": "DAY 01: ARRIVAL TO BARCELONA",
+          "description": "Welcome to city of Barcelona – a vibrant blend of art, culture, and energy. Upon arrival, Transfer to your hotel and check in. The rest of the day is yours to explore at your own pace. Take a leisurely stroll down Las Rambla, sip on sangria at a cozy plaza, or simply unwind and soak in the charm of this cosmopolitan gem. (By Self)"
+        },
+        {
+          "title": "DAY 02: GAUDÍ AND MODERNISME",
+          "description": "Sagrada Familia: Antoni Gaudí's masterpiece, an iconic basilica that has been under construction since1882. Book tickets in advance. \nPark Güell: A public park designed by Gaudí, featuring colorful mosaics and unique architecturalelements. Enjoy panoramic views of the city. \nCasa Batlló and Casa Milà (La Pedrera): Both are stunning examples of Gaudí's work located on Passeigde Gràcia. Casa Batlló is known for its skeletal facade, while Casa Milà has an undulating stone exteriorand a rooftop with distinctive chimneys. (FROM OUTSIDE) – Subject to Availability \nOvernight Stay at Barcelona"
+        },
+        {
+          "title": "DAY 03: BARCELONA & FLY TO IBIZA",
+          "description": "After breakfast, checkout from the hotel and proceed towards Barcelona airport for your flight to Ibiza. Today you continue on your trip to Ibiza. On arrival to Ibiza a representative will meet you at the airport. Head to the coast and set yourself up at one of the many beaches on the island - Ibiza has 80 (yes, 80!) to choose from (swimsuit optional). Spend the evening at leisure and enjoy the day. Afterwards, it's time to have some fun - island style! Ibiza didn't earn the title of 'world's party capital' for nothing. With seven major clubs hosting world famous DJs, there is plenty to do in terms of nightlife and entertainment. So go on and party till the sun comes up"
+        },
+        {
+          "title": "DAY 04: YATCH PARTY IBIZA",
+          "description": "After breakfast, enjoy the day at leisure. Relax on the beach, explore the local markets, stroll through Ibiza’s charming Old Town. Evening at leisure. Experience Ibiza legendary boat party, the ultimate way to enjoy the White Island. Dance on deck for three unforgettable hours with up to 300 guests, sip champagne, and groove to live DJ beats as you sail along the stunning coastline. The fun doesn’t stop there—your ticket includes an exclusive after- party at Bora Bora Ibiza and free entry to another iconic club. \nLive DJs and Spanish dancers onboard \nUnlimited drinks and tasty food included \nSwim stop in crystal-clear Mediterranean waters \nIbiza’s biggest champagne shower experience"
+        },
+        {
+          "title": "DAY 05: TRANSFER TO MADRID",
+          "description": "After breakfast, checkout from the hotel and proceed towards Madrid Flight. Upon arrival check in Hotel- Later, stroll down Gran Vía, known for its theaters and shopping, explore and shop, visit the nearby café and shops, walk over to plaza mayor, the grand square bustling with shops and eateries. Later in the evening around 5pm dive straight into Spanish culture with an unforgettable Flamenco night at Torres Bermejas, a venue famed for its Alhambra-inspired interiors and top-tier flamenco performances. Enjoy passionate music, powerful dance, and a vibrant atmosphere—all paired with a delicious Tapas Menu featuring Spanish omelet, gazpacho, Iberian ham, paella, cheesecake, and more"
+        },
+        {
+          "title": "DAY 06: ART AND ROYALTY",
+          "description": "Prado Museum: One of the most important art museums in the world, housing masterpieces by Goya, Velázquez, and El Greco. Allow several hours for your visit. Royal Palace: The official residence of the Spanish royal family, with opulent rooms and stunning architecture. Visit the Almudena Cathedral next door. Retiro Park: A large and beautiful park ideal for relaxing. Visit the Crystal Palace, an elegant glasspavilion, and take a boat ride on the park's lake. Evening Stroll: Walk through the park and enjoy the serene atmosphere. Overnight Stay at Madrid."
+        },
+        {
+          "title": "DAY 07: AVILA & SEGOVIA DAY TOUR FROM MADRID",
+          "description": "Avila and Segovia are two of Spain’s oldest cities, dating back to the 11th century and 700 BC respectively. Explore them both in depth on a full-day guided tour from Madrid in which will tell you about the various religious and cultural influences on each. Marvel at impressive Roman, Medieval, Moorish and gothic architecture and the regal interiors of Catholic cathedrals and ornate castles"
+        },
+        {
+          "title": "DAY 08: DEPARTURE TO INDIA",
+          "description": "Packed Breakfast at Hotel. Check out and proceed to MADRID Airport for your departure flight. Tour Ends"
+        }
+      ],
+      "inclusions": [
+        "Accommodation for 07 nights at 4-star hotels in the specified locations",
+        "Meals on Breakfast",
+        "All the Tours and Transfers as per the Itinerary",
+        "All tips, road tolls, and taxes at the destination included",
+        "All the tours would be conducted on SIC basis (Seat in Coach)",
+        "Airport Transfers would be private basis",
+        "International Air Tickets",
+        "Internal Train Tickets",
+        "Applicable GST",
+        "Schengen visa"
+      ],
+      "exclusions": [
+        "TCS (5%)",
+        "City Tax payable at the time of check-out",
+        "Lunch + Dinner",
+        "Meals, Tips, Laundry, telephone, optional excursions and other items of a personal nature.",
+        "Cost of foreign exchange for personal use",
+        "Any items or services not specified in the itinerary 'PACKAGE INCLUDES' head."
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/spain-discovery.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a426e92f76dbeac98d98a5",
+  "checkedOn": "2026-09-09"
+}

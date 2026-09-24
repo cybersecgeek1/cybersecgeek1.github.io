@@ -1,0 +1,76 @@
+{
+  "slug": "best-of-uttarakhand",
+  "description": "Discover Uttarakhand in 7 days – Nainital’s lakes, Jim Corbett safaris, Mussoorie’s views, and Dehradun’s attractions with RL Tours and Travels",
+  "highlights": [
+    "* Arrival in Nainital – Evening market stroll, Mall Road, Tibetan Market.",
+    "* Nainital Sightseeing & Transfer to Jim Corbett – Bhimtal, Sattal, Naukuchiatal, Hanuman Garhi.",
+    "* Jim Corbett Safari – Morning and afternoon jeep safaris in different zones.",
+    "* Jim Corbett to Mussoorie – Visit Kempty Falls, Gun Hill, Lal Tibba, Mall Road, Camel’s Back Road.",
+    "* Mussoorie to Dehradun – Robber’s Cave, Sahastradhara, Mindrolling Monastery, Malsi Deer Park.",
+    "* Dehradun to Delhi – Travel day.",
+    "* Departure – Flight back with memories."
+  ],
+  "variants": [
+    {
+      "name": "6 nights / 7 days",
+      "days": 7,
+      "nights": 6,
+      "itinerary": [
+        {
+          "title": "DAY 01: NAINITAL",
+          "description": "Pick up from Delhi and Move to Nainital, Check in to Nainital hotel by evening 7:30-8:30. LATER Tibbatiyan Market , Mall road etc.) , back to hotel by evening 7:30 PM , Dinner at hotel."
+        },
+        {
+          "title": "DAY 02: NAINITAL – JIM CORBETT",
+          "description": "Wake up in morning , Breakfast a t hotel and check out from Nainital , half day sightseeing of Nainital (Bhimtal , Sattal , Naukuchiatal , Hanuman garhi etc.) move to Corbett. Upon reaching the national park today, check-in the resort and make way to your room to relax and freshen up. The resorts here in Corbett are very well maintained and comfortable. Post lunch, you can go a safari or a stay for swimming and indulge in playing different indoor and outdoor games. And as you near the end of the day, enjoy a lovely dinner and get back to your room for a comfortable overnight stay."
+        },
+        {
+          "title": "DAY 03: JIM CORBETT",
+          "description": "Wake up early in the morning and get ready for the morning safari at 05:45 am. You will be picked up from your resort at 05:00 am for the Jeep safari in the Corbett Tiger Reserve. After returning from the morning safari, take your breakfast at the resort and take a rest. After the Lunch, get ready for the afternoon safari at 03:00 pm in the different zone. Enjoy the evening at the resort and then have your dinner at night. Stay Overnight at the resort."
+        },
+        {
+          "title": "DAY 04: JIM CORBETT - MUSSOORIE",
+          "description": "Checkout from the hotel and breakfast at hotel , move to Mussoorie , check in to mussoorie and move for day sightseeing mussoorie (Mussoorie lake, camels back road , Lal tibba scenic point , Gunhill Road , the Mall road , Copany garden, Adventure Park mussoorie , Kempty fall etc .) Back to hotel 7:30PM , Dinner at hotel by 8:30PM"
+        },
+        {
+          "title": "DAY 05: MUSSOORIE - DEHRADUN",
+          "description": "Wake up in morning , Breakfast and check out from Mussoorie , move to Deharadun , enjoy sightseeing of Deharadun (Robber's Cave. 3.4. 7 kms. from city center. Sahastradhara, Mindrolling Monastery, Har ki Dun, Fun Valley, Malsi Deer Park), check in to Dehradun hotel by evening 7:00 , Dinner at hotel by 8:30PM."
+        },
+        {
+          "title": "DAY 06: DEHRADUN - DELHI",
+          "description": "Wake up in morning, breakfast at hotel , check out from the hotel depart to Delhi. And as you near the end of the day, enjoy a lovely dinner and get back to your room for a comfortable overnight stay."
+        },
+        {
+          "title": "DAY 07: DEPARTURE",
+          "description": "After breakfast enjoy the day and later drop to the airport with memories back to Bangalore."
+        }
+      ],
+      "inclusions": [
+        "Hotel Doon Castle Deharadun / Similar (1N)",
+        "Hotel Gajraj Trail Resort Corbett / Similar (2N)",
+        "Hotel Shiva Continental Mussoorie / Similar (1N)",
+        "City centre Hotel in Nainital (1N)",
+        "City centre Hotel in Delhi (1N)",
+        "CP Basis - Breakfast",
+        "Toll parking driver allowance for all trips.",
+        "Flight tickets",
+        "GST"
+      ],
+      "exclusions": [
+        "Inner wildlife permit.",
+        "Lunch & Dinner",
+        "Guides services",
+        "All entrances fees to monuments",
+        "Personal nature expenses like telephone / laundry bills etc",
+        "Airports tax and travel insurance etc.",
+        "Services not specified above",
+        "Jeep Safari in Jim Corbett"
+      ]
+    }
+  ],
+  "itineraryFile": null,
+  "itineraryFormat": null,
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "689dbde02f76dbeac98d9023",
+  "checkedOn": "2026-09-09"
+}

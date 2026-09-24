@@ -1,0 +1,73 @@
+{
+  "slug": "lakshadweep-lagoon-getaway",
+  "description": "Discover Lakshadweep in 6 days – Agatti sightseeing, water sports, Bangaram & Thinnakara island trips, Kalpitti turtle watch, and serene beaches with RL Tours and Travels",
+  "highlights": [
+    "* Arrival & Agatti Sightseeing – Public Library, museum, beaches, desalination plant, lagoon sunset point.",
+    "* South Beach Water Sports – Swimming, snorkeling, kayaking, scuba diving, glass-bottom boat rides.",
+    "* Bangaram & Thinnakara Island Tour – Sandy beaches, turtle swimming, snorkeling.",
+    "* Lagoon Activities & Kalpitti Island Visit – Glass-bottom boating, turtle watch, swimming.",
+    "* Leisure Beach Day – Barefoot walks, market visit, swimming in the lagoon.",
+    "* Departure from Agatti – Return to Kochi with island memories"
+  ],
+  "variants": [
+    {
+      "name": "5 nights / 6 days",
+      "days": 6,
+      "nights": 5,
+      "itinerary": [
+        {
+          "title": "DAY 1 - ARRIVAL AGATTI ISLAND",
+          "description": "On arrival at Agatti airport, our representative will receive and escort you to the Hotel. After the lunch proceed for Agatti island sightseeing which include – Public Library, anthropological museum, South beach, Eastern jetty (ship embarkation and disembarkation point), NIOT sea water desalination Plant, Lagoon beach a sunset point, relax in the creamy sand for a couple of hours and back to Hotel around 7:00 pm, dinner will be serve at 8:30 pm. Overnight stay at Agatti ."
+        },
+        {
+          "title": "DAY 2 - AGATTI – SOUTH BEACH FOR WATER SPORTS ACTIVITIES",
+          "description": "Morning after breakfast proceed to South Beach, nonstop water sports available at the beach, like swimming, snorkeling, kayaking, well equipped SCUBA diving center working at beach which offers Snorkeling, Kayaking, Diving, Glass bottom boat ride on payment. Guidance of well experienced diving instructor you can enjoy the underwater beauty. Lunch will be served at the beach on request. After 4 PM back to Hotel / and relax Hotel/ round, relax in room, dinner will be served at 8:30. Overnight stay at Agatti."
+        },
+        {
+          "title": "DAY 3 - AGATTI – BANGARAM THINAKARA ISLAND DAY TRIP BY PRIVATE BOAT SUBJECT TO THE CLIMATE CONDITIONS AND THE DECISION OF UTL ADMINISTRATION FROM TIME TO TIME",
+          "description": "Early morning after breakfast proceeds to Bangaram group of islands beautiful uninhabited island , Bangaram, Tinnakara island , in a single atoll, lying in the northern side of Agatti. Tour by a private boat from Agatti 45 minutes Journey. Trip provides beautiful sandy beaches and swimming with turtles, snorkeling in blue shallow water. After Bangaram sightseeing, boat moves to Thinnakara island , after 5 pm boat moves to Agatti Hotel, relax in room, dinner will be served at 8:30 pm. Please note movement of the boat to Thinnakara depends on high tide and low tide of sea level Overnight stay at Agatti."
+        },
+        {
+          "title": "DAY 4 - ACTIVITIES IN SHALLOW LAGOON",
+          "description": "After Morning breakfast, enjoy the Glass bottom boating in the lagoon for 1 hour, nonstop water sports available at the beach, like swimming, snorkelling, kayaking up to 12 PM . Lunch will be served at 1 PM. After 4:30 pm proceed to Kalpitti island , a small islet in the southern tip of Agatti , which offer swimming and turtle watch, The journey by a small boat in shallow water, sightseeing in the island by walk, after sightseeing Kalpitti island return to Agatti around 6:30 pm. overnight stay at Agatti ."
+        },
+        {
+          "title": "DAY 5 ENJOY THE SANDY BEACH BAREFOOT WALK",
+          "description": "On the fifth day you are absolutely free , you can go around the beach side and enjoy the calm gentle breeze, or enjoy swimming in the shallow lagoon or you can go to the market to collect the local products"
+        },
+        {
+          "title": "DAY 6 - DEPARTURE FROM AGATTI TO BLR",
+          "description": "This is the final day at Agatti. Morning after breakfast proceeds for finishing departure formalities and proceed to Airport, for return journey to BLR by Air India."
+        }
+      ],
+      "inclusions": [
+        "Entry permit and Heritage Fee",
+        "Welcome drink",
+        "Pickup & drop at airport Agatti",
+        "A/C Accommodation",
+        "Breakfast, Lunch & Dinner.",
+        "Agatti sight-seeing",
+        "Our personal assistance",
+        "All permit formalities and taxes",
+        "Water sports like kayaking/snorkeling are inclusive",
+        "Return airport – hotel – airport transfers by Private basis",
+        "All transfers and sightseeing by exclusive Private basis",
+        "Bangaram Thinnakara trip",
+        "GST"
+      ],
+      "exclusions": [
+        "Personal Expenses",
+        "Any other expenses not mentioned under the Inclusions",
+        "Camera/video entrance fees",
+        "Water sports",
+        "Onwards & return vehicle charges to water sports point and back to Hotel",
+        "Any expenses caused by factors beyond our control like flight cancellation."
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/lakshadweep-lagoon-getaway.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "689db21e2f76dbeac98d8fd2",
+  "checkedOn": "2026-09-09"
+}

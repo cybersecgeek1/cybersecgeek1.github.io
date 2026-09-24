@@ -1,0 +1,71 @@
+{
+  "slug": "sacred-himalaya",
+  "description": "Join the 7-day Do Dham Yatra with RL Tours and Travels – from Haridwar’s Ganga Aarti to Kedarnath darshan, Badrinath rituals, and spiritual sights in Rishikesh and Rudraprayag",
+  "highlights": [
+    "* Arrival in Haridwar – Evening Ganga Aarti at Har-ki-Pauri.",
+    "* Drive to Guptkashi – Scenic route along the Mandakini River, visit Ardh Narishwar Temple.",
+    "* Kedarnath Darshan by Helicopter – Same-day return to Guptkashi.",
+    "* Drive to Badrinath – Evening darshan and Aarti, visit Tapt Kund.",
+    "* Badrinath Sightseeing & Rudraprayag – Mana, Vyas Gufa, Bhim Pul, Saraswati River.",
+    "* Rishikesh & Haridwar – Ram Jhula, Laxman Jhula, spiritual sightseeing.",
+    "* Departure from Dehradun – End of Yatra."
+  ],
+  "variants": [
+    {
+      "name": "6 nights / 7 days",
+      "days": 7,
+      "nights": 6,
+      "itinerary": [
+        {
+          "title": "DAY01: DEHRADUN AIRPORT -HARIDWAR",
+          "description": "Arrival Dehradun Airport, Meet & Assist further drive to Haridwar. \nCheck in to Hotel and Later visit Har-ki-Pauri for Ganga Aarti. The 'Aarti' worship of the Ganga after sunset and the floating 'dia' (lamp) is a moving ritual. \nBack to your hotel and Overnight stay at Hotel"
+        },
+        {
+          "title": "DAY 02: HARIDWAR – GUPTKASHI",
+          "description": "After breakfast, check – out form the hotel & get driven to Guptkashi via Moolgarh & Lambgoan. \nEnroute you can see the beautiful river Mandakini at Tilwara. The Mandakini River comes from Kedarnath, drive alongside the river to reach Guptakashi. \nOn arrival check in at the Hotel, evening visit Ardh Narishwar Temple. \nOvernight stay at the Hotel."
+        },
+        {
+          "title": "DAY 03: GUPTKASHI / PHATA – KEDARNATH- PHATA (BY HELICOPTER)",
+          "description": "Morning after breakfast departure for Kedarnath Dham by Helicopter. \nAfter Kedarnath Darshan same day return to Guptkashi by Helicopter. \nOvernight stay at Guptkashi."
+        },
+        {
+          "title": "DAY 04: GUPTKASHI – BADRINATH",
+          "description": "Morning after breakfast, drive to Badrinath. \nCheck in to the hotel arrival in Badrinath. \nPilgrims after having a bath in the Taptkund have the Darshan of Badrivishal & Aarti in evening. \nBrahamakapal is significant for Pinddan Shraddh of ancestors (Pitrus) -There is other interesting sightseeing spot like Mana, Vyas Gufa, Maatamoorti, Charanpaduka, Bhimkund and the “Mukh” of the Saraswati River. Just within the three kms of Badrinathjee. \nOvernight stay at Badrinath."
+        },
+        {
+          "title": "Morning after breakfast, drive to Badrinath. \nCheck in to the hotel arrival in Badrinath. \nPilgrims after having a bath in the Taptkund have the Darshan of Badrivishal & Aarti in evening. \nBrahamakapal is significant for Pinddan Shraddh of ancestors (Pitrus) -There is other interesting sightseeing spot like Mana, Vyas Gufa, Maatamoorti, Charanpaduka, Bhimkund and the “Mukh” of the Saraswati River. Just within the three kms of Badrinathjee. \nOvernight stay at Badrinath.",
+          "description": "Early morning, pilgrims after having a bath in the Taptkund have the Darshan of Badrivishal Brahamakapal is significant for Pinddan Shraddh of ancestors (Pitrus). There are other interesting sightseeing spot like Mana, Vyas Gufa, Maatamoorti, Charanpaduka, Bhimkund and the “Mukh” of the Saraswati River. Just within the three kms of Badrinathjee. \nLater drive back to Rudraprayag via Joshimath. \nCheck in Hotel and Overnight stay."
+        },
+        {
+          "title": "DAY 06: RUDRAPRAYAG – RISHIKESH - HARIDWAR",
+          "description": "Drive to Rishikesh, the 'place of sages' is a celebrated spiritual town on the bank of Ganga and is surrounded by Shivalik range of the Himalayas on three sides. It is said that when Raibhya Rishi did hard penances, God appeared by the name of \" Hrishikesh \" and this area hence firth came to be known as Rishikesh. \nOn reaching Rishikesh you'll do the Rishikesh sightseeing visit Ram Jhula and Laxman Jhula. \nDrive to Haridwar and Check in to Hotel \nOvernight stay at Hotel"
+        },
+        {
+          "title": "DAY 07: HARIDWAR – DEHRADUN AIRPORT",
+          "description": "Early Morning, Proceed for Ganga Bathing at Haridwar and come back to hotel \nCheck out and proceed to Dehradun Airport \nTour Ends."
+        }
+      ],
+      "inclusions": [
+        "01 Night Accommodation with Breakfast in Haridwar",
+        "02 Night Accommodation with Breakfast in Guptkashi",
+        "01 Night Accommodation with Breakfast in Badarinath",
+        "01 Night Accommodation with Breakfast in Rudraprayag",
+        "Vehicle for 07 Days",
+        "All the Tours and Transfers as per the Itinerary",
+        "Sightseeing as per the Itinerary",
+        "Return Flight Fares inclusive of Taxes"
+      ],
+      "exclusions": [
+        "Any other expenses other than mentioned in the inclusions",
+        "Lunch",
+        "Entrance Fees are not included",
+        "GST"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/sacred-himalaya.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "689dc14b2f76dbeac98d9046",
+  "checkedOn": "2026-09-09"
+}

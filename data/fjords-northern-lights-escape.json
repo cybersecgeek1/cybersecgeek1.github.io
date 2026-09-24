@@ -1,0 +1,103 @@
+{
+  "slug": "fjords-northern-lights-escape",
+  "description": "Experience 12 days of Nordic charm with RL Tours and Travels – Helsinki, Northern Lights in Rovaniemi, Stockholm, Bergen’s fjords, Oslo’s history, and Copenhagen with Lund & Malmo",
+  "highlights": [
+    "Activities"
+  ],
+  "variants": [
+    {
+      "name": "11 nights / 12 days",
+      "days": 12,
+      "nights": 11,
+      "itinerary": [
+        {
+          "title": "DAY 01: HELSINKI",
+          "description": "On arrival, our RL Representative will meet and welcome you outside the airport. Later we proceed to the hotel and check-in."
+        },
+        {
+          "title": "DAY 02: HELSINKI – ROVANIEMI",
+          "description": "After breakfast, transfer to Rovaniemi, also known as Santa Claus's Village. Upon arrival, proceed to the hotel and check in. Enjoy a free day at leisure, and later in the evening, embark on an aurora chase."
+        },
+        {
+          "title": "DAY 03: ROVANIEMI",
+          "description": "After breakfast at the hotel, proceed to a reindeer farm, where you can interact with these majestic animals. Continue your adventure with a visit to the husky park, where you'll meet friendly huskies and perhaps even enjoy a sled ride (Subject to availability). Afterwards, proceed to Santa Claus's Village, where you can explore the festive atmosphere, meet Santa himself, and shop for unique souvenirs. Return to the hotel for an overnightstay."
+        },
+        {
+          "title": "DAY 04: FLY HELSINKI + CITY TOUR + OVERNIGHT CRUISE",
+          "description": "City orientation tour includes Modern Finlandia Hall, City Hall, Parliament House, the Presidential Palace, the monumental railroad station, the great Lutheran Cathedral, Olympic Stadium and Sibelius monument, a visit to the Unique Church in the Rock and Market Square - which is bustling with activities with vendors selling fresh food and souvenirs. Collect you bags and transfer to Cruise terminal."
+        },
+        {
+          "title": "DAY 05: STOCKHOLM",
+          "description": "On arrival enjoy city tour which includes Magnificent Town Hall, Royal Palace. Visit Sky View – on top of the Globe at Globe Arena for a panoramic view of Stockholm city. Stroll around the Waterfront area. Later visit the Ice Bar."
+        },
+        {
+          "title": "DAY 06: STOCKHOLM TO BERGEN + BERGEN CITY TOUR",
+          "description": "After Breakfast, Check out from hotel and transfer to Bergen. Check-in to the hotel and later explore the Bergen city while proceeding for a guided city tour of Bergen: See the Hanseatic wharf Bryggen with its pastel – colored woodenhouses, winding cobblestone streets and old Bergen. Next, we take a ride on the Funicular train, to the top of the mountain Floyen for an aerial view of Bergen."
+        },
+        {
+          "title": "DAY 07: NORWAY IN A NUTSHELL TOUR BERGEN TO BERGEN",
+          "description": "Travel on one of Norway’s most popular trips “Norway in a nutshell‟. A combination of spectacular train rides and impressive trips by boat and bus Norway in a nutshell‟: Today, Board our train to Myrdal, change to the Flam railway line, for a scenic travel to Flam. We wander around the idyllic countryside, before embarking on a boat ride through the Aurlandsfjord into the Naeroyfjord, one of the narrowest fjords in Europe, surrounded by mountains of up to 1800 meters. On arrival at scenic Gudvangen, we board the coach and travel through the impressive Norwegian landscape to Bergen."
+        },
+        {
+          "title": "DAY 08: BERGEN TO OSLO",
+          "description": "After Breakfast, check out from hotel and experience the magical journey from Bergen to Oslo (Meadow of the gods). Oslo, Norway's dynamic capital, is a city where contemporary architecture coexists with Viking roots, offering a unique blend of history and modernity."
+        },
+        {
+          "title": "DAY 09: OSLO CITY TOUR",
+          "description": "Add some excitement to your Oslo sightseeing with this city exploration game. Using role play and by solving challenges, you will learn about the history of Oslo as you know more about the city as well as some of their monuments such as Nobel Peace Center (closed on Mondays), Oslo City Hall, King Haakon Statue, The Royal Palace, University of Oslo, Faculty of Law, The Norwegian Parliament, Oslo Cathedral (Oslo Domkirke), Norway Resistance Museum, Akershus Castle and Fortress (Akershus Slott og Festning)."
+        },
+        {
+          "title": "DAY 10: OSLO TO COPENHAGEN",
+          "description": "Fly to Copenhagen. Guided city tour of Copenhagen –We will visit the famous Tivoli Gardens. Here, you will have an opportunity to enjoy the various rides on your own. Later, enjoy a cruise on Grand Canal. Overnight in Copenhagen."
+        },
+        {
+          "title": "DAY 11: LUND AND MALMÖ 2-COUNTRY TOUR FROM COPENHAGEN",
+          "description": "After Breakfast, we begin our journey to Lund and Malmo"
+        },
+        {
+          "title": "DAY 12: DEPARTURE TO INDIA",
+          "description": "After breakfast, transfer from the hotel to the airport and board your flight to India, carrying with you the wonderful memories of your Scandinavia and Iceland trip with R L Tours and Travels."
+        }
+      ],
+      "inclusions": [
+        "Sightseeing and transfers as per the itinerary.",
+        "11 Nights’ accommodation in 4-star hotels",
+        "11 Continental Buffet Breakfast + 11 Dinners",
+        "Air ticket and airport tax from Hyderabad and Return",
+        "Schengen Visa charges",
+        "International Flight Tickets",
+        "Domestic Flights",
+        "Sky View at Globe Arena from where you will get a panoramic view of Stockholm city.",
+        "Stroll around the Waterfront area, Stockholm.",
+        "Orientationtour of the Wharf - a UNESCO World Heritage Site.",
+        "Sogne Fjord - the biggest Fjord.",
+        "Fjord cruise from Gudvangen to Flam",
+        "Alpine train from Flam to Myrdal.",
+        "The beautiful and picturesque Tivoli Garden",
+        "Visa",
+        "Domestic Flight Tickets",
+        "Applicable all the Taxes",
+        "Services of English-speaking Guide",
+        "Sightseeing only in GROUP with all entrances",
+        "Insurance",
+        "Indian Government GST of 5.00%"
+      ],
+      "exclusions": [
+        "Indian Government TCS of 5.00%",
+        "Lunch",
+        "If you want balcony in cruise than cost will be high",
+        "Any other services not mentioned under inclusions",
+        "Optional & Add-On tours unless mentioned otherwise.",
+        "Hotel surcharges (if applicable) during high / festive season to be paid extra per person. Cost of extension of validity or deviation of your stay.",
+        "Porterage at hotels, airports and seaports, tips, laundry, wines, mineral water, telephone charges, all items of personal nature and also food and drinks not forming part of the touring group’s menu.",
+        "Anything not specifically mentioned in ‘What Your Tour Price Includes’ box.",
+        "Tips & Porterage"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/fjords-northern-lights-escape.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "689de2fe2f76dbeac98d9189",
+  "checkedOn": "2026-09-09"
+}

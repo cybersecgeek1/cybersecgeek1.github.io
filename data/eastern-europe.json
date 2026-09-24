@@ -1,0 +1,66 @@
+{
+  "slug": "eastern-europe",
+  "description": "Budapest – Cruise the Danube and explore historic landmarks. Vienna – Witness imperial palaces, Ringstrasse, and the scenic Hallstatt day trip. Prague – Stroll through medieval squares, shop at lively markets, and enjoy a river cruise on the Vltava",
+  "highlights": [
+    "Danube River Evening Cruise , Big Bus Hop-On Hop-Off City Tour, Guided Evening City Tour, Full-Day Excursion to Hallstatt Shopping & leisure in Prague, Prague Hop-On Hop-Off City Tour Vltava River Cruise."
+  ],
+  "variants": [
+    {
+      "name": "6 nights / 7 days",
+      "days": 7,
+      "nights": 6,
+      "itinerary": [
+        {
+          "title": "DAY 01 – BUDAPEST + DANUBE RIVER CRUISE",
+          "description": "Later in the evening, View Budapest’s floodlit landmarks by boat on a Danube River evening cruise. Settle on the glass-enclosed vessel, and admire the cityscapes as you cruise by the UNESCO-listed riverbanks, glass in hand. Admire the Hungarian Parliament and Buda Castle district twinkling with lights, and sail under the illuminated Chain Bridge and other bridges. Overnight stay in Budapest"
+        },
+        {
+          "title": "DAY 02 – BUDAPEST CITY TOUR",
+          "description": "After breakfast at the hotel, explore Budapest at your own pace with the Big Bus Hop-On Hop-Off Sightseeing Tour, featuring stops at major landmarks like Heroes’ Square, Parliament, and Castle Hill. Enjoy informative audio commentary in multiple languages. Red Route covers major landmarks like Parliament, Buda Castle, Gellért Bath, and Heroes’ Square. Green Route focuses on Pest side with stops like Great Market Hall, National Museum, and Basilica. Castle Garden and Great Market Hall are free public attractions"
+        },
+        {
+          "title": "DAY 03 – TRANSFER TO VIENNA",
+          "description": "After Breakfast, Check Out from Hotel and Proceed to Vienna. (4 hours Approx) via Train/Bus. Later Hop on board to join us on our live-guided evening tour! Discover Austria's capital from a whole new perspective, from the famous Ring Street in the city centre, to the Prater, the Danube Canal and the famous Schönbrunn palace. This tour showcases the must-see sights of Vienna, beautifully illuminated as evening approaches"
+        },
+        {
+          "title": "DAY 04 – DAY TRIP TO HALLSTATT",
+          "description": "Discover the charm of Hallstatt on a full-day guided tour from Vienna, offering a perfect blend of history, natural beauty, and cultural experiences. Travel through Austria’s scenic countryside to this UNESCO-listed lakeside village"
+        },
+        {
+          "title": "DAY 05 – TRANSFER TO PRAGUE",
+          "description": "After Breakfast, Check Out from the Hotel and Proceed to Prague through bus/train (approx. 4-5 hours). Later check in to your hotel in the enchanting city of Prague, known for its fairytale architecture, historic charm, and vibrant cultural scene. The rest of the day is free for leisure and shopping in the city's bustling markets and modern malls by your own"
+        },
+        {
+          "title": "DAY 06 – CITY TOUR OF PRAGUE + RIVER CRUISE",
+          "description": "Explore Prague at your own pace with a Hop-On Hop-Off bus tour covering the city’s iconic landmarks, historic districts, and riverfront views. Choose from multiple routes to enjoy Prague's medieval charm, modern culture, and panoramic scenery"
+        },
+        {
+          "title": "DAY 07 – DEPARTURE TO INDIA",
+          "description": "Breakfast at Hotel. Check out and proceed to Airport for your departure flight."
+        }
+      ],
+      "inclusions": [
+        "02 Night Stay in Prague",
+        "02 Night Stay in Budapest",
+        "02 Night Stay in Vienna",
+        "Meals as per breakfast",
+        "All the Tours and Transfers as per the Itinerary on SIC Basis (Seat in Coach)",
+        "Applicable GST",
+        "Travel Insurance",
+        "International Air Tickets"
+      ],
+      "exclusions": [
+        "Meals, Tips, Laundry, telephone, optional excursions and other items of a personal nature.",
+        "Cost of foreign exchange for personal use.",
+        "Any items or services not specified in the itinerary 'PACKAGE INCLUDES' head.",
+        "Schengen Visa",
+        "TCS"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/eastern-europe.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a42a952f76dbeac98d98da",
+  "checkedOn": "2026-09-09"
+}

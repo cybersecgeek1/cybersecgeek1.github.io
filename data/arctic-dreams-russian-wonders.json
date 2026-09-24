@@ -1,0 +1,69 @@
+{
+  "slug": "arctic-dreams-russian-wonders",
+  "description": "Explore the historic charm of Moscow before venturing north to Murmansk, nestled within the Arctic Circle. This tour combines cultural sightseeing with exhilarating Arctic activities like husky sledding, snowmobiling, and multiple chances to witness the spectacular Northern Lights. Immerse yourself in the unique traditions of the Saami people and embrace the serene beauty of Russia’s winter wilderness on this once-in-a-lifetime journey.",
+  "highlights": [
+    "MOSCOW"
+  ],
+  "variants": [
+    {
+      "name": "7 nights / 8 days",
+      "days": 8,
+      "nights": 7,
+      "itinerary": [
+        {
+          "title": "DAY 01: MOSCOW",
+          "description": "Welcome to Moscow - the capital and the largest city of Russia. On arrival, you will be met by your Tour Manager / Local Representative outside the custom area who will welcome you and take you to your hotel for check -in the evening is free at leisure. Dinner at Indian Restaurant."
+        },
+        {
+          "title": "DAY 02: CITY TOUR OF MOSCOW – SPARROW HILL CABLE CAR - METRO TOUR – RUSSIAN CIRCUS",
+          "description": "Today, we proceed for a guided city tour of Moscow: Visit the Red Square, see the St. Basil’s Cathedral, the White House and Christ the Saviour Cathedral. What’s more! Enjoy unique views of the iconic buildings in Moscow from the cable car which connects the two banks of the Moskva-river and has shortly become a new hallmark of the city. Next, we visit the Metro station of Moscow often called 'The People's Palaces', for their elegant designs, lavish and profuse use of marble, mosaics, sculptures and chandeliers. Dinner at Indian Restaurant. Over Night stay in Moscow"
+        },
+        {
+          "title": "DAY 03: FLY TO MURMANSK – NORTHERN LIGHTS TOUR",
+          "description": "Today, take flight to Murmansk, known as the Russian Lapland. On arrival check in to the hotel. Later in the evening proceed to experience the northern lights tour. Dinner at Restaurant (Note: Indian Food will not be available in Murmansk)"
+        },
+        {
+          "title": "DAY 04: VISIT SAAMI VILLAGE – ORIENTATION TOUR OF MURMANSK",
+          "description": "Today, visit the Saami village and experience the popular Saami show. Here you get the opportunity to interact feed the Reindeers and Siberian Huskies. Later, proceed to enjoy Husky Dog Sleigh and Snowmobile Ride in the snow. Then we drive back to Murmansk for an orientation tour with a photo stop at Lenin Ice Breaker Museum. Dinner at Restaurant (Note: Indian Food will not be available in Murmansk) Note: Activities may vary depending on Snow Conditions."
+        },
+        {
+          "title": "DAY 05: FLY TO ST PETERSBURG",
+          "description": "St. Petersburg - Peter and Paul Fortress, Peterhof (Grand Palace &Park), Neva River Cruise, Ballet show, State Hermitage Museum, State Museum St. Isaacs Cathedral, Catherine palace and park. \nFly to St. Petersburg, Check in to hotel and move to explore the city. \ndrive down to Peterhof, an erstwhile residence of the Czars of yore. Visit the Grand Palace and be amazed with its fascinating & elaborate interiors. This world-famous Palace, Fountain and Park ensemble of Peterhof shines forth as a glittering landmark of Russia's aesthetic culture in the 18th and 19th centuries. Its wonderful parks, 176 fountains of various forms, majestic palaces, numerous gilded statues of ancient gods and heroes, paintings and works of art and culture make Peterhof a veritable gem of art, often called the 'Capital of Fountains,' unique in the world. \nLater visit the celebrated Hermitage Museum, one of the most important museums in the world. It houses a fabulous collection of nearly three million works of applied art, archaeological finds, coins, graphic art and paintings in six different buildings. \nDinner at Indian Dinner at Restaurant \nOvernight in St Petersburg"
+        },
+        {
+          "title": "DAY 06: ST. PETERSBURG SIGHTSEEING",
+          "description": "This morning, proceed to see the Peter and Paul fortress. \nEstablished in 1703 by Peter the Great, the Peter and Paul Fortress has held some high-profile criminals in - its prison cells, including 'Crime and Punishment' author Fyodor Dostoevsky and Lenin's right-hand man, Leon Trotsky. The fortress is also home to the famous Cathedral of St Peter and Paul, the city's oldest, dating back to 1712. The cathedral's majestic bell tower and its flying angel figurine exemplify the city's architectural splendor \nLater Procced to Catherine palace and park \nThis afternoon, enjoy a guided panoramic city tour of the cultural capital of Russia. View the dreamy and picturesque River Neva; see the Alexander Nevsky Monastery and Nevsky Prospect lined with the marble palaces of Russian Royalty. Soak in the rich history of St. Petersburg in the Church of the Spilled Blood, the Admiralty, St. Isaac's Cathedral, the Winter Palace and Kazan Cathedral. \nOvernight in St Petersburg"
+        },
+        {
+          "title": "DAY 07: ST. PETERSBURG TO MOSCOW + FREE DAY FOR SHOPPING",
+          "description": "After breakfast check out from St. Petersburg hotel and transfer to Moscow. \nOn arrival, our representative greets you at the 'meeting point' and customs and transfers you comfortably to your hotel (check-in after 1400hrs). \nLater this evening be captivated by the performances at the traditional Russian circus. \nExplore the market in Moscow \nOn arrival, transfer to the hotel through the busy city of Moscow. \nDinner at Indian \nOvernight in Moscow."
+        },
+        {
+          "title": "DAY 08: DEPARTURE TO INDIA",
+          "description": "After Breakfast, Check out from hotel and transfer to Airport. Tour ends with R L TOURS AND TRAVELS."
+        }
+      ],
+      "inclusions": [
+        "7 Night’s Accommodation at 4 * Hotels",
+        "Daily Breakfast (except day 1) Lunches and Dinner on Mentioned days",
+        "Transfers from/to the airport / Railway Station",
+        "Sightseeing as per Itinerary",
+        "Internals flights",
+        "One liter water bottle Per day per Person",
+        "International Flight Tickets",
+        "Visa and Insurance",
+        "GST"
+      ],
+      "exclusions": [
+        "Personal Expenses",
+        "TCS",
+        "Any other expenses not mentioned under the Inclusions"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/arctic-dreams-russian-wonders.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "689b1b8d2f76dbeac98d8a81",
+  "checkedOn": "2026-09-09"
+}

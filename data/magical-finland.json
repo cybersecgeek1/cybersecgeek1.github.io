@@ -1,0 +1,73 @@
+{
+  "slug": "magical-finland",
+  "description": "Helsinki – Discover landmarks with a hop-on hop-off tour and enjoy a day cruise to medieval Tallinn. Rovaniemi – Hunt for the Northern Lights, visit a reindeer farm, husky park, and Santa Claus Village. Optional Adventure – Try traditional ice fishing in Lapland’s wilderness",
+  "highlights": [
+    "* Aurora Chase (Northern Lights Hunt) – Rovaniemi",
+    "* Visit to Santa Claus Village",
+    "* Reindeer Farm Experience",
+    "* Husky Park Visit (sled ride subject to availability)",
+    "* Optional Ice Fishing with campfire snacks",
+    "* Helsinki Hop-On Hop-Off City Tour",
+    "* Rock Church, Helsinki Art Museum & Architecture Museum entries",
+    "* Tallinn Day Cruise & Guided Tour"
+  ],
+  "variants": [
+    {
+      "name": "6 nights / 7 days",
+      "days": 7,
+      "nights": 6,
+      "itinerary": [
+        {
+          "title": "DAY 01: HELSINKI",
+          "description": "On arrival, our R L Representative will meet and welcome you outside the airport. Later we proceed to the hotel and check-in. Evening at leisure."
+        },
+        {
+          "title": "DAY 02: HELSINKI – ROVANIEMI (Winter Wonderland)",
+          "description": "After breakfast, transfer to Rovaniemi, also known as Santa Claus's Village. Upon arrival, proceed to the hotel and check in. Enjoy a free day at leisure, and later in the evening, embark on an aurora chase (Northern light hunt tour on SIC BASIS)"
+        },
+        {
+          "title": "DAY 03: ROVANIEMI",
+          "description": "After breakfast at the hotel, proceed to a Santa’s Claus village, where we will visit reindeer farm, you can interact with these majestic animals. Continue your adventure with a visit to the husky park, where you'll meet friendly huskies and perhaps even enjoy a sled ride ( Subject to available). Afterwards, proceed to Santa Claus's Village- meet Santa himself, and shop for unique souvenirs, also explore the festive atmosphere. Return to the hotel for an overnight stay"
+        },
+        {
+          "title": "DAY 04: ICE FISHING (OPTIONAL) + TRANSFER TO HELSINKI",
+          "description": "We offer personalized service, attention to detail, and a promise of safe, secure, and memorable trips. Our experienced and professional team is dedicated to making every journey smooth, comfortable, and truly enjoyable."
+        },
+        {
+          "title": "DAY 05: HELSINKI",
+          "description": "Explore Helsinki at your own pace with a Hop-On Hop-Off bus tour, offering unlimited rides and over 20 convenient stops, including Senate Square, the Rock Church, and Market Square. Enjoy informative audio commentary as you travel, with the freedom to create your own flexible sightseeing itinerary"
+        },
+        {
+          "title": "DAY 06: FULL DAY CRUISE-HELSINKI",
+          "description": "Make the most of your Helsinki trip with a day tour to Tallinn, including round-trip cruise transfers and hotel pickup. Explore the highlights of Tallinn’s medieval Old Town on a guided walking tour, with free time to enjoy lunch or shop at your own pace"
+        },
+        {
+          "title": "DAY 07: DEPARTURE.",
+          "description": "After breakfast, prepare for check-out from the hotel; you will then be picked up and transferred directly to the airport for your departure. END of tour Program."
+        }
+      ],
+      "inclusions": [
+        "Meals on breakfast.",
+        "All the Tours and Transfers as per the Itinerary",
+        "Sightseeings and entrance as per itinerary",
+        "Applicable GST",
+        "Insurance",
+        "International flights",
+        "Domestic flights"
+      ],
+      "exclusions": [
+        "Meals, Tips, Laundry, telephone, optional excursions and other items of a personal nature",
+        "Schengen visa",
+        "Cost of foreign exchange for personal use",
+        "Any items or services not specified in the itinerary 'PACKAGE INCLUDES' head",
+        "TCS",
+        "City taxes (payable directly at the hotel)"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/magical-finland.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a433a22f76dbeac98d9928",
+  "checkedOn": "2026-09-09"
+}

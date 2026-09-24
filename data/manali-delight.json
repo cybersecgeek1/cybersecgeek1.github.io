@@ -1,0 +1,53 @@
+{
+  "slug": "manali-delight",
+  "description": "This Manali tour package is a perfect blend of scenic beauty, adventure, and culture. Starting from bustling city life to the tranquil Himalayan hills, this trip takes you through key attractions like the Solang Valley, Rohtang Pass (subject to weather), Hadimba Devi Temple, Vashisht Hot Springs, and Mall Road shopping. Whether it’s paragliding, snow play, or soaking in nature’s peace — this package offers something for everyone. Ideal for families, honeymooners, and friends looking to escape the everyday chaos and embrace mountain serenity.",
+  "highlights": [
+    "Activities"
+  ],
+  "variants": [
+    {
+      "name": "3 nights / 4 days",
+      "days": 4,
+      "nights": 3,
+      "itinerary": [
+        {
+          "title": "DAY 01: CHANDIGARH TO MANALI",
+          "description": "On arrival at Chandigarh Airport and Meet Our Representative Then drive to Manali \nOn arrival Check in Manali Hotel. \nOvernight Stay at Hotel."
+        },
+        {
+          "title": "DAY 02 MANALI (FULL DAY TRIP TO SOLANG VALLEY)",
+          "description": "After Breakfast Full Day Excursion visiting Solang Valley and Enjoy Snow Activities on Direct Payment - (tourist spot in Himalaya having snow all 12 months) is the most visited tourist spot. \nBack to Hotel. \nOvernight stay at hotel."
+        },
+        {
+          "title": "DAY 03: MANALI LOCAL SIGHTSEEING",
+          "description": "After breakfast enjoy local sightseeing of Manali includes: Hadimba Devi Temple, Club House, Shiv temple, Buddhist Monastery, Van Vihar, Mall Road. Evening back to Manali hotel \nDinner & Overnight stay at hotel."
+        },
+        {
+          "title": "DAY 04: MANALI – CHANDIGARH",
+          "description": "After breakfast check out from hotel, Drive to Chandigarh. \nLater Board the flight to Bangalore"
+        }
+      ],
+      "inclusions": [
+        "3 Night Accommodation",
+        "MAP (Breakfast and Dinner)",
+        "All Transportation and Sightseeing on Private Basis",
+        "AC Not applicable in Hilly areas",
+        "All sightseeing covered as per the itinerary.",
+        "Round Trip Flight Fares are included"
+      ],
+      "exclusions": [
+        "Lunch in not included",
+        "All optional items",
+        "Any Monument Entrance or any activity Fee",
+        "Expenses of personal nature like drinks, personal insurance, tips and telephone calls.",
+        "Any additional expenses due to unforeseen problems like natural disaster, war or strikes, cancellation or misconnection of flight or last-minute change of timings etc.",
+        "Any other service, which has not been specified as \"included\"."
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/manali-delight.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "689b333b2f76dbeac98d8cfd",
+  "checkedOn": "2026-09-09"
+}

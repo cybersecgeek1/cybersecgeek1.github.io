@@ -1,0 +1,81 @@
+{
+  "slug": "italy-highlights",
+  "description": "Rome – Walk through the Colosseum, Vatican Museums, Sistine Chapel & St. Peter’s Basilica. Naples – Explore the Amalfi Coast with Sorrento, Positano, Amalfi, and enjoy leisure or pizza-making. Florence – Experience Tuscany with Cinque Terre & Pisa, and shop the city’s boutiques before returning to Rome",
+  "highlights": [
+    "Colosseum, Roman Forum & Palatine Hill, Vatican Museums, Sistine Chapel & St. Peter’s Basilica, Full-day Amalfi Coast Tour (Sorrento, Positano, Amalfi), Leisure day in Naples, Day Trip – Cinque Terre & Pisa, Shopping & leisure in Rome"
+  ],
+  "variants": [
+    {
+      "name": "9 nights / 10 days",
+      "days": 10,
+      "nights": 9,
+      "itinerary": [
+        {
+          "title": "DAY 01: ARRIVAL IN ROME",
+          "description": "Arrive in Rome, transfer to hotel for check-in. Take some rest and proceed for dinner on your own."
+        },
+        {
+          "title": "DAY 02: DAY OUT IN ROME",
+          "description": "Colosseum: Guided tour of this iconic Roman amphitheater, exploring its history and architecture. (1.5 hours, Entry Included) \nRoman Forum: Stroll through the ruins of Rome's political and social center, guided by expert insights. (45 minutes, Entry Included) \nPalatine Hill: Discover the legendary birthplace of Rome and its ancient ruins on a guided tour. (45 minutes, Entry Included)"
+        },
+        {
+          "title": "DAY 03: VATICAN MUSEUMS, SISTINE CHAPEL & ST PETER’S BASILICA TOUR",
+          "description": "Experience an exclusive tour of the Vatican Museums, Sistine Chapel, and St. Peter’s Basilica, explore the Vatican’s treasures with an expert English-speaking guide. Marvel at the intricate Gallery of Maps, the ornate Gallery of Candelabras, and the serene Pinecone Courtyard featuring Donato Bramante's Pigna statue. Admire the thought-provoking Sphere Within a Sphere by Arnaldo Pomodoro and the breathtaking frescoes in the Sistine Chapel, including Michelangelo's The Creation of Adam and The Last Judgment. Conclude your journey at St. Peter’s Basilica, where masterpieces like Michelangelo’s La Pietà and Bernini’s grand baldachin await. On Wednesdays, when St. Peter’s Basilica is unavailable due to the Papal Audience, enjoy an extended Vatican Museums tour as an alternative"
+        },
+        {
+          "title": "DAY 04: TRANSFER TO NAPLES BY TRAIN",
+          "description": "After Breakfast - Transfer to Naples by Train. \nCheck in at hotel. Day is free to shop and explore. \nReturn on hotel"
+        },
+        {
+          "title": "DAY 05: SORRENTO, POSITANO, AND AMALFI DAY TRIP FROM NAPLES",
+          "description": "Experience the beauty of the Amalfi Coast on a full-day tour of Sorrento, Positano and Amalfi. Wander the narrow streets of the resort towns and marvel at the stunning landscape along the way. \nVisit 3 beautiful towns of the Amalfi Coast and Sorrentine Peninsula \nStroll through the narrow streets of Sorrento \nRelax on the beach in Amalfi \nGo to the stunning town of Positano"
+        },
+        {
+          "title": "DAY 06: LEISURE DAY IN NAPLES",
+          "description": "After breakfast, enjoy a leisure day in Naples. Spend the day at your own pace, exploring the city or relaxing as you wish. Overnight stay in Naples"
+        },
+        {
+          "title": "DAY 07: TRANSFER TO FLORENCE VIA TRAIN",
+          "description": "After breakfast, check out from the hotel and transfer to the train station for your journey to Florence. Enjoy a scenic train ride through the beautiful Italian countryside. Upon arrival in Florence, transfer to your hotel and complete the check-in process. The rest of the day is at leisure—explore the charming streets, visit local cafés, or take a relaxed stroll along the Arno River. You can also explore nearby attractions at your own pace. Overnight stay in Florence"
+        },
+        {
+          "title": "DAY 08: CINQUE TERRE & PISA DAY TRIP",
+          "description": "After breakfast, depart for a full-day excursion to Cinque Terre and Pisa. Travel through the scenic Tuscan countryside by coach and board a train along the Ligurian coastline. Explore the charming villages of Monterosso and Manarola at your own pace, with free time to stroll through colorful streets or relax by the sea. An optional hike is available for those who wish to experience the breathtaking coastal views on foot. Later, visit the iconic Leaning Tower of Pisa and Piazza dei Miracoli before returning to Florence in the evening. Overnight stay in Florence"
+        },
+        {
+          "title": "DAY 09: TRANSFER TO ROME",
+          "description": "After a delightful breakfast at the hotel, check out and proceed to the train station for a scenic high-speed train journey from Florence to Rome. Upon arrival, transfer to your hotel and check in. Spend the rest of the day exploring Rome’s vibrant shopping scene, from the luxury boutiques of Via Condotti to the bustling high-street stores on Via del Corso or the charming local markets for unique souvenirs. In the evening, enjoy a delicious dinner at a local restaurant before returning to the hotel for an overnight stay"
+        },
+        {
+          "title": "DAY 10: DEPARTURE TO INDIA",
+          "description": "After Breakfast, check out from the hotel \nTransfer to the Airport on a private basis \nBoard your international flight to India"
+        }
+      ],
+      "inclusions": [
+        "08 Nights’ Accommodation in 04 STAR with breakfast",
+        "Airport transfers",
+        "International Air Tickets",
+        "Train Tickets",
+        "All other transfer and sightseeing as mentioned in the itinerary on Seat in Coach Basis",
+        "All tours as per itinerary",
+        "Airport Taxes",
+        "Visa Charges",
+        "Govt. Service Tax of 5.00% payable to Govt of India"
+      ],
+      "exclusions": [
+        "Overseas Medical Insurance",
+        "TCS",
+        "Lunches & Dinners",
+        "City Tax payable directly by the clients at the time of check-out",
+        "Meals, Tips, Laundry, telephone, optional excursions and other items of a personal nature",
+        "Cost of foreign exchange for personal use",
+        "Any items or services not specified in the itinerary 'PACKAGE INCLUDES' head"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/italy-highlights.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a42dff2f76dbeac98d98fb",
+  "checkedOn": "2026-09-09"
+}

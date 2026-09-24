@@ -1,0 +1,65 @@
+{
+  "slug": "best-of-almaty",
+  "description": "Explore the beautiful city of Almaty on this 5-day holiday featuring iconic landmarks, the breathtaking Medeu Gorge and Shymbulak Ski Resort, the famous Kok-Tobe Hill, Gorky Central Park, and the lively Zilyoni Bazaar. Enjoy comfortable accommodation, guided sightseeing, Indian meals, shopping opportunities, and stunning mountain landscapes, making this the perfect getaway to Kazakhstan.",
+  "highlights": [
+    "Almaty City Tour",
+    "Panfilov Park",
+    "Republic Square & Independence Monument",
+    "Presidential Park",
+    "Rakhat Chocolate Factory",
+    "Zilyoni Bazaar",
+    "Medeu (Meadow) Gorge",
+    "Shymbulak Ski Resort (Cable Car)",
+    "Gorky Central Park",
+    "Kok-Tobe Hill (Cable Car)",
+    "Mega Mall Shopping"
+  ],
+  "variants": [
+    {
+      "name": "Best of Almaty",
+      "days": 5,
+      "nights": null,
+      "itinerary": [
+        {
+          "title": "DAY 1 - ARRIVAL- ALMATY",
+          "description": "Land at Almaty International Airport Clear Customs, Get your passport stamped collect your luggage. Meet your tour manager in the arrivals area. Transfer in an AC Vehicle to your hotel. Check-in into the hotel. Get Rest at the hotel. 1900 Hrs Proceed for Dinner at Indian Restaurant. Transfer to Hotel. Free time – can explore night Life activities at you own. Overnight at Hotel."
+        },
+        {
+          "title": "DAY 2 - FULL DAY ALMATY CITY TOUR FOLLOWED BY VISIT TO ZILYONI BAZAAR",
+          "description": "Breakfast 0700-1000 Hrs. 10:30 AM Almaty city Tour with Guide. You will know more about history and development of the southern capital of Kazakhstan and see its major attractions: Palace of President, Republic Square and Monument of Independence, and Astana Square, Panfilov Park, Abai Square and Palace of Republic, Presidential Park. Proceed for Lunch at Indian Restaurant. 14:30 PM Continue Almaty City Tour, Rakhat Chocolate Factory shop and Local Market Zilyoni - Bazaar. You can buy Chocolates from Rakhat Chocolate Factory shop; can buy Dry Fruits at cheap rates and some souvenirs from Zilyoni Bazaar. Free time to Relax a bit after a long walk. 1900 Hrs Proceed for Dinner at Indian Restaurant. Transfer Back to Hotel. Free time – can explore night activities at you own. Overnight in hotel."
+        },
+        {
+          "title": "DAY 3 - ALMATY - MEADOWS & SHYMBULAK TOUR",
+          "description": "Breakfast 0700-1000 Hrs. Transfer to excursion at 10:30 Hrs. This tour provides you the best opportunity to see the beautiful mountain surroundings of Almaty city. The first stop of the tour awaits you in the Meadow Gorge, where in the wonderful mountains of Trans-Ili Ala-Tau the largest high mountain skating rink in the world is located as well as the huge dam, protecting the city from destructive mudflows formed on the tops of the western Tien Shan. Next destination is Chimbulak ski resort (Cable Car Fee Included), located at an altitude of 2230 meters above sea level. It is very popular for its mild climate, large quantity of sunny days and snow through the winter and remarkable scenery of mountain ranges. Proceed for Lunch at Indian Restaurant. \nFree time to Look Around!!!! 1900 Hrs Proceed for Dinner at Indian Restaurant. Transfer to Hotel. Free time – can explore night activities at you own. Overnight in hotel."
+        },
+        {
+          "title": "DAY 4 - ALMATY – VISIT TO GORKY PARK (ENTRY ONLY) FOLLOWED BY KOK-TOBE TOUR",
+          "description": "Breakfast 0700-1000 Hrs. Proceed to Gorky Park (Gorky Central Park is a public park located in the heart of Almaty, Kazakhstan. It was founded in 1856 and has since become one of the most popular recreational areas in the city. The park covers an area of over 100 hectares and is named after the famous Russian writer Maxim Gorky. Gorky Park features a variety of attractions and amenities including walking paths, playgrounds, sports fields, cafes, restaurants, and a small lake. Visitors can rent bicycles or rollerblades to explore the park or simply relax on the grassy lawns. In the winter months, the park transforms into a winter wonderland with ice skating rinks and other seasonal activities. Throughout the year, the park hosts various cultural and entertainment events including music concerts, art exhibitions, and outdoor movie screenings. Gorky Park is a great place for families, friends, and couples to spend a leisurely day in a beautiful and peaceful setting.) 1400 Hrs Proceed for Lunch at Indian Restaurant. Proceed towards the tour of Kok-Tobe (Cable Car Fee Included). It is a mountain which is the highest point of Almaty, Kazakhstan's largest city. There is a popular recreation area on top of the mountain. The mountain's height is 1100 meters above sea level. Kok-tobe is one of the main landmarks in the city, and it is popular among visitors and tourists to Almaty. The Kok-Tobe recreational area has a variety of amusement park type attractions and restaurants. The City Terminal is located near Hotel Kazakhstan. Also, there is a 372 meters tall TV Tower at the foot of the mountain. The tower can be seen from most parts of the city. 1900 Hrs Proceed for Dinner at Indian Restaurant. Free time – can explore night Life activities at you own. Overnight at Hotel."
+        },
+        {
+          "title": "DAY 5 - SHOPPING TOUR & GOODBYE ALMATY",
+          "description": "Breakfast 0700-1000 Hrs. Check-Out from Hotel @ 1200 Hrs. 1330 Hrs Proceed for Lunch at Indian Restaurant. Transfer for Mega Mall for Shopping. Drop to Almaty International Airport to board a flight to India."
+        }
+      ],
+      "inclusions": [
+        "Flights (Round Trip Air Fair)",
+        "Accommodation (4star)",
+        "Transport",
+        "Meals (BREAKFAST + LUNCH + DINNER) at Indian Restaurant",
+        "Fully Guided Tour.",
+        "Airport Transfer (Pick-up & Drop)",
+        "Domestic Flights",
+        "All Sightseeing",
+        "GST & TCS"
+      ],
+      "exclusions": [
+        "Anything which is not mentioned in Inclusions"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/best-of-almaty.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "6a48f0013342db41abfe222b",
+  "checkedOn": "2026-09-09"
+}

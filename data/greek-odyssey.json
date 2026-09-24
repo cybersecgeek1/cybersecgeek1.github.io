@@ -1,0 +1,67 @@
+{
+  "slug": "greek-odyssey",
+  "description": "Discover Greece with RL Tours & Travels in 5N/6D. Explore Athens’ historic landmarks, enjoy a luxury island cruise to Agistri, Moni & Aegina, and soak in Santorini’s volcanic beauty, hot springs, and iconic sunsets. A perfect blend of history, relaxation, and island charm with 4★ stays, flights, and guided tours",
+  "highlights": [
+    "* Athens: Acropolis, Parthenon, Temple of Zeus, Syntagma Square, Panathenaic Stadium.",
+    "* Island Cruise: Agistri, Moni, Aegina – with swimming, snorkeling & onboard Greek lunch.",
+    "* Santorini: Ferry ride, Volcano tour, Hot Springs, panoramic sunsets, whitewashed houses.",
+    "* Cultural Touch: Blend of Greek history, mythology & modern Mediterranean charm."
+  ],
+  "variants": [
+    {
+      "name": "5 nights / 6 days",
+      "days": 6,
+      "nights": 5,
+      "itinerary": [
+        {
+          "title": "DAY 01: ARRIVAL ATHENS",
+          "description": "Athens, the capital of Greece, is a city that attacks the senses and stirs the spirit as only the cradle of Western Civilization. The city with the most glorious history in the world, a city worshipped by gods and people, a magical city. \nOn arrival in Athens, R L TOURS representative will be waiting at the airport to take you to hotel. \nCheck in at hotel. Day is free for Leisure. \nOvernight at hotel."
+        },
+        {
+          "title": "DAY 02- DAY CRUISE -3 ISLANDS TO AGISTRI, MONI, AEGINA FROM ATHENS",
+          "description": "Escape the urban energy of Athens for the day and set sail for the Saronic Islands aboard a spacious Greek sailing ship. Find your favorite spot on deck to soak up the Mediterranean sun while island-hopping to Agistri, Moni, and Aegina. Swim and snorkel right off the boat, and indulge in a delicious Greek lunch onboard during this luxury island adventure. \nExperience Greek island life on a sailing day trip from Athens \nCruise across the Saronic Gulf to three islands, with free time at each to explore \nTake advantage of stops to swim, snorkel, and relax on beaches \nEnjoy drinks, snacks, and a generous Greek lunch onboard the motorized sailing ship \nOvernight in Athens"
+        },
+        {
+          "title": "DAY 03: ATHENS – SANTORINI BY FERRY",
+          "description": "Breakfast at Hotel \nCheck out from hotel and proceed to Santorini \nBoard the ferry to Santorini (4 to 5 hours) \nOn arrival, transfer to Hotel in Santorini. \nCheck in at hotel \nRest of the day for leisure – Explore Island your own \nOvernight stay at Hotel, Santorini"
+        },
+        {
+          "title": "DAY 04: FULL DAY VOLCANO TOUR AND HOT SPRINGS FROM SANTORINI",
+          "description": "Breakfast at Hotel \nProceed to Full day Volcano Tour and Hot Springs \nAfter day tour return back to Hotel and Overnight at hotel, Santorini"
+        },
+        {
+          "title": "DAY 05: SANTORINI TO ATHENS - AFTERNOON ATHENS WİTH ACROPOLI",
+          "description": "After Breakfast at Hotel, Transfer to Athens. Later proceed to Acropoli tour \nThis tour gives you an opportunity to observe the striking contrasts that make Athens such a fascinating city. Our expert guide will take you to see the centre of the city including Constitution Square (Syntagma), the House of Parliament, the Memorial to the Unknown Soldier and the NationalLibrary. \nDriving down Herod Atticus Street you will see the Evzones in their picturesque uniform and the presidential Palace. On your way to the Acropolis you will see the Hadrian's Arch, visit the Temple of Olympian Zeus and you will make a short stop at the Panathenaic Stadium where the first Olympic Games of the modern era were held in 1896. \nOn the Acropolis visit the architectural masterpieces of the Golden Age of Athens; the Propylaea, theTemple of Athena Nike, The Erectheion and finally \"the harmony between material and spirit\", the monument that \"puts order in the mind\", the Parthenon Overnight at hotel."
+        },
+        {
+          "title": "DAY 06: RETURN HOME WITH WONDERFUL MEMORIES",
+          "description": "After a buffet breakfast, we check out and drive to airport for your flight back home. We hope you takeback many happy memories of your holiday. We would like you to spare a few minutes of your time to writeand tell us how you enjoyed your holiday and any suggestions you may have."
+        }
+      ],
+      "inclusions": [
+        "02 Night Accommodation in Athens",
+        "02 Night Accommodation in Santorini",
+        "Daily Breakfast",
+        "All Airport Transfer Services as per the itinerary",
+        "All the Tours and Transfers as per the Itinerary on SIC basis (Seat in Coach)",
+        "All entrance fees mentioned in the itinerary",
+        "Transportation in a fully air-conditioned, non-smoking coach",
+        "Insurance",
+        "International Flight Tickets",
+        "GST",
+        "TCS 5%"
+      ],
+      "exclusions": [
+        "Schengen Visa",
+        "Items of a personal nature such as alcoholic drinks, cold drinks, laundry",
+        "Any others expenses which are not mentioned at the included section",
+        "Lunch & Dinner"
+      ]
+    }
+  ],
+  "itineraryFile": null,
+  "itineraryFormat": null,
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a047ae2f76dbeac98d92f0",
+  "checkedOn": "2026-09-09"
+}

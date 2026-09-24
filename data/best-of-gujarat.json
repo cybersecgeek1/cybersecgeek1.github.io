@@ -1,0 +1,61 @@
+{
+  "slug": "best-of-gujarat",
+  "description": "Experience the enchanting Rann Utsav, a cultural festival set in the heart of the white salt desert in Kutch, Gujarat. Organized in the village of Dhordo, this festival brings together traditional music, folk dances, colorful handicrafts, camel rides, and local cuisine under the surreal beauty of the full moon on the white sands. This immersive journey lets you witness the best of Gujarat’s heritage, with visits to local artisan villages, majestic forts, and temples. Stay in well-appointed tents, indulge in adventure activities like paramotoring and ATV rides, and enjoy soulful evenings filled with folk performances. Whether you're watching the sun rise over the salt flats or shopping for intricate Bandhani and Rogan art, Rann Utsav is an unforgettable cultural escape",
+  "highlights": [
+    "Activities"
+  ],
+  "variants": [
+    {
+      "name": "5 nights / 6 days",
+      "days": 6,
+      "nights": 5,
+      "itinerary": [
+        {
+          "title": "DAY 01: VADODARA ARRIVAL",
+          "description": "Arrival at Vadodara, meet our representative. \nTransfer to Unity Area Check inn to Hotel and After refreshment we enjoy full day at Unity Area, first we visit Valley of Flowers, Sardar Sarovar Dam view points and later we visit Viewing Gallery at Statue of Unity and Museum with Video Gallery, and also enjoy Leisure Show. \nOvernight stay in camp at Narmada river front."
+        },
+        {
+          "title": "DAY 02: VADODARA + AHMADABAD CITY TOUR",
+          "description": "After breakfast, checkout from hotel \nTransfer to Ahmedabad, transfer to Gandhi Ashram – Historic residence of Mahatma Gandhi, located on the Sabarmati River. Sidi Saiyyed Mosque – Famous for its intricate stone latticework, especially the iconic tree motif, Adalaj Stepwell. \nAkshardham Temple – A grand temple dedicated to Swaminarayan, showcasing spiritual exhibits and architecture. \nKankaria Lake is second-largest lake in Ahmedabad, Kamla Nehru Zoo - Spread across 380 acres, adjacent to the 600-acre Mir Alam Tank. Houses 100+ species including Indian rhino, Asiatic lion, Bengal tiger, etc. Mir Alam Tank attracts many migratory birds with its unique arched bund. \nManek Chowk – Evening street food heaven in the heart of the old city. \nBack to hotel and overnight stay in Ahmedabad."
+        },
+        {
+          "title": "DAY 03: AHMEDABAD SIGHTSEEING",
+          "description": "After breakfast visit Calico Museum of Textiles – One of India’s finest textile museums. \nAuto World Vintage Car Museum – View a large collection of vintage cars. \nScience City – Interactive science exhibits and a planetarium (great for kids too). \nLaw Garden Night Market – Shop for handicrafts, traditional clothes, and enjoy local snacks. \nIndroda Nature Park (Gandhinagar) – Visit the \"Jurassic Park of India\" with fossils and a zoo. \nHutheesing Jain Temple – Beautiful 19th-century marble temple. \nBack to hotel and overnight stay in Ahmedabad."
+        },
+        {
+          "title": "DAY 04: AHMEDABAD + RANN OF KUTCH",
+          "description": "After breakfast checkout from hotel, transfer to White Rann to witness the grandeur of sunset. Mode of transfer can be through Bus / Camel Cart. \nTransfer to The Tent City, Dhordo and Enjoy the culture of Kutch along with entertaining activities at Cultural Activity Area. \nOvernight stay in Dhordo in a Tent."
+        },
+        {
+          "title": "DAY 05: THE TENT CITY DHORDO",
+          "description": "Early morning transfers to White Rann to witness the grandeur of sunrise and after that proceed to Breakfast and Enjoy in-house activities. \nKala Dungar (Black Hill) – the highest point of Kutch. En route visit to handicraft village “Gandhi nu Gaam” and return back to tent city. \nEnjoy the culture of Kutch along with entertaining activities at Cultural Activity Area. Overnight Stay at Dhordo in a Tent."
+        },
+        {
+          "title": "DAY 06: DHORDO + DEPARTURE",
+          "description": "After breakfast checkout from hotel and transfer to Airport. \nTransfer to Ahmedabad Airport for your departure flight with the stupendous memories of your trip by R L Tours and Travels."
+        }
+      ],
+      "inclusions": [
+        "01 Night Accommodation in Vadodara.",
+        "02 Night’s Accommodation in Ahmedabad.",
+        "02 Night Accommodation in Dhordo",
+        "Meal Plan on Breakfast Basis in Dwarka/Somnath/Sasangir/Dhordo/Ahmedabad.",
+        "Sedan Car for 07 Days.",
+        "Tours and Transfers as per the Itinerary",
+        "01 Litre Water Bottle Per Person Per Day",
+        "Round Flight Fares Inclusive of Taxes on Indigo",
+        "Applicable all the taxes."
+      ],
+      "exclusions": [
+        "Lunch and Dinner.",
+        "Entrance Fees not included.",
+        "Any other expenses other than Inclusions."
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/best-of-gujarat.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "689b23d82f76dbeac98d8b9a",
+  "checkedOn": "2026-09-09"
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "paris-the-french-riviera",
+  "description": "Embark on a magical French journey with RL Tours & Travels. Discover Paris with the Eiffel Tower, Seine cruise, Louvre, and Disneyland. Fly to the Riviera for Nice’s lavender fields, medieval villages, and chic towns like Cannes and Antibes. Experience Monaco’s luxury and end with a panoramic city tour of Nice. With flights, transfers, visa, and more included, enjoy a seamless 7N/8D escape filled with elegance and memories.",
+  "highlights": [
+    "* Paris City Tour & Iconic Monuments – Champs-Élysées, Arc de Triomphe, Opera, Concorde.",
+    "* Eiffel Tower & Night Illumination Show – Witness the sparkling lights after sunset.",
+    "* Louvre Museum & Seine River Cruise – Art, history, and Parisian charm in one.",
+    "* Disneyland Paris Adventure – Rides, shows, and magic for all ages.",
+    "* Monaco & Monte Carlo Excursion – Luxury, glamour, and stunning coastline views.",
+    "* Gorges of Verdon & Lavender Fields or Cannes, Antibes & Saint-Paul-de-Vence Tour – Choice of natural wonder or cultural discovery.",
+    "* Hop-on Hop-off Nice City Tour – Flexible sightseeing with panoramic views"
+  ],
+  "variants": [
+    {
+      "name": "7 nights / 8 days",
+      "days": 8,
+      "nights": 7,
+      "itinerary": [
+        {
+          "title": "DAY 01: BANGALORE – PARIS",
+          "description": "Arrival to Paris. Welcome to Paris, one of the most exciting and popular cities of Europe, renowned for its fashion, perfumes, and of course the most talked about French champagne and wines. \nOn arrival in Paris, we check-in at the hotel \nOn arrival Check-In and enjoy the day at leisure"
+        },
+        {
+          "title": "DAY 02: PARIS CITY TOUR + EIFFEL TOWER VISIT + PARIS RIVER SEINE CRUISE+ LOUVRE MUSEUM",
+          "description": "Proceed to Paris City Tour - Hotel des Invalides, Arc de Triomphe, Champs Elysees, Place de la Concorde, and the Opera. \nProceed to visit Eiffel Tower (From Outside) \nVisit the Eiffel Tower at night to witness its enchanting lights. The lights illuminate every hour on the hour, so be sure to check the schedule before your visit. \nExperience the iconic Louvre Museum, one of the largest and most visited art museums in the world. explore its renowned masterpieces, including the \"Mona Lisa\" and \"Venus de Milo,\" at your own pace. For an enhanced experience, upgrade to include a scenic Seine River cruise, offering stunning views of landmarks like the Eiffel Tower and Notre Dame Cathedral. Enjoy timed entry for a hassle free visit and make the most of your Parisian adventure."
+        },
+        {
+          "title": "DAY 03: DISNEY LAND WITH TRANSFER",
+          "description": "Experience a day full of excitement at this popular amusement park. You may choose between Disney Park and enjoy the several rides OR you may visit the Disney Studios and be astounded by the outstanding stunt shows, watch a film being made and see real-life sets used for creating blockbuster movies"
+        },
+        {
+          "title": "DAY 04 – TRANSFER TO NICE, FRANCE",
+          "description": "After breakfast, take a flight to Nice. Upon arrival, check in to your hotel and take some time to relax or explore the city at your leisure. Enjoy an overnight stay at your hotel in Nice"
+        },
+        {
+          "title": "DAY 05 – HALF-DAY TRIP FROM NICE TO MONACO MONTE CARLO",
+          "description": "A half-day trip from Nice to Monaco and Monte Carlo starts with a scenic 20–25 minute train ride along the French Riviera. Begin in Monaco-Ville by visiting the Prince's Palace of Monaco and Saint Nicholas Cathedral, with an optional stop at the Oceanographic Museum of Monaco. After lunch, explore Monte Carlo, including the iconic Monte Carlo Casino and surrounding Casino Square, followed by a relaxing walk along the harbor before returning to Nice in the afternoon."
+        },
+        {
+          "title": "DAY 06: GORGES OF VERDON AND FIELDS OF LAVENDER TOUR",
+          "description": "After Breakfast, Explore the stunning Verdon Gorge, often called the Grand Canyon of Europe, and visit picturesque villages like Castellane and Moustiers-Sainte-Marie, one of France's most beautiful villages. Capture breathtaking photos of purple lavender fields set against the snowy Alps. Enjoy a delightful lunch in the charming medieval village of Moustiers-Sainte-Marie and take in the spectacular views of the Verdon's deep gorges and turquoise waters. Overnight at your hotel in Nice"
+        },
+        {
+          "title": "DAY 07: NICE CITY TOUR IN HOP ON HOP OFF BUS",
+          "description": "After Breakfast, Explore Nice at your own pace with this hop-on, hop-off bus tour. Enjoy the flexibility of 24- ticket and hassle-free transportation aboard an open-top double-decker bus. With 16 stops, including Promenade des Anglais, Mont Boron, and the Matisse Museum, you can hop off to explore key attractions or stay on board to enjoy panoramic views. Benefit from on-board audio commentary in multiple languages, and with buses departing every 30 minutes, spend less time waiting and more time sightseeing. Overnight at your hotel in Nice"
+        },
+        {
+          "title": "DAY 08: DEPARTURE TO INDIA",
+          "description": "Early Breakfast at Hotel \nCheck out and proceed to Nice Airport for your departure flight \nTour Ends"
+        }
+      ],
+      "inclusions": [
+        "All International Air Fare",
+        "Internal flight",
+        "07 Night’s Accommodation",
+        "All Entrances",
+        "Visa",
+        "GST",
+        "Travel Insurance",
+        "Breakfast on mentioned days",
+        "Vehicle For Airport Transfers"
+      ],
+      "exclusions": [
+        "TCS",
+        "Lunch & Dinner",
+        "Vehicle for extra hours",
+        "Drinks",
+        "Personal expenses (laundry, telephone, drinks, tip...)"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/paris-the-french-riviera.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a463d72f76dbeac98d9957",
+  "checkedOn": "2026-09-09"
+}

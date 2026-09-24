@@ -1,0 +1,66 @@
+{
+  "slug": "mystical-sri-lanka-escape",
+  "description": "Embark on an extraordinary tour through the island paradise of Sri Lanka. Begin in the vibrant capital city of Colombo before heading to the cultural heart of Kandy and the lush hill country of Nuwara Eliya. Explore ancient temples, visit a tea plantation, and witness the scenic charm of the highlands. Experience thrilling wildlife safaris at Yala National Park, and finally, unwind on the stunning beaches of Bentota. This tour blends culture, nature, and leisure into a seamless and soulful vacation.",
+  "highlights": [
+    "Activity"
+  ],
+  "variants": [
+    {
+      "name": "6 nights / 7 days",
+      "days": 7,
+      "nights": 6,
+      "itinerary": [
+        {
+          "title": "DAY 01: ARRIVAL IN COLOMBO AND TRANSFER TO SIGIRIYA",
+          "description": "Arrival at Bandaranaike International Airport (CMB), greeted by the travel team. \nEnroute visit to Pinnawala Elephant Orphanage (based on arrival time), observe feeding, bathing, and conservation efforts. \nTransfer to Sigiriya. \nCheck-in at hotel in Sigiriya, relax after the journey. \nOvernight stay at Sigiriya hotel."
+        },
+        {
+          "title": "DAY 02: SIGIRIYA TO KANDY",
+          "description": "Breakfast at the hotel. \nVisit Sigiriya (Lion's Rock), explore the ancient rock fortress with panoramic views and historical frescoes. \nVisit a local Spice Garden, learn about Sri Lanka’s spice trade, and see how spices are grown and processed. \nArrive in Kandy. \nEnjoy a colourful cultural dance show featuring traditional Kandyan dance, drumming, and fire walking. \nCheck-in at the Kandy hotel. \nOvernight stay at the Kandy hotel."
+        },
+        {
+          "title": "DAY 03: KANDY TO NUWARA ELIYA:",
+          "description": "Breakfast at the hotel. \nVisit the Temple of the Sacred Tooth Relic, a revered Buddhist site housing Buddha’s tooth relic. \nVisit Peradeniya Royal Botanical Gardens, explore tropical plants, orchids, and giant bamboo. \nStop at Ramboda Falls, the 11th tallest waterfall in Sri Lanka, situated along the scenic Ramboda Pass. \nArrive in Nuwara Eliya, visit Gregory Lake, and enjoy a relaxing boat ride amidst beautiful landscapes. \nCheck-in at Nuwara Eliya hotel. \nOvernight stay at Nuwara Eliya hotel."
+        },
+        {
+          "title": "DAY 04: NUWARA ELIYA TO BENTOTA",
+          "description": "Breakfast at the hotel. \nEnroute visit to Kitulgala for an exciting white-water rafting experience on the Kelani River. \nArrive in Bentota, spend the evening relaxing on Bentota Beach, known for its tranquil atmosphere and water sports. \nEnjoy a Madu River Boat Safari, exploring river channels and mangroves while observing local wildlife and visiting small islands. \nVisit the Sea Turtle Conservation Centre to learn about sea turtle rehabilitation and conservation efforts. \nCheck-in at Bentota hotel. \nOvernight stay at Bentota hotel."
+        },
+        {
+          "title": "DAY 05: BENTOTA - MIRISSA - BENTOTA",
+          "description": "With packed breakfast, depart for Mirissa Harbour by 6 am. \nEnjoy whale and dolphin watching in Mirissa, where blue whales, the largest animals in the world, are often spotted. \nReturn to Mirissa Harbour by 11:30 am and head back to the hotel. \nRelax at Bentota Beach in the evening. \nOvernight stay at Bentota hotel."
+        },
+        {
+          "title": "DAY 06: BENTOTA TO COLOMBO:",
+          "description": "Breakfast at the hotel. \nVisit Gangaramaya Temple, a prominent Buddhist temple with a blend of modern and traditional architecture. \nEmbark on a Colombo City Tour, exploring landmarks like the Colombo National Museum, Independence Memorial Hall, and local shopping and dining spots. \nCheck-in at Colombo hotel. \nOvernight stay at Colombo hotel."
+        },
+        {
+          "title": "DAY 07: DEPARTURE TO INDIA",
+          "description": "Breakfast at the hotel. \nTransfer to Bandaranaike International Airport for your departure flight back to india ."
+        }
+      ],
+      "inclusions": [
+        "International flight tickets",
+        "6 nights’ accommodation in specified hotels or similar",
+        "Meals on a half board basis (Breakfast and Dinner)",
+        "Transport in an A/C vehicle with the service of an English-speaking driver",
+        "Meeting and assistance at the airport",
+        "All taxes included",
+        "Travel insurance"
+      ],
+      "exclusions": [
+        "Visa (As of now, Srilanka is Visa free to Indians)",
+        "Personal expenses (e.g., souvenirs, additional snacks)",
+        "Tips and gratuities",
+        "Any activities not mentioned in the itinerary",
+        "Costs related to medical services or emergencies",
+        "Additional nights' accommodation not specified in the itinerary"
+      ]
+    }
+  ],
+  "itineraryFile": null,
+  "itineraryFormat": null,
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "689b2ebd2f76dbeac98d8c93",
+  "checkedOn": "2026-09-09"
+}

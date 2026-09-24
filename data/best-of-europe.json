@@ -1,0 +1,105 @@
+{
+  "slug": "best-of-europe",
+  "description": "Discover Europe in 13 days with RL Tours & Travels. Explore Paris, Amsterdam, Swiss Alps, Venice, Florence, Rome & Vatican City with highlights like the Eiffel Tower, Versailles, Disneyland, Rhine Falls, Jungfraujoch, Mt. Titlis, Gondola Ride, Pisa, and the Vatican Museum. Enjoy 4-star stays, daily meals, smooth transfers, and a tour manager for a seamless, memorable journey",
+  "highlights": [
+    "* Paris: Eiffel Tower (3rd level), Versailles Palace, Disneyland Paris, Seine Cruise, Paris by Night tour",
+    "* Brussels: Grand Place, Manneken Pis, Mini Europe",
+    "* Netherlands: Keukenhof Gardens / Windmills Village, Amsterdam Canal Cruise",
+    "* Germany: Heidelberg Alstadt, Black Forest Cuckoo Clocks, Rhine Falls boat ride",
+    "* Switzerland: Jungfraujoch excursion, Interlaken, Mt. Titlis Rotair, Cliff Walk, Lucerne orientation, Lindt Chocolate Museum",
+    "* Liechtenstein: Vaduz city tour with mini train",
+    "* Austria: Swarovski Crystal Museum, Innsbruck Golden Roof & Maria Theresien Strasse",
+    "* Italy: Venice Gondola Ride, Florence city tour, Pisa Leaning Tower, Rome city tour, Trevi Fountain",
+    "* Vatican City: Vatican Museum, Sistine Chapel, St. Peter’s Basilica"
+  ],
+  "variants": [
+    {
+      "name": "12 nights / 13 days",
+      "days": 13,
+      "nights": 12,
+      "itinerary": [
+        {
+          "title": "Day 1 Arrive into Paris - the City of Romance, Lights and Glamour.",
+          "description": "Overnight stay at the hotel in Paris. (Breakfast, Lunch, Dinner)"
+        },
+        {
+          "title": "Day 2 Experience a guided city tour of Paris, including a visit to the Eiffel Tower's 3rd (Top) Level. Visit the Palace of Versailles, a testament to the pinnacle of French 17th-century artistry and achievement.",
+          "description": "Overnight stay at the hotel in Paris. (Breakfast, Lunch, Dinner)"
+        },
+        {
+          "title": "Day 3 Indulge in a day of excitement at Disneyland® Paris, where you have the choice of exploring either Disney® Park or Walt Disney Studios® Park. Enjoy a romantic cruise along the picturesque Seine River. Paris by Night Tour",
+          "description": "Overnight stay at the hotel in Paris. (Breakfast, Lunch, Dinner)"
+        },
+        {
+          "title": "Day 4 Onto Brussels. Visit Grand Place and Manneken Pis statue. Visit the miniature park – Mini Europe",
+          "description": "Overnight stay at the hotel in Netherlands. (Breakfast, Lunch, Dinner)"
+        },
+        {
+          "title": "Day 5 Visit Keukenhof Gardens (till 11th May). Visit picturesque Dutch Village of Windmills and Tradition (from 12th May). Explore Amsterdam with Canal Cruise. Drive to Germany.",
+          "description": "Overnight stay at the hotel in Germany. (Breakfast, Lunch, Dinner)"
+        },
+        {
+          "title": "Day 6 Visit the Heidelberg Alstadt and see the Church of the Holy Spirit. Travel to the Heart of the Black Forest renowned for their cuckoo clocks. Further proceed to Schaffhausen where you'll have the chance to witness the grandeur of the largest waterfall in Switzerland, the Rhine Falls with a thrilling boat ride.",
+          "description": "Overnight stay at the hotel in Central Switzerland. (Breakfast, Lunch, Dinner)"
+        },
+        {
+          "title": "Day 7 Enjoy the tour's crowning jewel: An enchanting alpine adventure to the summit of Europe, the breath taking Jungfraujoch included in your tour cost paired with the picturesque beauty of Interlaken",
+          "description": "Overnight stay at the hotel in Central Switzerland. (Breakfast, Lunch, Dinner)"
+        },
+        {
+          "title": "Day 8 Visit Mt. Titlis- enjoy Cable car rides including the world’s first rotating cable car, the Rotair – to the top of Mt. Titlis at 3,020 metres. A brief orientation tour of Lucerne. Entrance to Switzerland’s ultimate chocolate attraction – The Lindt Home of Chocolate.",
+          "description": "Overnight stay at the hotel in Central Switzerland. (Breakfast, Lunch, Dinner)"
+        },
+        {
+          "title": "Day 9 Drive to Vaduz, the capital at the Principality of Liechtenstein with a guided mini train ride. Visit Swarovski Crystal Museum – the dazzling world of crystals. Visit Innsbruck – The Tyrolean capital of picturesque Austria",
+          "description": "Overnight stay at the hotel in Innsbruck / Seefeld. (Breakfast, Lunch, Dinner)"
+        },
+        {
+          "title": "Day 10 Welcome to Venice, Italy, the captivating floating city. Immerse yourself in the enchanting experience of a gondola ride through its picturesque waterways.",
+          "description": "Overnight stay at the hotel in Padova/Bologna/Ferrara. (Breakfast, Lunch, Dinner)"
+        },
+        {
+          "title": "Day 11 Guided city tour of Florence. View the Duomo – Florence most iconic landmark. View the remarkable and famous Leaning Tower of Pisa.",
+          "description": "Overnight stay at the hotel in Tuscany region. (Breakfast, Lunch, Dinner)"
+        },
+        {
+          "title": "Day 12 Trip to the eternal city of Rome. Visit the world’s smallest country – the Vatican City and St. Peter’s Basilica",
+          "description": "Overnight stay at the hotel in Rome. (Breakfast, Lunch, Dinner)"
+        },
+        {
+          "title": "Day 13 Fly back home",
+          "description": "As your memorable holiday comes to a close, today marks the day to return home. Bid farewell to the wonderful new friends you've made during this tour. It's time to check out and make your way to the airport, carrying with you the pleasant memories of your European journey—a treasure you'll cherish for a lifetime. Safe travels!"
+        }
+      ],
+      "inclusions": [
+        "FRANCE Paris \nCity tour with a local guide \nVisit to the 3rd level of the Eiffel Tower \nGuided tour of Versailles Palace \nFull day excitement and thrill at Disneyland® Paris \nEnjoy romantic cruise on River Seine \nParis by Night Tour",
+        "BELGIUM Brussels \nOrientation tour of Brussels \nSee the Mannekin Pis Statue \nEntrance to Mini Europe",
+        "NETHERLANDS Amsterdam ● Entrance to Keukenhof (till 11th May) ● Visit traditional Dutch fishing village and windmills (from 12th May) ● Amsterdam Canal Cruise",
+        "GERMANY Heidelberg ● Walk down the Heidelberg Alstadt ● See the Church of the Holy Spirit",
+        "Titisee ● Drive to the heart of the Black Forest ● Witness a demonstration of Cuckoo Clocks",
+        "SWITZERLAND Schaffhausen ● See the magnificent Rhine falls with a thrilling boat ride",
+        "Interlaken \nExcursion to Jungfraujoch - Top of Europe \nVisit scenic Interlaken",
+        "Lucerne \nOrientation tour of Lucerne",
+        "Zurich ● Entrance to Lindt Home of Chocolate",
+        "LIECHTENSTEIN Vaduz ● Guided tour of Vaduz with a mini train ride",
+        "AUSTRIA Innsbruck ● See the Maria Theresien Strasse and the Golden Roof",
+        "Wattens ● Visit the Swarovski Crystal Museum and shop",
+        "ITALY Venice \nSt. Mark’s square by Private boat ● Enjoy a classic Venetian Gondola ride",
+        "Florence \nGuided walking city tour with a local English-speaking guide.",
+        "Pisa \nVisit Square of Miracles \nPhoto-stop at the Leaning Tower",
+        "Rome \nRome Orientation tour \nVisit to Trevi Fountain",
+        "VATICAN CITY Vatican City \nVisit the Vatican Museum & Sistine Chapel – see sculptures and masterpieces of Renaissance art \nVisit the magnificent St. Peter’s Basilica"
+      ],
+      "exclusions": [
+        "Cost of foreign exchange for personal use",
+        "Any items or services not specified in the itinerary 'PACKAGE INCLUDES' head.",
+        "TCS"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/best-of-europe.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a31dc52f76dbeac98d9740",
+  "checkedOn": "2026-09-09"
+}

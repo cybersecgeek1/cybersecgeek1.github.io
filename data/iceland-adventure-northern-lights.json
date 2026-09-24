@@ -1,0 +1,74 @@
+{
+  "slug": "iceland-adventure-northern-lights",
+  "description": "Experience the best Iceland Northern Lights tour package with an unforgettable 8-day journey through Reykjavik and beyond. Witness the magical Aurora Borealis, explore stunning glaciers, black sand beaches, and breathtaking waterfalls. Relax at the famous Blue Lagoon and enjoy thrilling adventures like glacier hiking and snowmobiling. This Iceland tour offers the perfect mix of nature, adventure, and relaxation, making it an ideal international holiday package.",
+  "highlights": [
+    "* Experience the best Iceland Northern Lights tour with whale watching cruise from Reykjavik.",
+    "* Enjoy a guided Northern Lights viewing tour with photography assistance and hot chocolate.",
+    "* Relax at the famous Blue Lagoon and Skjól Ritual Spa experience in Iceland.",
+    "* Explore Iceland South Coast including glacier hiking, black sand beaches and waterfalls.",
+    "* Visit Jokulsarlon Glacier Lagoon and Diamond Beach tour in Iceland.",
+    "* Discover Golden Circle tour with Kerid volcanic crater and Blue Lagoon experience.",
+    "* Adventure snowmobiling on Langjökull glacier in Iceland."
+  ],
+  "variants": [
+    {
+      "name": "7 nights / 8 days",
+      "days": 8,
+      "nights": 7,
+      "itinerary": [
+        {
+          "title": "DAY 01: ARRIVAL AT REYKJAVIK",
+          "description": "Upon arrival at Reykjavik airport, our representative will pick up from airport and transfer to hotel. Check In to hotel and rest of the day is free."
+        },
+        {
+          "title": "DAY 02: WHALE WATCHING FROM REYKJAVIK + NORTHERN LIGHTS TOUR",
+          "description": "Experience the magic of whale watching on a cruise from Reykjavik. With a knowledgeable guide, cruise the coastal curve of Iceland to marvel at whales in their natural habitat. Scour the sea for sightings of porpoises and dolphins as you listen to fascinating facts surrounding the majestic creatures that inhabit the Icelandic ocean. Heighten your chances of seeing whales on this tour, the success rates of which are 95% in summer and 80% in winter. 2. Seeing the northern lights—the aurora borealis—is a must-do activity for any traveler visiting Iceland. While you wait for the lights to reveal themselves, sip homemade hot chocolate and enjoy delicious cinnamon buns, all while snuggled up in a cozy wool blanket. Your local guide knows the best spots to maximize your chance of seeing the northern lights. And, due to their unpredictability, you can join the tour as many times as you want until you do see them—there's no limit. For an extra special touch, professional photographs are included so you can take the memory home with you."
+        },
+        {
+          "title": "DAY – 03: SKY LAGOON WITH SKJÓL RITUAL SPA AND TRANSFERS FROM REYKJAVIK",
+          "description": "Immerse yourself in the breathtaking geothermal pool at Reykjavík's Sky Lagoon, a thermal spa inspired by Icelandic nature and culture. Stretching out before you is the dramatic view of the North Atlantic Ocean, while the infinity pool offers stunning sights, including the presidential residence at Bessastaðir. For an unforgettable experience, embrace Skjól, the 7-step spa ritual crafted to rejuvenate body and mind, and included with every visit. This modern ritual invites you to relax and refresh in a serene atmosphere, all while surrounded by the untamed beauty of Iceland."
+        },
+        {
+          "title": "DAY 04: ICONIC GLACIER HIKE, SOUTH COAST & WATERFALLS - FULL DAY TOUR",
+          "description": "Iceland’s south coast boasts some of the country’s most beautiful and unique landscapes. Join a small group and venture south to see several waterfalls, black sand beaches, and the fishing village of Vik. The highlight of this tour, however, is a hike across the Solheimajokull Glacier which serves unparalleled views of Iceland’s landscapes."
+        },
+        {
+          "title": "DAY 05: GLACIER LAGOON AND DIAMOND BEACH GUIDED DAY TRIP FROM REYKJAVIK",
+          "description": "Replete with colossal icebergs and arctic wildlife, the Jökulsárlón Glacial Lagoon cannot be missed during your time in Iceland. Departing from Reykjavik, this tour combines a visit to the Jökulsárlón Glacial Lagoon with a stop at the Skógafoss waterfall, and gives you the chance to view the magical Northern Lights— weather and visibility permitting. Pickup and drop-off in central Reykjavik are included on this tour"
+        },
+        {
+          "title": "DAY -06 GOLDEN CIRCLE, VOLCANO CRATER AND BLUE LAGOON",
+          "description": "Your full-day trip to Iceland’s top tourist destinations begins in the morning: With pickup directly from your central Reykjavik hotel, logistics work seamlessly. Hop aboard your comfortable, climate-controlled vehicle, and make use of the on-board Wi-Fi to stay connected and document your journey. Your first destination is the ever-popular Golden Circle itinerary, which you don’t need to worry about navigating yourself. Discover the UNESCO-listed Thingvellir (site of the world’s first parliament), the mighty Gulfoss waterfall, and the Geysir hot spring. With included tickets, you’ll also get up close and personal with the Kerid Volcanic Crater, which many other tours skip over. Next, head to Iceland’s top tourist attraction: the Blue Lagoon. With included comfort tickets, you’ll have two hours to soak in the spring waters, enjoy a silica mud mask, and make use of the included drink and towel."
+        },
+        {
+          "title": "DAY – 07: GLACIER SNOWMOBILING FROM REYKJAVIK",
+          "description": "Prepare for an unforgettable journey starting from Reykjavík! We'll begin our excursion with a leisurely drive to Skjol, followed by a comfortable ride in our specialized Super Jeep to Langjökull Glacier. The trip itself up to the glacier offers its own unique charm and excitement. Upon reaching our glacier base camp, you'll be equipped with all the necessary gear for snowmobiling, including suits, gloves, goggles, a balaclava, and a helmet. Your experienced snowmobiling guide will provide detailed instructions before we venture out onto the snow. Langjökull Glacier boasts stunning features such as volcanic craters and panoramic views of Iceland's interior. Take in sights like Eiríksjökull glacier, Hofsjökull glacier, and the Kerlingafjöll Mountain range from the glacier's slopes. Prepare to immerse yourself in the landscape and create lasting memories – this adventure promises to be unforgettable!"
+        },
+        {
+          "title": "DAY 08: DEPARTURE",
+          "description": "After breakfast check out from hotel and transfer to airport. Tour ends with R L TOURS AND TRAVELS."
+        }
+      ],
+      "inclusions": [
+        "All International Air Fare",
+        "Accommodation",
+        "All Entrances",
+        "Visa",
+        "Vehicle For Airport Transfers"
+      ],
+      "exclusions": [
+        "Lunch & Dinner",
+        "GST AND TCS",
+        "Travel Insurance",
+        "Vehicle for extra hours",
+        "Drinks",
+        "Personal expenses (laundry, telephone, drinks, tip...)"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/iceland-adventure-northern-lights.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a821e42f76dbeac98d9a0e",
+  "checkedOn": "2026-09-09"
+}

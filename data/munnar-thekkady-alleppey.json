@@ -1,0 +1,71 @@
+{
+  "slug": "munnar-thekkady-alleppey",
+  "description": "Experience Kerala in 7 days – tea gardens of Munnar, wildlife in Thekkady, backwaters of Alleppey, beaches of Kovalam, and heritage of Trivandrum with RL Tours and Travels.",
+  "highlights": [
+    "* Arrival & Scenic Drive to Munnar – Waterfalls, hills, and misty views.",
+    "* Munnar Sightseeing – Flower garden, elephant safari, Mattupetty Dam, Eco Point, Kundala Dam boating, Top Station.",
+    "* Drive to Thekkady – Spice plantations, Periyar Lake cruise, wildlife spotting.",
+    "* Transfer to Alleppey – Backwaters, paddy fields, and canals.",
+    "* Drive to Kovalam – Evening beach relaxation.",
+    "* Trivandrum Sightseeing – Sri Padmanabha Swami Temple, Palace Museum, Napier Museum, Zoo, Art Gallery.",
+    "* Departure from Trivandrum – End of the journey."
+  ],
+  "variants": [
+    {
+      "name": "6 nights / 7 days",
+      "days": 7,
+      "nights": 6,
+      "itinerary": [
+        {
+          "title": "Day 01: Arrive Cochin Drive to Munnar",
+          "description": "You are greeted on arrival at Cochin International Airport /Railway station by Munnar Holidays representative and thereafter depart for Munnar (130 kms / 04 hrs) enjoying the scenic beauty & the marvelous waterfalls, high mountains with the low flying clouds passing by. Arrive Munnar and check in at hotel. Evening at Leisure. Overnight at Munnar."
+        },
+        {
+          "title": "Day 02: Munnar Day Tour",
+          "description": "Morning after breakfast proceed for sightseeing in Munnar which includes visit to the flower garden and for an elephant safari, before driving on to the scenic Mattupetty dam, Eco- point and Kundala dam areas. At Kundala dam there is an opportunity to enjoy boating on the lake. Finally we drive through a vegetable growing area to Top station which is situated high in the mountains on the border between Tamil Nadu and Kerala. Overnight stay at Munnar."
+        },
+        {
+          "title": "Day 03: Munnar to Thekkady",
+          "description": "After cheerful breakfast at the hotel drive to Periyar (Thekkady). See the copious nature beauty, appealing mountain streams, spice plantations etc on the way. On arrival at Periyar, check-in at your hotel. Freshen up and relax. Have boat cruise over the Periyar Lake and explore Periyar wildlife sanctuary. See diverse species of birds and animals making an amazing move while monkeys show their tricks to grab your attention. Overnight will be at Thekkady."
+        },
+        {
+          "title": "Day 04: Thekkady to Alleppey",
+          "description": "After breakfast Check out your resort and drive to Alleppey; also known as Venice of the east by its special geographical features as the place is famous for its vast back water stretches and paddy fields. Overnight stay at Alleppey."
+        },
+        {
+          "title": "Day 05: Alleppey – Kovalam (190Kms 05 Hrs Drive)",
+          "description": "After breakfast drive to Kovalam. On arrival check in to the Resort. Evening free to relax at the Beach. Overnight stay at Kovalam."
+        },
+        {
+          "title": "Day 06: Trivandrum Sightseeing",
+          "description": "After breakfast you can go for the sightseeing of Trivandrum [The Capital of Kerala]. Here you can see the 260 year old Sri Padmanabha Swami Temple, covers an area of 2400 sq Km, Puthan Maliga Palace Museum [200 year old Palace of the Travancore Maharaja’s], Napier Museum [Which has an electric display of bronzes, Zoo, temple carts, Ivory carvings etc..] and Sri Chitra Art Gallery. Evening free to relax at the Beach. Overnight stay at Kovalam."
+        },
+        {
+          "title": "Day 07: Kovalam – Trivandrum Departure",
+          "description": "Take your breakfast and then representative will transfer you to Trivandrum Airport or Railway Station in time to board flight for your next destination"
+        }
+      ],
+      "inclusions": [
+        "06 Night Accommodation",
+        "Daily Breakfast",
+        "Vehicle for 07 Days",
+        "Transfers and Sightseeing as per the Itinerary",
+        "Return Flight tickets",
+        "Entrance Fees for Sightseeing /Activities",
+        "GST"
+      ],
+      "exclusions": [
+        "Any expenses not mentioned under the inclusions",
+        "Optional & Add-On tours unless mentioned otherwise",
+        "Porterage at hotels, airports and seaports, tips, laundry, wines, mineral water, telephone charges, all items of personal nature and also food and drinks not forming part of the touring group’s menu.",
+        "Anything not specifically mentioned in ‘What Your Tour Price Includes’ box.",
+        "Tips & Porterage"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/munnar-thekkady-alleppey.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "689da4322f76dbeac98d8f98",
+  "checkedOn": "2026-09-09"
+}

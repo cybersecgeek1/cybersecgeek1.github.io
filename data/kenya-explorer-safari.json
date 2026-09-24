@@ -1,0 +1,80 @@
+{
+  "slug": "kenya-explorer-safari",
+  "description": "Discover Kenya in 9 days with visits to Amboseli, Naivasha, Lake Nakuru, and Maasai Mara. Enjoy boat rides, nature walks, and game drives with elephants, rhinos, flamingos, and the Big Five, plus options for Maasai village visits and a hot-air balloon safari",
+  "highlights": [
+    "* Amboseli – Game drives with Mount Kilimanjaro backdrop",
+    "* Naivasha – Boat ride & Crescent Island nature walk",
+    "* Lake Nakuru – Rhinos, flamingos & Baboon Cliff views",
+    "* Maasai Mara – Big Five game drives & wildebeest migration",
+    "* Optional hot-air balloon safari in the Mara",
+    "* Optional Maasai village & Giraffe Center visits in Nairobi"
+  ],
+  "variants": [
+    {
+      "name": "8 nights / 9 days",
+      "days": 9,
+      "nights": 8,
+      "itinerary": [
+        {
+          "title": "DAY 1: ARRIVAL AT JKIA(NBO) – TRANSFER TO AMBOSELI NATIONAL PARK (Approx. 4.5–5 hrs drive",
+          "description": "Upon arrival at Jomo Kenyatta International Airport, you’ll be warmly welcomed by your safari guide who will brief you before departing for Amboseli, a park famed for its stunning views of Mount Kilimanjaro and large herds of elephants. Check in at your lodge or camp and enjoy a hot lunch before heading out on an afternoon game drive. Watch elephants stroll across the plains with the snow-capped Kilimanjaro as your backdrop. Overnight stay in Amboseli"
+        },
+        {
+          "title": "DAY 2: FULL-DAY GAME DRIVE IN AMBOSELI.",
+          "description": "Start your day with breakfast, then set off for a full-day safari adventure in Amboseli. With your packed lunch, explore the marshlands, savannah, and acacia woodlands as you search for elephants, lions, giraffes, cheetahs, and rich birdlife. Overnight stay in Amboseli."
+        },
+        {
+          "title": "DAY 3: AMBOSELI TO NAIVASHA (APPROX. 5–6 HRS DRIVE",
+          "description": "After breakfast, begin your scenic journey through the Great Rift Valley toward Lake Naivasha, a freshwater lake surrounded by lush greenery and wildlife. Upon arrival, enjoy a hot lunch, then embark on a tranquil boat ride among hippos and birds, followed by a nature walk on Crescent Island, where you can walk beside giraffes and zebras. Overnight stay in Naivasha"
+        },
+        {
+          "title": "DAY 4: DAY TRIP TO LAKE NAKURU (APPROX. 1.5 HRS EACH WAY)",
+          "description": "After breakfast, take a day trip to Lake Nakuru National Park, famous for its populations of white and black rhinos, flamingos, and occasional sightings of leopards and lions. Enjoy a packed lunch during your game drive and take in panoramic views from Baboon Cliff before returning to Naivasha. Overnight stay in Navaisha"
+        },
+        {
+          "title": "DAY 5: NAIVASHA TO MAASAI MARA (APPROX. 5.5–6 HRS DRIVE)",
+          "description": "Following breakfast, depart for the world-renowned Maasai Mara National Reserve. Traverse open plains and villages on your way to the reserve, arriving in time for a hot lunch.After settling in, venture out for an afternoon game drive, where your first glimpse of the Big Five awaits. Overnight stay in Maasai Mara"
+        },
+        {
+          "title": "DAY 6 & DAY 7: FULL DAYS IN MAASAI MARA",
+          "description": "Enjoy hearty breakfasts each morning before heading out for full-day game drives. Equipped with packed lunches, explore the vast Mara ecosystem—known for its exceptional wildlife including lions, elephants, buffaloes, leopards, and rhinos, as well as seasonal wildebeest migrations.You may also choose to visit a Maasai village (optional at extra cost) to learn about traditional customs and local culture. Overnight stay in Maasai Mara.(both the days)"
+        },
+        {
+          "title": "DAY 8: MAASAI MARA TO NAIROBI (APPROX. 5.5–6 HRS DRIVE)",
+          "description": "After breakfast, depart the savannah and return to Nairobi. On arrival, spend the remainder of your day at leisure— perhaps shopping or relaxing at your hotel. Overnight stay in Nairobi."
+        },
+        {
+          "title": "DAY 9: DEPARTURE – TRANSFER TO JKIA",
+          "description": "After a final breakfast, you will be transferred to Jomo Kenyatta International Airport for your flight home, carrying unforgettable memories of your Kenyan adventure."
+        }
+      ],
+      "inclusions": [
+        "08 Nights at 4* Hotel : a) 2 Nights in Amboseli on FB (Full Board) b) 2 Nights in Naivasha on Fb (Full board) c) 3 Nights in Maasai Mara on Fb (Full board) d) 1 Night in Nairobi on BB (breakfast)",
+        "Game drive in Amboseli",
+        "Boat ride in Naivasha on FB",
+        "Day trip to Nakuru and game drive in Nakuru",
+        "Game Drive in Maasai Mara",
+        "Transport in a 4x4 Safari Land Cruiser open roof for easy game viewing.",
+        "Service of an English Speaking Driver guide",
+        "Water in vehicle while on safari 500ml per person per day",
+        "All airport transfers included"
+      ],
+      "exclusions": [
+        "Drinks including water at meal times",
+        "Tips and gratuities",
+        "Items of personal nature",
+        "Extra Optional Activities",
+        "TCS",
+        "Optional & Add-On tours unless mentioned otherwise",
+        "Lunch & Dinner on day 8th",
+        "Hotel surcharges (if applicable) during high / festive season to be paid extra per person.",
+        "Porterage at hotels, airports and seaports, tips, laundry, wines, mineral water, telephone charges, all items of personal nature and also food and drinks not forming part of the touring group’s menu. Anything not specifically mentioned in ‘What Your Tour Price Includes’ box."
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/kenya-explorer-safari.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a0744d2f76dbeac98d93b8",
+  "checkedOn": "2026-09-09"
+}

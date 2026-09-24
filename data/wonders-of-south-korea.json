@@ -1,0 +1,82 @@
+{
+  "slug": "wonders-of-south-korea",
+  "description": "Explore South Korea in 9 days – Seoul’s palaces and markets, Jeju’s coastlines, Busan’s temples and beaches, plus the DMZ tour with RL Tours and Travels",
+  "highlights": [
+    "* Arrival in Seoul – Leisure day to shop and explore.",
+    "* Seoul City Tour – Gyeongbokgung Palace, Bukchon Hanok Village, Insadong, Gwangjang Market, N Seoul Tower, Seokchon Lake.",
+    "* Fly to Jeju – Yongduam Rock, Dongmun Traditional Market.",
+    "* East Jeju Tour – Seopjikoji, Seongsan Ilchulbong, Haenyeo divers, Seongeup Folk Village, Hamdeok Beach.",
+    "* Fly to Busan – Gamcheon Culture Village, Haeundae Beach.",
+    "* Busan City Tour – Haedong Yonggungsa Temple, Blue Line Train, Songdo Skywalk, Cable Car, Jagalchi Market, BIFF Square.",
+    "* Busan to Seoul – Jeondeungsa Temple, Bukchon Hanok Village, optional cooking class.",
+    "* DMZ Tour – Imjingak Park, Bridge of Freedom, Third Tunnel, Dora Observatory.",
+    "* Departure – Return flight to India."
+  ],
+  "variants": [
+    {
+      "name": "8 nights / 9 days",
+      "days": 9,
+      "nights": 8,
+      "itinerary": [
+        {
+          "title": "DAY 01: ARRIVAL IN SEOUL",
+          "description": "Arrive in Seoul Incheon Airport. Pick up and transfer to hotel. Check-in to the hotel and take some rest after a long flight. Day is free to explore and shop on your own. Refer to the ‘things to do pdf’, that our team will share few days before departure."
+        },
+        {
+          "title": "DAY 02: SEOUL DAY TOUR",
+          "description": "After breakfast, start the day with a 9:30 am pick-up for an enriching city tour of Seoul. Discover the historic Gyeongbokgung Palace, stroll through the traditional Bukchon Hanok Village, and immerse yourself in the cultural charm of Insadong. Continue to the lively Gwangjang Market and take in panoramic views from N Seoul Tower. Visit Seokchon Lake, where cherry blossoms can be seen with beautiful scenery with cherry blossom tree around the lake."
+        },
+        {
+          "title": "DAY 03: FLY TO JEJU",
+          "description": "After breakfast, transfer to Gimpo Airport for your flight to Jeju. Upon arrival at Jeju International Airport, proceed to the hotel for check-in. You can visit Yongduam Rock (Dragon Head Rock), a famous volcanic formation shaped like a dragon’s head, located just 10 minutes from the airport. Another great option is Dongmun Traditional Market, where you can immerse yourself in Jeju’s vibrant atmosphere, discover local delicacies, and shop for unique souvenirs. The rest of the day is free for leisure, allowing you to explore and shop at your own pace."
+        },
+        {
+          "title": "DAY 04: EAST JEJU CITY TOUR",
+          "description": "After breakfast, enjoy a 9:30 am pick-up for a captivating Jejudo Island city tour. Begin with visits to Seopjikoji and Seongsan Ilchulbong Marine Provincial Park, where you can marvel at the Haenyeo woman divers. Continue to Seongeup Folk Village to experience traditional culture, then unwind with a swim at Hamdeok Beach. Return to your Jeju hotel by evening."
+        },
+        {
+          "title": "DAY 05: FLY TO BUSAN",
+          "description": "Enjoy a transfer from your Jeju hotel to Jeju Airport for your flight to Busan’s Gimhae Airport. Upon arrival, transfer to your hotel for checkin. Explore Gamcheon Culture Village or take a stroll along Haeundae Beach. The rest of the day is free for leisure."
+        },
+        {
+          "title": "DAY 06: BUSAN CITY DAY TOUR",
+          "description": "Begin the day with a 9:30 am hotel pick-up for a comprehensive Busan city tour, featuring the serene Haedong Yonggungsa Temple, the scenic Haeundae Blue Line Train, Songdo Skywalk & Cable Car, the colorful Gamcheon Culture Village, and the bustling Jagalchi Market, with a drive-by glimpse of BIFF Square. Conclude the tour with a drop-off at your hotel by 6:30 pm. Night is free to explore and shop on your own."
+        },
+        {
+          "title": "DAY 07: BUSAN TO SEOUL",
+          "description": "Transfer from Busan to Seoul, followed by a drop-off at the hotel for check-in. Begin your exploration with a visit to Jeondeungsa Temple, one of Korea’s oldest Buddhist temples, known for its serene atmosphere and intricate architecture. Later, explore Bukchon Hanok Village, a charming neighborhood filled with traditional Korean houses, offering a glimpse into the city's rich history and culture. The rest of the day is free for shopping and leisure."
+        },
+        {
+          "title": "DAY 08: DMZ Tour (Demilitarized Zone)",
+          "description": "See the highlights of the DMZ stress-free on a half-day sightseeing tour from Seoul. After comfortable transfer from convenient pickup locations, your group will visit Imjingak Pyeonghwa-Nuri Park and the Bridge of Freedom. Next, tour the DMZ, Third Tunnel, and Dora Observatory. From beginning to end, your guide will provide detailed commentary to ensure an immersive and informative experience. Return to Seoul with plenty of time to enjoy the evening as you wish."
+        },
+        {
+          "title": "DAY 09: DEPARTURE TO INDIA",
+          "description": "Check-out and Transfer from the Hotel to Incheon Airport Transfer depending on flight timing. Pass through immigration and security. Board your international flight to India."
+        }
+      ],
+      "inclusions": [
+        "Return Airfare and Airport taxes from Bangalore in Economy Class",
+        "08 Nights’ accommodation in 4-star basis",
+        "All transfers as per the itinerary",
+        "Continental Breakfasts",
+        "All sightseeing as mentioned in the Itinerary",
+        "Overseas Travel Insurance",
+        "Domestic Flights",
+        "All tips, road tolls, and taxes at the destination included",
+        "Applicable GST",
+        "TCS"
+      ],
+      "exclusions": [
+        "Any other services not mentioned under inclusions",
+        "Lunch & Dinner",
+        "Porterage"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/wonders-of-south-korea.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "689ddc372f76dbeac98d9166",
+  "checkedOn": "2026-09-09"
+}

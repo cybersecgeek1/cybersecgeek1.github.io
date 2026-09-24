@@ -1,0 +1,59 @@
+{
+  "slug": "mauritius-escape",
+  "description": "Experience Mauritius in 5 days with RL Tours & Travels. Visit La Citadelle, Champs de Mars, Floreal, Trou aux Cerfs volcano, Grand Bassin, Vallee des Couleurs, and Ile Aux Cerfs Island. Enjoy a luxury resort stay with meals, private transfers, flights, and visa included – your perfect tropical escape",
+  "highlights": [
+    "* Warm welcome & private transfer to resort North Tour: La Citadelle, Champs de Mars, Caudan Waterfront, Bagatelle Mall Floreal Shopping Town: Diamond & Ship Model Factory Trou aux Cerfs Volcano Crater visit Grand Bassin (Ganga Talao) Temple & Holy Lake visit Vallee des Couleurs – 23-colored earth & waterfalls Ile Aux Cerfs Island tour with optional parasailing."
+  ],
+  "variants": [
+    {
+      "name": "4 nights / 5 days",
+      "days": 5,
+      "nights": 4,
+      "itinerary": [
+        {
+          "title": "DAY 01: ARRIVE MAURITIUS",
+          "description": "On arrival, our representative greets you at the 'meeting point' at the exit after immigration and customs and transfers you comfortably to your hotel (check-in after 1400hrs). \nEnjoy Dinner at Hotel and Overnight Stay at Hotel"
+        },
+        {
+          "title": "DAY 02: NORTH TOUR",
+          "description": "Breakfast at Hotel \nToday we take you for an exciting sightseeing tour covering NORTH TOUR. \nDrive through different places of worship (Chinese Pagoda, Cathedrals). \nLater Photo stop at La Citadelle - the best place for a panoramic view of the whole Capital City & drive down to the race track of Champs de Mars - the 2nd oldest race track in the world. \nLater, stop for shopping at the central market, the Caudan Waterfront & Bagatelle Shopping Mall – \nLater return to hotel. \nDinner and Overnight at hotel."
+        },
+        {
+          "title": "DAY 03: CENTRAL AND SOUTH WEST TOUR",
+          "description": "Breakfast at Hotel \nToday we take you for an exciting sightseeing tour covering CENTRAL AND SOUTH WEST TOUR. \nPick up from the hotel & head to Floreal - well known shopping town - Visit the ship model & Diamond factory. \nAfter that drive to the crater of Trou aux Cerfs, the crater of an extinct volcano and then reach Grand Bassin (Ganga Talao) for a visit of the temples and the holy lake. \nYou will later visit Vallee des Couleurs - its 23 coloured earths and its spectacular waterfalls. \nLater proceed to hotel. \nDinner and Overnight at hotel."
+        },
+        {
+          "title": "DAY 04: ILE AUX CERF’S ISLAND TOUR",
+          "description": "Breakfast at Hotel \nOpen your eyes to the blue sea this morning. After breakfast, we leave for the ILE AUX CERFS ISLAND (Deer Island). Off the east coast, Ile Aux Cerf’s is one of the islands in Mauritius. The island has two restaurants, a boat house and miles of beautiful beaches. \nEnjoy Para sailing here (optional) and thrill yourself. \nLater proceed to hotel. \nDinner and Overnight at hotel"
+        },
+        {
+          "title": "DAY 05: DEPARTURE",
+          "description": "Breakfast at Hotel \nCheck out from Hotel and Transfer to Airport for Departure Flight \nTour Ends"
+        }
+      ],
+      "inclusions": [
+        "04 Night Accommodation in Mauritius.",
+        "Daily Breakfast & Dinner at Hotel.",
+        "Return Airport Transfers on Private basis – Mauritius.",
+        "One full day North Tour on Private basis.",
+        "One full day Central and South West Tour on Private basis",
+        "One full day to Ile aux Cerfs Island including boat transfers on Private basis",
+        "Mauritius Free VISA on Arrival",
+        "Travel Insurance",
+        "International Flight Tickets – Mumbai to Mauritius to Mumbai (Direct Flights)",
+        "GST and TCS."
+      ],
+      "exclusions": [
+        "Lunch",
+        "PCR Test or Antigen test on Arrival day (Pay at Airport).",
+        "PCR Test before departure from Mauritius (Pay at Hotel).",
+        "Any other expenses not mentioned under the Inclusions."
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/mauritius-escape.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a2c9a62f76dbeac98d9563",
+  "checkedOn": "2026-09-09"
+}

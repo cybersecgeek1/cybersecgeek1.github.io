@@ -1,0 +1,78 @@
+{
+  "slug": "japan-golden-route",
+  "description": "Step into the Land of the Rising Sun with RL Tours & Travels’ Japan October 2025 Tour. Explore Tokyo’s landmarks, enjoy a Mt. Fuji day trip, and experience the magic of Disneyland. Ride the bullet train to Kyoto’s Golden Pavilion and Bamboo Grove, visit Nara’s temples and deer park, and end in Osaka with its castles, gardens, and lively streets. A perfect blend of culture, history, and fun—crafted with 4★ comfort and expert guidance.",
+  "highlights": [
+    "* Tokyo: Ueno Park, Asakusa Temple, Nakamise Street, Imperial Palace, Tokyo Tower, Odaiba.",
+    "* Mt. Fuji: Oshino Hakkai Springs, Lake Kawaguchiko Cruise, Ropeway views.",
+    "* Disneyland Tokyo: Full-day adventure.",
+    "* Kyoto: Arashiyama Bamboo Grove, Golden Pavilion, Philosopher’s Path.",
+    "* Nara: Todai-ji Temple & Deer Park.",
+    "* Osaka: Osaka Castle, Nishinomaru Garden, Dotonbori Street, Umeda Sky Building Floating Garden."
+  ],
+  "variants": [
+    {
+      "name": "7 nights / 8 days",
+      "days": 8,
+      "nights": 7,
+      "itinerary": [
+        {
+          "title": "DAY 01: INDIA –TOKYO",
+          "description": "TRANSFER FROM TOKYO AIRPORT TO CITY \nSTANDARD CHECK-IN TIME TO HOTEL 15:00 HRS \nDAY AT LEISURE \nOVERNIGHT IN TOKYO"
+        },
+        {
+          "title": "DAY 02: FULL DAY TOKYO CITY TOUR",
+          "description": "DEPART TO TOKYO FULL DAY CITY TOUR."
+        },
+        {
+          "title": "DAY 03: TOKYO – MT FUJI –TOKYO",
+          "description": "DEPART TO DAY TOUR OF MT FUJI \nOSHINO HAKKAI (SPRINGS FROM MT. FUJI) Oshino Hakkai are part of the Mt. Fuji UNESCO World Cultural Heritage site, designated in 2013. The ponds were originally known as the Fujisan Nemoto Hakko Sacred Grounds, or the Moto-Hakko. Eight is a significant number in Buddhism, and making a circuit of the eight ponds was a major part of Mt. \nLAKE KAWAGUCHIKO CRUISE \nMT. FUJI PANOROMIC ROPE WAY \nDEPART TO TOKYO \nREACH TOKYO \nOVERNIGHT IN TOKYO"
+        },
+        {
+          "title": "DAY 04: DISNEY LAND TOKYO",
+          "description": "FULL DAY AT DISNEY LAND TOKYO \nOVERNIGHT IN TOKYO"
+        },
+        {
+          "title": "DAY 05: TOKYO - KYOTO + KYOTO TOUR",
+          "description": "DEPART TO KYOTO BT TRAIN (APPROX 5-6 HRS) \nARASHIYAMA BAMBOO GROVE Bamboo Forest, Arashiyama Bamboo Grove or Sagano Bamboo Forest, is a natural bamboo forest in Arashiyama, Kyoto, Japan. The forest consists mostly of mōsō bamboo and has several pathways for tourists and visitors. The Ministry of the Environment considers it a part of the soundscape of Japan \nKINKAKU-JI GOLDEN PAVILION This article is about a Buddhist temple in Kyoto, Japan. For other topics translated as \"Temple of the Golden Pavilion\" or \"Golden Pavilion Temple\" \nPHILISOPHER PATH The Philosopher's Walk is a pedestrian path that follows a cherry-tree-lined canal in Kyoto, Japan between Ginkaku-ji and Nanzen-ji. First opened in 1890 and extended again in 1912, the path follows the course of a shallow irrigation channel bringing water from the Lake Biwa Canal. (CITY TOUR BASED ON THE TIME OF ARRIVAL) \nOVERNIGHT IN KYOTO"
+        },
+        {
+          "title": "DAY 06: KYOTO - NARA (Full Day City Tour of Nara and Osaka)",
+          "description": "DEPART TO NARA \nTODAI-JI TEMPLE & DEER PARK Tōdai-ji is a Buddhist temple complex that was once one of the powerful Seven Great Temples, located in the city of Nara, Japan. \nPROCEED TO OSAKA \nOSAKA CASTLE (PHOTOSTOP) \nNISHINOMARU GARDEN Nishinomaru Garden is in Osaka Castle. It is a beautiful Garden with 600 Sakura trees. It is one of the most beautiful places to go to in the springtime in Osaka. It is especially nice with its beautiful laws and breathtaking cherry blossoms. \nOVERNIGHT IN KYOTO"
+        },
+        {
+          "title": "DAY 07: KYOTO – OSAKA",
+          "description": "VISIT OSAKA CASTLE* a Japanese castle in Chūō-ku, Osaka, Japan. The castle is one of Japan's most famous landmarks and it played a major role in the unification of Japan during the sixteenth century of the Azuchi-Momoyama period. \nSTROLL AROUND SHINSAIBASHI & DOTONBORI STREET \nVISIT UMEDA SKY BUIDLING FLOATING GARDEN* Umeda Sukai Biru) is a two-tower mixed-use skyscraper located in Osaka, Japan. Located in the outskirts of Umeda business district in Kita-ku, Osaka, the Umeda Sky Building consists of two 40-story towers that connect at their two uppermost stories, which are interconnected via glass bridges with escalators and elevators which crosses the tower's open atrium space in the ground floor area.[2] It is currently the fifteenth-tallest building in the prefecture, and is one of the city's most recognizable landmarks \nOVERNIGHT IN OSAKA"
+        },
+        {
+          "title": "DAY 08: DEPARTURE TO INDIA",
+          "description": "CHECK-OUT OF THE HOTEL \nDEPART TO AIRPORT"
+        }
+      ],
+      "inclusions": [
+        "07 Nights at 4* Premium Hotel.",
+        "Breakfast + Dinner on mentioned days",
+        "Tours Mentioned above",
+        "Bullet train ticket (Reserved Seat) as mentioned in itinerary",
+        "Entrance Fee",
+        "Guide Tips",
+        "1 X 500 ml Water Bottle each Day",
+        "International Flight tickets.",
+        "Visa fee",
+        "Travel Insurance",
+        "GST"
+      ],
+      "exclusions": [
+        "TCS",
+        "Optional & Add-On tours unless mentioned otherwise.",
+        "Lunch",
+        "Hotel surcharges (if applicable) during high / festive season to be paid extra per person.",
+        "Porterage at hotels, airports and seaports, tips, laundry, wines, mineral water, telephone charges, all items of personal nature and also food and drinks not forming part of the touring group’s menu. Anything not specifically mentioned in ‘What Your Tour Price Includes’ box."
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/japan-golden-route.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a041be2f76dbeac98d92c0",
+  "checkedOn": "2026-09-09"
+}

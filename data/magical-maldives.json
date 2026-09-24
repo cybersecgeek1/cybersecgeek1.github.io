@@ -1,0 +1,47 @@
+{
+  "slug": "magical-maldives",
+  "description": "The Maldives is more than just a destination – it’s a dream carved in blue and white. With endless shades of ocean, secluded islands, luxury resorts, and crystal-clear lagoons, it’s the ultimate getaway for couples, families, and beach lovers.",
+  "highlights": [
+    "* Stay in iconic Overwater or Beach Villas",
+    "* Enjoy a romantic Sunset Cruise with Champagne",
+    "* Private Candlelight Dinner by the Beach",
+    "* Full-day Island Hopping Tour",
+    "* Snorkeling in Coral Reefs & Water Sports",
+    "* Spa Therapy with ocean views",
+    "* All Meals Included (Resort-based meal plans)",
+    "* Hassle-free Airport Transfers"
+  ],
+  "variants": [
+    {
+      "name": "5 nights / 6 days",
+      "days": 6,
+      "nights": 5,
+      "itinerary": [
+        {
+          "title": "Day 1",
+          "description": "Arrival"
+        },
+        {
+          "title": "Day 2",
+          "description": "Beach Tour"
+        }
+      ],
+      "inclusions": [
+        "Round trip flights",
+        "Breakfast",
+        "Dinner",
+        "GST"
+      ],
+      "exclusions": [
+        "Lunch",
+        "Personal Expenses",
+        "TCS"
+      ]
+    }
+  ],
+  "itineraryFile": null,
+  "itineraryFormat": null,
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "689462b52f76dbeac98d872d",
+  "checkedOn": "2026-09-09"
+}

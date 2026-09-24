@@ -1,0 +1,52 @@
+{
+  "slug": "enchanting-ooty-hills",
+  "description": "Drive from Bangalore to Ooty – Scenic route via Bandipur National Forest, evening visit to Botanical Garden & Ooty Lake. Coonoor Sightseeing – Sims Park, Dolphin’s Nose, Highfield Tea Factory, Tiger Hill, Lamb’s Rock, Catherine Falls. Departure to Bangalore – End of tour with memories.",
+  "highlights": [
+    "* Drive from Bangalore to Ooty – Scenic route via Bandipur National Forest, evening visit to Botanical Garden & Ooty Lake.",
+    "* Coonoor Sightseeing – Sims Park, Dolphin’s Nose, Highfield Tea Factory, Tiger Hill, Lamb’s Rock, Catherine Falls.",
+    "* Departure to Bangalore – End of tour with memories."
+  ],
+  "variants": [
+    {
+      "name": "2 nights / 3 days",
+      "days": 3,
+      "nights": 2,
+      "itinerary": [
+        {
+          "title": "Day 1: BANGALORE TO OOTY",
+          "description": "Bangalore to Ooty. En-route pass by Bandipur National Forest. On arrival to Ooty check into hotel. Early evening visit Botanical Garden & Ooty Lake."
+        },
+        {
+          "title": "Bangalore to Ooty. En-route pass by Bandipur National Forest. On arrival to Ooty check into hotel. Early evening visit Botanical Garden & Ooty Lake.",
+          "description": "After Breakfast, Begin your day by visiting famous attractions of Conor. Visit :- sims Park, Dolphin Nose, High feel tea factory, tiger hill, cemetery lass falls, lams Rock etc."
+        },
+        {
+          "title": "DAY 3: OOTY TO BANGALORE",
+          "description": "Back to Home with Happy Memory. After Breakfast, check out from Hotel and proceed for Return Journey"
+        }
+      ],
+      "inclusions": [
+        "Above mentioned/base category room accommodation on Double /Triple sharing basis.",
+        "Pickup and drop from Airport/Railway station/Bus station.",
+        "All sightseeing, land transfer & inter hotel transfer.",
+        "Drivers bata, toll, parking, road tax, fuel charges.",
+        "Accommodation as mentioned with breakfast."
+      ],
+      "exclusions": [
+        "Any kind of amendments in confirmed booking would be made as per the norms and conditions of hotels.",
+        "12:00 noon is the time for check in and checkout",
+        "Personal expenses like telephone calls, laundry, tips, liquor etc.",
+        "Other items not included in expenses comprises",
+        "Guide and entrance charges at the time of sightseeing",
+        "Air or train fare if not included",
+        "Any thing not mentioned in above Inclusions",
+        "GST"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/enchanting-ooty-hills.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "689db5f72f76dbeac98d8ff2",
+  "checkedOn": "2026-09-09"
+}

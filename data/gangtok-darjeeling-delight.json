@@ -1,0 +1,55 @@
+{
+  "slug": "gangtok-darjeeling-delight",
+  "description": "Discover the magic of the Eastern Himalayas with our 6-day Gangtok – Darjeeling tour.",
+  "highlights": [
+    "Activities"
+  ],
+  "variants": [
+    {
+      "name": "4 nights / 5 days",
+      "days": 5,
+      "nights": 4,
+      "itinerary": [
+        {
+          "title": "DAY 01: IXB AIRPORT – GANGTOK",
+          "description": "Upon arrival at Bagdogra Airport meet & greet, then transfer to Gangtok. \nOn arrival at Gangtok, check-in to hotel & enjoy rest of the day at leisure. \nLunch on the way to Gantok. (on your own) \nEnjoy overnight stay in Gangtok."
+        },
+        {
+          "title": "DAY 02: GANGTOK - TSOMGO LAKE & BABA MANDIR – GANGTOK",
+          "description": "After a delicious breakfast at hotel visit Tsomgo Lake (12,400 ft.) & Baba Mandir (13,200 ft.) which is 55 kms one way from Gangtok city. \nEnjoy the evening at leisure - Shop around at M.G. Marg & explore the city on your own. \nEnjoy overnight stay in Gangtok."
+        },
+        {
+          "title": "DAY 03: GANGTOK SIGHTSEENG – DARJELLING",
+          "description": "After a delightful breakfast start for full day sightseeing \nIn 1st Half tour - Darap village, Rimbi water Falls, Sewaro Rock Garden, Khecheopalri Lake & Khangchendzongha waterfalls. \nIn afternoon start for 2nd half tour - Pemayangtse Monastery, Rabdantse Ruins, New Halipad Ground. \nSpend the evening at leisure. \nEnjoy overnight stay in Pelling."
+        },
+        {
+          "title": "DAY 04: DARJEELING LOCAL SIGHTSEEING",
+          "description": "Be a witness of the spectacular sunrise over Mt. Kangchenjunga (28,208 ft. Worlds 3rd highest peak at around 4 am) at Tiger Hill early in the morning (subject to permit & weather conditions). \nAfter a sumptuous breakfast thrill yourself by visiting World famous Ghoom Monastery and Batasia Loop. Also visit Himalayan Mountaineering Institute, P.N. Zoological Park (Thursday closed), Tenzing Rock, Tibetan Refugee self-help Centre (Sunday closed), Tea Garden (outer view), Japanese Temple, Peace Pagoda and Ropeway (Ticket cost not included and directly payable by guest). \nIn evening, explore the Mall on your own & shop around. \nEnjoy overnight stay in Darjeeling."
+        },
+        {
+          "title": "DAY 05 – DEPARTURE",
+          "description": "After breakfast checkout and proceed to the airport. \nTour Ends"
+        }
+      ],
+      "inclusions": [
+        "4 Nights’ Accommodation",
+        "Meal Plan on Breakfast",
+        "Vehicle for 05 Days",
+        "Tours and Transfers on Private basis",
+        "Sightseeing as per the Itinerary",
+        "Return Flight fares inclusive of taxes",
+        "GST"
+      ],
+      "exclusions": [
+        "Any expenses not mentioned under the Inclusions",
+        "Lunch & Dinner",
+        "Entrance fees not included"
+      ]
+    }
+  ],
+  "itineraryFile": null,
+  "itineraryFormat": null,
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "689d9b482f76dbeac98d8edd",
+  "checkedOn": "2026-09-09"
+}

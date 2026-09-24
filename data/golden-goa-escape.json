@@ -1,0 +1,57 @@
+{
+  "slug": "golden-goa-escape",
+  "description": "Enjoy a fun-filled 4 Nights / 5 Days Goa Tour with RL Tours and Travels. Explore the colorful streets of Panaji and the historic charm of Old Goa, relax on North Goa’s beautiful beaches, and enjoy leisure time at your resort. Visit local markets, try delicious Goan food, and experience the nightlife at Baga Beach. A perfect trip for families, couples, and friends to enjoy culture, adventure, and relaxation",
+  "highlights": [
+    "* Arrival & Hotel Leisure – Check-in, explore the pool, games room, and nearby markets.",
+    "* South Goa City Tour – Visit Fontainhas, Sao Tome, Old Goa, Basilica of Bom Jesus, and colonial streets.",
+    "* Leisure Day – Relax at your hotel or explore Goa at your own pace.",
+    "* North Goa Beaches Tour – Visit Calangute, Palolem, Patnem, Anjuna Beach, and Baga nightlife.",
+    "* Departure – Take home warm memories of Goa"
+  ],
+  "variants": [
+    {
+      "name": "4 nights / 5 days",
+      "days": 5,
+      "nights": 4,
+      "itinerary": [
+        {
+          "title": "DAY 1: DEPARTURE FROM BANGALORE TO GOA",
+          "description": "Pick up from the Goa Airport and drop to Hotel \nCheck in to hotel and Rest in hotel - enjoy pool, game room and other near around market area of hotel. \nOvernight stay at Hotel"
+        },
+        {
+          "title": "DAY 02: SOUTH GOA CITY TOUR",
+          "description": "Breakfast at Hotel \nHalf Day South Goa Tour Dig into Goa’s colonial Portuguese roots with a day in the current capital of Panaji (Panjim) and the former capital in Old Goa (Ela). Start the morning wandering the cobbled streets of Fontainhas and Sao Tome where the old mansions and church buildings date back to the mid-eighteenth century. Afternoon, catch an auto rickshaw to Old Goa, once a great trading capital of Asia. Be sure to stop by the Basilica of Bom Jesus, home of the bodily remains of Saint Francis Xavier, founder of the Jesuit order and one of the first missionaries to visit India. \nOvernight stay at Hotel"
+        },
+        {
+          "title": "DAY 03: DAY FOR LEISURE",
+          "description": "Breakfast at Hotel \nDay for Leisure - Enjoy on your own."
+        },
+        {
+          "title": "DAY 04: EXPLORING THE BEACHES OF NORTH GOA CITY TOUR",
+          "description": "Breakfast at Hotel \nHalf Day North Goa Tour Highly developed Calangute Beach is the place to be for a lively atmosphere and nearly any water sport you could dream of. If your ideal beach vacation involves more peace, spend the day lounging on the white sands of Palolem or Patnem. For sun and shopping, head over to Anjuna Beach for its weekly Wednesday flea market. Once the sun goes down, get in touch with Goa’s party roots with a night at Baga Beach, where the dancing and revelry continue well into the early hours of the morning. \nOvernight stay at Hotel"
+        },
+        {
+          "title": "DAY 5: DEPARTURE",
+          "description": "You depart from Goa with the memories of your tour arranged by R L TOURS AND TRAVELS."
+        }
+      ],
+      "inclusions": [
+        "04 Night Accommodation at the Hotel",
+        "Daily Breakfast",
+        "02 Airport Transfers & 02 days Sightseeing tour as mentioned in the itinerary.",
+        "All Tours and Transfers as per the Itinerary.",
+        "Return Flight tickets Inclusive of Taxes",
+        "GST"
+      ],
+      "exclusions": [
+        "Any expenses other than mentioned in the Inclusions",
+        "Lunch and Dinner not Included"
+      ]
+    }
+  ],
+  "itineraryFile": null,
+  "itineraryFormat": null,
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "689d9f8e2f76dbeac98d8f22",
+  "checkedOn": "2026-09-09"
+}

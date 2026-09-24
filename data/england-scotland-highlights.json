@@ -1,0 +1,81 @@
+{
+  "slug": "england-scotland-highlights",
+  "description": "Explore London, Glasgow & Edinburgh in 7 nights – from royal palaces and Stonehenge to Scottish castles, lochs, and the legendary Highlands",
+  "highlights": [
+    "* London City Tour – Buckingham Palace, Big Ben, Tower Bridge & London Eye",
+    "* Thames River Cruise",
+    "* Day Trip – Windsor Castle, Stonehenge & Bath",
+    "* Train Ride from London to Glasgow",
+    "* Glasgow Highland Tour – Standing Stones, Inveraray & Kilchurn Castles",
+    "* Edinburgh City Tour – Castle, Royal Mile, Scott Monument & Holyroodhouse",
+    "* Full-day Highland Tour – Glencoe, Loch Ness, Ben Nevis & Fort William",
+    "* Scenic Stops – Loch Lomond, Pitlochry & Cairngorms National Park"
+  ],
+  "variants": [
+    {
+      "name": "7 nights / 8 days",
+      "days": 8,
+      "nights": 7,
+      "itinerary": [
+        {
+          "title": "DAY 1: ARRIVAL TO LONDON",
+          "description": "Upon arrival in London, our representative will meet you at the airport and transfer you to your hotel in a private vehicle. After check-in, take some time to relax."
+        },
+        {
+          "title": "DAY 2: LONDON CITY TOUR & THAMES RIVER CRUISE",
+          "description": "After breakfast at the hotel, embark on a city sightseeing tour of London, covering some of the city's most iconic landmarks in the comfort of a private vehicle with a knowledgeable guide. Visit Buckingham Palace, where you can witness the famous Changing of the Guard ceremony. Admire the grandeur of Big Ben and the Houses of Parliament, and take in the stunning views from the London Eye. Explore the historic Tower Bridge and the Tower of London, home to the Crown Jewels. Later, enjoy a scenic Thames River Cruise, offering breathtaking views of HMS Belfast, Shakespeare’s Globe, Tate Modern, and the Tower of London. The cruise operates between Westminster and the Tower of London, providing a unique perspective of the city with live commentary. After a day of exploration, return to the hotel for an overnight stay."
+        },
+        {
+          "title": "DAY 3: LONDON- STONEHENGE – BATH",
+          "description": "London boasts fabulous day trips, but many require your own transportation. Visit three iconic sites— Stonehenge, Windsor, and Bath—during this full-day coach tour. Start at Windsor Castle for a tour of the State Apartments and St. George’s Chapel. Then continue to the mysterious, UNESCO-listed Stonehenge. Finally, arrive in Bath, known for its elegant Georgian architecture. Upgrade to include entry to Windsor Castle or the Roman Baths. Tour with All Entry Fees Incl: Stonehenge, Windsor Castle and Bath Day Trip from London with English speaking guide. Including entry fees to Windsor Castle, Stonehenge and Roman Baths."
+        },
+        {
+          "title": "DAY 4 – LONDON TO GLASGOW BY TRAIN",
+          "description": "After breakfast check out from hotel and transfer to train station. \nUpon arrival transfer to hotel \nCheck in to hotel and explore the city by your own \nBack to hotel \nOvernight stay at Glasgow"
+        },
+        {
+          "title": "DAY 5: GLASGOW",
+          "description": "Standing Stones, Inveraray and Kilchurn Castles & Highland Tour starting Glasgow Check out standing stones that are believed to be over 5000 years old, plus have more adventures in the Scottish Highlands on this small, intimate-group tour. Your guide has the gift of gab and can tell stories the entire tour. You also visit Inveraray, Kilchurn Castles, and more. Places to visit – Glasgow, Balloch, Loch Lomond and The Trossachs National Park, Luss, Tarbet (Pass By), Arrochar (Pass By), Rest and be Thankful (Pass By), Inveraray Castle & Gardens, Dunadd Fort (Pass By), Kilmartin Glen, Loch Awe, Lochgilphead, Kilchurn Castle, Tyndrum, Crianlarich (Pass By)."
+        },
+        {
+          "title": "DAY 6: GLASGOW TO EDINBURGH – CITY TOUR",
+          "description": "After breakfast at the hotel, check out and proceed for your transfer from Glasgow to Edinburgh. Upon arrival, begin a guided city tour of Edinburgh, exploring the historical and cultural heart of Scotland. Visit the majestic Edinburgh Castle, perched atop Castle Rock, offering stunning views of the city. Walk along the Royal Mile, lined with charming shops, historic sites, and street performers. Continue to view the Palace of Holyroodhouse (official residence of the British monarch in Scotland), stop by the iconic Scott Monument, and enjoy the tranquil surroundings of Princes Street Gardens. Return back to the hotel in the evening. Overnight at Edinburgh."
+        },
+        {
+          "title": "DAY 7: FULL-DAY TOUR – LOCH NESS, GLENCOE & THE HIGHLANDS",
+          "description": "After breakfast, proceed for a scenic full-day guided coach tour through the stunning Scottish Highlands. Begin with a brief stop at Callander, known as the \"Gateway to the Highlands\", before entering Loch Lomond & The Trossachs National Park. Pass by majestic landscapes and hear tales of legendary figures like William Wallace and Rob Roy. Continue to Glencoe, a hauntingly beautiful valley and the site of the infamous 17th-century massacre. Then drive through Fort William, passing by Ben Nevis, the highest mountain in the UK. Arrive at Fort Augustus on the shores of Loch Ness, where you have the option to enjoy a 1-hour cruise in search of the legendary \"Nessie\" (payable on the spot). Later, stop at the Commando Memorial, then pass through the Cairngorms National Park. Enjoy a short stop at the charming Victorian town of Pitlochry, before returning to Edinburgh via views of the iconic Forth Bridges. Return back to the hotel in the evening. Overnight at Edinburgh."
+        },
+        {
+          "title": "DAY 8: DEPARTURE",
+          "description": "Check out and drive to airport for your flight back home. We hope you take back many happy memories of your holiday. We would like you to spare a few minutes of your time to write and tell us how you enjoyed your holiday and any suggestions you may have. Tour Ends with R L TOURS AND TRAVELS."
+        }
+      ],
+      "inclusions": [
+        "03 Night Accommodation in London.",
+        "02 Night Accommodation in Glasgow.",
+        "02 Night Accommodation in Edinburgh",
+        "Daily Breakfast.",
+        "All Airport Transfer Services as per the itinerary.",
+        "All the Tours and Transfers as per the Itinerary.",
+        "All entrance fees mentioned in the itinerary.",
+        "London- Stonehenge – Bath.",
+        "London To Glasgow by Train.",
+        "Glasgow City Tour.",
+        "Visa.",
+        "Insurance.",
+        "International flight."
+      ],
+      "exclusions": [
+        "Items of a personal nature such as alcoholic drinks, cold drinks, laundry.",
+        "Any others expenses which are not mentioned at the included section.",
+        "Lunch & Dinner.",
+        "TCS & GST."
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/england-scotland-highlights.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a813732f76dbeac98d99c9",
+  "checkedOn": "2026-09-09"
+}

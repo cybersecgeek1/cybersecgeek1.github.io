@@ -1,0 +1,85 @@
+{
+  "slug": "paris-to-switzerland",
+  "description": "Journey from Paris to the Swiss Alps – explore iconic landmarks, Disneyland, the Louvre, and Eiffel Tower, then ascend to Jungfraujoch and Mount Titlis for unforgettable alpine adventures",
+  "highlights": [
+    "* Paris City Tour – Arc de Triomphe, Champs Elysees & Opera",
+    "* Eiffel Tower (3rd Level) & River Seine Cruise",
+    "* Louvre Museum (Mona Lisa & masterpieces)",
+    "* French Perfumery Visit",
+    "* Disneyland Paris Theme Park",
+    "* Jungfraujoch Excursion – Ice Palace & Sphinx Terrace",
+    "* Mount Titlis – Rotair Gondola & Ice Flyer Ride",
+    "* Zurich City Tour & Lindt Chocolate Shop"
+  ],
+  "variants": [
+    {
+      "name": "7 nights / 8 days",
+      "days": 8,
+      "nights": 7,
+      "itinerary": [
+        {
+          "title": "DAY 01: INDIA –PARIS + RIVER SEINE CRUISE+ EIFFEL TOWER VISIT",
+          "description": "Continue onto Paris, one of the most exciting and popular cities of Europe, renowned for its fashion, perfumes, and of course the most talked about French champagne and wines. \nOn arrival in Paris, we check-in at the hotel. \nIn the evening enjoy an amazing cruise on the River Seine - admire the spectacular facades from your covered boat, \nProceed to visit Eiffel Tower - the third floor to witness a spectacular panoramic view of the city. \nOvernight stay at Hotel, Paris"
+        },
+        {
+          "title": "DAY 02: PARIS CITY TOUR + LOUVRE MUSEUM",
+          "description": "Proceed to Paris City Tour - Hotel des Invalides, Arc de Triomphe, Champs Elysees, Place de la Concorde, and the Opera. \nThen visit the Louvre Museum, where you can see the famous Mona Lisa painting by Leonardo Da Vinci. \nLater afternoon, visit a French Perfumery to see a demonstration of how French perfumes are made. \nOvernight stay at Hotel, Paris"
+        },
+        {
+          "title": "DAY 03 - DISNEYLAND PARIS THEME PARK",
+          "description": "Experience a day full of excitement at this popular amusement park. You may choose between Disney Park and enjoy the several rides OR you may visit the Disney Studios and be astounded by the outstanding stunt shows, watch a film being made and see real-life sets used for creating blockbuster movies. \nOvernight stay at Hotel, Paris"
+        },
+        {
+          "title": "DAY 04 - PARIS - ZURICH – LUCERNE",
+          "description": "Arrive in Zurich and then Travel to lucerne \nDepart for Interlaken - a mecca for visitors who never have enough of its spectacular scenery. \nDay at leisure to explore Interlaken's Hoheweg- an inviting 700 meter long boulevard with hotels, cosy cafes, fashion boutiques, watch and jewellery stores. \nOvernight in Lucerne Hotel"
+        },
+        {
+          "title": "DAY 05: LUCERNE – JUNGFRAUJOCH",
+          "description": "Depart on an excursion from Interlaken to Jungfraujoch- Top of Europe. This memorable train trip from Interlaken Ost takes you via Lauterbrunnen and Wengen to the Kleine Scheidegg, at the foot of the famous Eiger North Wall. Then ascend by the Jungfrau Railway to the magnificent mountain world of eternal ice and snow, Jungfraujoch-at 3454mts, the highest railway station in Europe. \nVisit the Ice Palace and Sphinx Terraces offering breathtaking views of the Aletsch Glacier, the longest glacier in the Alps. Overnight in Lucerne Hotel"
+        },
+        {
+          "title": "DAY 06: LUCERNE - ZURICH",
+          "description": "Welcome to Zurich – Switzerland! \nDay is free for you on your own to explore Switzerland on your own. \nVisit legendary landmarks like the sophisticated Bahnhofstrasse and admire the shimmering surface of Lake Zurich, the sacred St Peter’s Church and the charming Old Town. \nA visit to the Chocolate Lindt Shop! \nOvernight stay at hotel in Zurich"
+        },
+        {
+          "title": "DAY 07: MT. TITLIS EXCURSION WITH SWISS PASS",
+          "description": "A memorable experience awaits you as you depart on an excursion to the glacier paradise of Mount Titlis. Ascend in the world's first revolving gondola ROTAIR, ride the spectacular ice flyer chairlift and see the ice grotto. \nOvernight stay at hotel in Zurich"
+        },
+        {
+          "title": "DAY 08: DEPARTURE TO INDIA",
+          "description": "Early Breakfast at Hotel \nCheck out and proceed to Zurich Airport for your departure flight \nTour Ends"
+        }
+      ],
+      "inclusions": [
+        "02 Night Stay in Zurich",
+        "02 Night Stay in Interlaken",
+        "03 Night Stay in Paris",
+        "Breakfast on Mentioned days",
+        "All the Tours and Transfers as per the Itinerary",
+        "All tips, road tolls, and taxes at the destination included",
+        "Eiffel Tower entry ticket",
+        "River Seine Cruise",
+        "Louvre Museum entry ticket",
+        "Swiss Pass",
+        "International Air Tickets",
+        "Mount Titlis entry ticket",
+        "Jungfraujoch entry ticket",
+        "One time Visa Charges (Schengen)",
+        "Overseas Travel Insurance",
+        "Applicable GST"
+      ],
+      "exclusions": [
+        "City Tax payable at the time of check-out",
+        "Lunches and Dinner",
+        "Meals, Tips, Laundry, telephone, optional excursions and other items of a personal nature.",
+        "Cost of foreign exchange for personal use.",
+        "Any items or services not specified in the itinerary 'PACKAGE INCLUDES' head."
+      ]
+    }
+  ],
+  "itineraryFile": null,
+  "itineraryFormat": null,
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a80f0b2f76dbeac98d99a7",
+  "checkedOn": "2026-09-09"
+}

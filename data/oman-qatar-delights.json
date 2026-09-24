@@ -1,0 +1,70 @@
+{
+  "slug": "oman-qatar-delights",
+  "description": "Discover Oman & Qatar in 7 days – Muscat’s landmarks, dolphin watching, Wadi Shab, Doha’s city sights, desert safari, and Al Safliya Island water sports with RL Tours and Travels",
+  "highlights": [
+    "* Muscat City Tour – Grand Mosque, Muttrah Souq, Al Alam Palace, Bait Al Zubair Museum.",
+    "* Dolphin Watching Tour – Boat trip to spot dolphins and whales.",
+    "* Wadi Shab Adventure – Hiking, swimming in pools, Bimmah Sinkhole, White Sand Beach.",
+    "* Flight to Doha + City Tour – Corniche, Katara Cultural Village, The Pearl, Lusail Stadium, Souq Waqif.",
+    "* Full-Day Desert Safari – Dune bashing, Inland Sea photo stop, QIA desert camp.",
+    "* Water Sports Day – Dhow cruise to Al Safliya Island, banana ride, jet ski, donut ride, kayaking.",
+    "* Departure – Fly back to India with memories."
+  ],
+  "variants": [
+    {
+      "name": "6 nights / 7 days",
+      "days": 7,
+      "nights": 6,
+      "itinerary": [
+        {
+          "title": "DAY 01: ARRIVAL AT MUSCAT + HALF DAY MUSCAT CITY TOUR",
+          "description": "Arrive at Muscat international Airport. After Immigration clearance, baggage collection and customs proceed to the arrival hall to meet the representative and proceed to the Hotel. \nproceed to visit the Grand Mosque (not possible on Friday and other public holidays), highlight of the Muscat city \nKindly note, ladies to be fully covered and to carry a head scarf and men should wear trousers. \nDrive along the waterfront Corniche visiting the colourful Muttrah Souq. \nWe proceed for a photo stop to the magnificent Al Alam Palace, official palace of His Majesty Sultan Qaboos. Proceed to visit Bait Al Zubair Museum to have a glimpse of Oman's history. \nIt is impossible not to take more and more pictures. The handmade carpets, the chandeliers, the ceiling of the great dome in the main prayer room are absolute 'must sees'. \nProceed back to the Hotel"
+        },
+        {
+          "title": "DAY 02: DOLPHIN WATCHING TOUR",
+          "description": "Breakfast at the hotel. \nTransfer from the Muscat Hotel to the Marina to embark on a boat as we search the seas for Dolphins and Whales. Watching wild dolphins is a thrilling way to start the day and the lucky may even come across one of the many species of whales that can be found just a few kilometers from Muscat's rugged coast. Not every trip guarantees a sighting, but you are sure to enjoy a trip out to sea and enhance your knowledge of nature's most fascinating marine mammals. \nReturn to the Marina and proceed back to the hotel. Rest of the day at leisure on your own to explore the city or enjoy hotel facilities."
+        },
+        {
+          "title": "DAY 03: WADI SHAB +BIMMAH SINKHOLE +WHITE SAND BEACH",
+          "description": "Breakfast at the hotel. \nBegin your journey from Muscat, traveling along the scenic coastal road towards Quriyat."
+        },
+        {
+          "title": "DAY 04: TRANSFER TO DOHA + CITY TOUR",
+          "description": "Breakfast at the hotel. Breath-taking tour of Oman ends here and Drop off at Muscat International airport. We’ll meet you at Qatar Airport"
+        },
+        {
+          "title": "DAY 05: FULL DAY DESERT SAFARI TOUR",
+          "description": "No trip to Qatar is complete without experiencing dune bashing activities. This adventurous journey takes you into the heart of the desert where you will experience an exhilarating rollercoaster ride in a 4x4 vehicle. The tranquil sand dunes which rise up to 160 feet turn into a captivating and exciting ride navigated by your experienced driver. A photo stop will be provided at the Inland Sea which reveals the natural border with Saudi Arabia and displays the unusual but spectacular view of where the desert meets the sea. The tour will conclude with some time spent at QIA desert camp before you head back to the city."
+        },
+        {
+          "title": "DAY 06: WATER SPORTS",
+          "description": "A Traditional Qatari Wooden Dhow boat will take you to the Al Safliya Island Anchor the boat at the Island where there is a jetty to land on island. Enjoy the Water Sports activities between Banana ride, swimming, and kayaking at the island."
+        },
+        {
+          "title": "DAY 07: DEPARTURE",
+          "description": "Morning after breakfast; you will be transferred to the airport for your flight back home to India. Return home with the Great Memories of your tour with R L TOURS AND TRAVELS"
+        }
+      ],
+      "inclusions": [
+        "03 Nights’ accommodation in Oman",
+        "03 Nights’ accommodation in Qatar",
+        "Daily Breakfast except arrival day",
+        "Airport / Hotel / Airport PVT Basis",
+        "All tours and transfers on PVT / SIC Basis as mentioned in the itinerary",
+        "TCS & GST"
+      ],
+      "exclusions": [
+        "Lunch & Dinner not included",
+        "Any Tips – for driver & guide",
+        "Any other inclusions or activities not mentioned in the inclusions",
+        "Expenditure of a personal nature (Such as uses of Mini – Bar & Refrigerator, laundry Service, telephone call, Camera fee, Tips etc…)",
+        "Midnight surcharge"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/oman-qatar-delights.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "689deee82f76dbeac98d91fc",
+  "checkedOn": "2026-09-09"
+}

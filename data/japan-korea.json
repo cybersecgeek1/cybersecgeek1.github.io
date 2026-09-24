@@ -1,0 +1,98 @@
+{
+  "slug": "japan-korea",
+  "description": "A seamless blend of tradition and modernity awaits you! Discover Japan’s timeless temples, bamboo groves, castles, and Hiroshima’s history before flying to Korea’s Jeju Island and Seoul for palaces, folk villages, Han River cruise, and the DMZ experience.",
+  "highlights": [
+    "* Tokyo: Asakusa Temple, Ueno Park, Odaiba",
+    "* Mt. Fuji: Lake Cruise, Ropeway, Oshino Springs",
+    "* Kyoto & Nara: Bamboo Grove, Golden Pavilion, Deer Park",
+    "* Osaka: Castle, Dotonbori, Umeda Sky Deck",
+    "* Hiroshima: Peace Park & Museum",
+    "* Jeju: Volcanic landscapes, Folk Village, Beaches",
+    "* Seoul: Palaces, Han River Cruise, DMZ Tour"
+  ],
+  "variants": [
+    {
+      "name": "11 nights / 12 days",
+      "days": 12,
+      "nights": 11,
+      "itinerary": [
+        {
+          "title": "DAY 01: INDIA-TOKYO",
+          "description": "TRANSFER FROM TOKYO AIRPORT TO CITY \nSTANDARD CHECK-IN TIME TO HOTEL 15:00 HRS \nDAY AT LEISURE \nOVERNIGHT IN TOKYO"
+        },
+        {
+          "title": "DAY 02: FULL DAY TOKYO CITY TOUR",
+          "description": "BREAKFAST \nDEPART TO TOKYO FULL DAY CITY TOUR."
+        },
+        {
+          "title": "DAY 03: TOKYO – MT FUJI –TOKYO",
+          "description": "DEPART TO DAY TOUR OF MT FUJI \nOSHINO HAKKAI (SPRINGS FROM MT.FUJI) Oshino Hakkai are part of the Mt. Fuji UNESCO World Cultural Heritage site, designated in 2013. The ponds were originally known as the Fujisan Nemoto Hakko Sacred Grounds, or the Moto-Hakko. Eight is a significant number in Buddhism, and making a circuit of the eight ponds was a major part of Mt. \nLAKE KAWAGUCHIKO CRUISE \nMT.FUJI PANOROMIC ROPE WAY \nDEPART TO TOKYO \nREACH TOKYO \nOVERNIGHT IN TOKYO"
+        },
+        {
+          "title": "DAY 04: TOKYO - KYOTO + KYOTO TOUR",
+          "description": "DEPART TO KYOTO BT TRAIN(SPPRX 5-6 HRS ) \nARASHIYAMA BAMBOO GROVE Bamboo Forest, Arashiyama Bamboo Grove or Sagano Bamboo Forest, is a natural bamboo forest in Arashiyama, Kyoto, Japan. The forest consists mostly of mōsō bamboo and has several pathways for tourists and visitors. The Ministry of the Environment considers it a part of the soundscape of Japan \nKINKAKU-JI GOLDEN PAVILION This article is about a Buddhist temple in Kyoto, Japan. For other topics translated as \"Temple of the Golden Pavilion\" or \"Golden Pavilion Temple\" \nPHILISOPHER PATH The Philosopher's Walk is a pedestrian path that follows a cherry-tree-lined canal in Kyoto, Japan between Ginkaku-ji and Nanzen-ji. First opened in 1890 and extended again in 1912, the path follows the course of a shallow irrigation channel bringing water from the Lake Biwa Canal. (CITY TOUR BASED ON THE TIME OF ARRIVAL) \nOVERNIGHT IN KYOTO"
+        },
+        {
+          "title": "DAY 05: KYOTO - NARA (Full Day City Tour of Nara and Osaka)",
+          "description": "DEPART TO NARA \nTODAI-JI TEMPLE & DEER PARK Tōdai-ji is a Buddhist temple complex that was once one of the powerful Seven Great Temples, located in the city of Nara, Japan. \nPROCEED TO OSAKA \nOSAKA CASTLE (PHOTOSTOP) \nNISHINOMARU GARDEN Nishinomaru Garden is in Osaka Castle. It is a beautiful Garden with 600 Sakura trees. It is one of the most beautiful places to go to in the springtime in Osaka. It is especially nice with its beautiful laws and breathtaking cherry blossoms. \nOVERNIGHT IN KYOTO"
+        },
+        {
+          "title": "DAY 06: KYOTO – OSAKA",
+          "description": "VISIT OSAKA CASTLE* a Japanese castle in Chūō-ku, Osaka, Japan. The castle is one of Japan's most famous landmarks and it played a major role in the unification of Japan during the sixteenth century of the Azuchi-Momoyama period. \nSTROLL AROUND SHINSAIBASHI & DOTONBORI STREET \nVISIT UMEDA SKY BUIDLING FLOATING GARDEN* Umeda Sukai Biru) is a two-tower mixed-use skyscraper located in Osaka, Japan. Located in the outskirts of Umeda business district in Kita-ku, Osaka, the Umeda Sky Building consists of two 40-story towers that connect at their two uppermost stories, which are interconnected via glass bridges with escalators and elevators which crosses the tower's open atrium space in the ground floor area.[2] It is currently the fifteenth-tallest building in the prefecture, and is one of the city's most recognizable landmarks \nOVERNIGHT IN OSAKA"
+        },
+        {
+          "title": "DAY 07: OSAKA – HIROSHIMA + CITY TOUR OF HIROSHIMA + RETURN BACK TO OSAKA",
+          "description": "BREAKFAST \nDEPART TO OSAKA STATION FOR YOUR SHINKANSEN FOR HIROSHIMA \nARRIVE INTO HIROSHIMA \nHIROSHIMA PEACE PARK & ATOMIC BOMB DOME The Hiroshima Peace Memorial, originally the Hiroshima Prefectural Industrial Promotion Hall, and now commonly called the Genbaku Dome, Atomic Bomb Dome or A-Bomb Dome, is part of the Hiroshima Peace Memorial Park in Hiroshima \nHIROSHIMA PEACE MEMORIAL MUSEUM The Hiroshima Peace Memorial Museum is a museum located in Hiroshima Peace Memorial Park, in central Hiroshima, Japan, dedicated to documenting the atomic bombing of Hiroshima in World War II. The museum was established in August 1955 with the Hiroshima Peace Memorial Hall. \nOVERNIGHT IN OSAKA"
+        },
+        {
+          "title": "DAY 8: TRANSFER TO JEJU",
+          "description": "After breakfast, transfer to Osaka Airport for your flight to Jeju. Upon arrival at Jeju International Airport, proceed to the hotel for check-in. You can visit Yongduam Rock (Dragon Head Rock), a famous volcanic formation shaped like a dragon’s head, located just 10 minutes from the airport. Another great option is Dongmun Traditional Market, where you can immerse yourself in Jeju’s vibrant atmosphere, discover local delicacies, and shop for unique souvenirs. The rest of the day is free for leisure, allowing you to explore and shop at your own pace."
+        },
+        {
+          "title": "DAY 09: EAST JEJU CITY TOUR",
+          "description": "After breakfast, enjoy a 9:30 am pick-up for a captivating Jejudo Island city tour. Begin with visits to Seopjikoji and Seongsan Ilchulbong Marine Provincial Park, where you can marvel at the Haenyeo woman divers. Continue to Seongeup Folk Village to experience traditional culture, then unwind with a swim at Hamdeok Beach. Return to your Jeju hotel by evening."
+        },
+        {
+          "title": "DAY 10: TRANSFER TO SEOUL = CITY TOUR",
+          "description": "Arriving at Seoul by flight, check in your hotel. Later proceed to visit Gyeongbok palace (Deoksugung on Tuesday), National Folk museum, Bukchon Hanok Village, with DDP & Han river cruise Overnight at Seoul."
+        },
+        {
+          "title": "DAY 11 – DMZ TOUR",
+          "description": "KOREAN DEMILITARIZED ZONE Learn about the history of the Korean War & the cold war on this educational guided DMZ Tour. The Demilitarized Zone (DMZ) lies on the border between North and South Korea, and visiting outside of a guided tour is not allowed. DMZ include Imjingak Park Freedom Bridge, the 3rd Infiltration Tunnel, DMZ Exhibition Hall, Dora Observatory and Dorasan Station. Drop off at City Hall. (Tour Starts from City Centre and Tour Ends at City Hall)"
+        },
+        {
+          "title": "DAY 12 - DEPARTURE TO INDIA",
+          "description": "Post breakfast, check out from the hotel and contact your diver. He will escort you to the airport \nThe trip comes to an end on a good note. \n. Proceed towards your destination with memories to cherish for eternity."
+        }
+      ],
+      "inclusions": [
+        "11 Nights at 4* Premium Hotel.",
+        "Breakfast and Dinner on mentioned days",
+        "Tours with English speaking guide",
+        "Private Transfers",
+        "Bullet train ticket (Reserved Seat) as mentioned in itinerary – JAPAN",
+        "All transfers as per the itinerary on SIC BASIS – KOREA",
+        "Entrance Fee",
+        "Guide Tips",
+        "1 X 500 ml Water Bottle each Day",
+        "International Flight tickets.",
+        "Internal Flights",
+        "Visa fee",
+        "Travel Insurance",
+        "GST"
+      ],
+      "exclusions": [
+        "TCS",
+        "Optional & Add-On tours unless mentioned otherwise.",
+        "Lunch",
+        "Hotel surcharges (if applicable) during high / festive season to be paid extra per person.",
+        "Porterage at hotels, airports and seaports, tips, laundry, wines, mineral water, telephone charges, all items of personal nature and also food and drinks not forming part of the touring group’s menu. Anything not specifically mentioned in ‘What Your Tour Price Includes’ box."
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/japan-korea.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a039bb2f76dbeac98d9264",
+  "checkedOn": "2026-09-09"
+}

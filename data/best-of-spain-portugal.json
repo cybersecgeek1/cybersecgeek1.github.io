@@ -1,0 +1,95 @@
+{
+  "slug": "best-of-spain-portugal",
+  "description": "Explore Spain & Portugal in 13 days with RL Tours & Travels — from Lisbon, Porto, and Sintra’s palaces to Seville’s flamenco, Cordoba’s mosque, Valencia’s caves, Barcelona’s Gaudí wonders, and Madrid’s Royal Palace. Enjoy daily breakfast, private transfers, internal trains, and expert guidance for a perfect blend of history, art, and culture",
+  "highlights": [
+    "* Portugal: Lisbon city, Porto day trip & Douro River cruise, Sintra & Cascais, Pena Palace, Cabo da Roca.",
+    "* Seville: Royal Alcazar, Flamenco show with dinner.",
+    "* Cordoba: Walking tour & Mosque-Cathedral.",
+    "* Valencia: City tour & Caves of San José.",
+    "* Barcelona: La Sagrada Família (exterior), Columbus Monument, Girona, Figueres & Dalí Museum, Montserrat Monastery & wine tasting.",
+    "* Madrid: City center tour, Prado Museum, Royal Palace, Retiro Park."
+  ],
+  "variants": [
+    {
+      "name": "12 nights / 13 days",
+      "days": 13,
+      "nights": 12,
+      "itinerary": [
+        {
+          "title": "DAY 01: ARRIVAL IN LISBON",
+          "description": "Arrive in Lisbon, transfer to the Hotel. Check-in to the Hotel and take some rest after a long journey. Overnight stay in Lisbon."
+        },
+        {
+          "title": "DAY 02: LISBON TO PORTO DAY TRIP",
+          "description": "Enjoy a full buffet breakfast at your hotel. Embark on a private transfer from Lisbon to the picturesque city of Porto. Upon arrival, immerse yourself in the charm of Porto with a half-day tour. Discover the city's rich history and architectural wonders as you explore its captivating streets and landmarks. Later, experience the enchanting beauty of Porto from a unique perspective with a leisurely cruise along the Douro River, passing under the iconic bridges that adorn the city's skyline. Return to the hotel."
+        },
+        {
+          "title": "DAY 03: SINTRA AND CASCAIS DAY TRIP FROM LISBON",
+          "description": "Enjoy a full buffet breakfast at your hotel. See Portugal's natural and architectural wonders on a this guided tour of Sintra and Cascais from Lisbon. On this journey, experience the rich vegetation of Sintra Natural Park, the hidden trails and caves at Pena Park and the bluffs of Roca Cape. Tour the immaculate Pena National Palace and then drive along the Atlantic Coast to Cascais for a leisurely walk through town to its scenic beaches. Return to the hotel."
+        },
+        {
+          "title": "DAY 04: LISBON – SEVILLE",
+          "description": "Embark on a transfer from Lisbon to Seville through Train/Bus. Enjoy a scenic journey through picturesque landscapes. Upon arrival in Seville, delve into the rich history and stunning architecture of the Royal Alcazar, a UNESCO World Heritage site renowned for its exquisite Mudejar design and lush gardens. Immerse yourself in the enchanting ambiance of this iconic landmark, offering a glimpse into the opulent past of Andalusia's capital city."
+        },
+        {
+          "title": "DAY 05: CORDOBA DAY TRIP FROM SEVILLE",
+          "description": "Following a satisfying breakfast at the hotel, our journey continues as we depart for Cordoba. Upon arrival, immerse ourselves in the charm of this historic city with a captivating walking tour, exploring its winding streets and iconic landmarks. Our itinerary includes a visit to the breathtaking Mosque of Cordoba, a testament to the city's rich cultural and architectural heritage. In the evening, indulge in an unforgettable experience as we witness the passionate artistry of Flamenco during a mesmerizing show, accompanied by a delectable dinner in an Indian or a Local restaurant in the vibrant city of Seville."
+        },
+        {
+          "title": "DAY 06: SEVILLE – VALENCIA",
+          "description": "This morning after breakfast, we travel in a comfortable coach to Valencia, best known for its beaches. On the way we will get to see the whitewashed troglodyte dwellings lodged in the ochre-colored cliffs of the surrounding area. The evening is free for you to explore the beautiful city."
+        },
+        {
+          "title": "DAY 07: VALENCIA DAY TRIP TO CAVES OF SAN JOSE",
+          "description": "Visit the Caves of San José the convenient way, with this half-day trip from Valencia. You will discover the origins of the caves, witness their evolution throughout the years, and behold the breathtaking views of the Sierra de Espadán Natural Park. An amazing underground labyrinth where the magic of nature comes to life."
+        },
+        {
+          "title": "DAY 08: VALENCIA – BARCELONA",
+          "description": "Head north along the coast through the Levant region and stop at Peñíscola, the 'City in the Sea', to view the ancient castle of the 'Spanish Pope', built by the Knights Templar and used in the film, 'El Cid'. We continue along the Costa Dorada to Barcelona with its whimsical Gaudí architecture. On the way, see the exterior of the unfinished La Sagrada Família before paying tribute to Christopher Columbus at the monument that bears his name"
+        },
+        {
+          "title": "DAY 09: BARCELONA – GIRONA – FIGUERES – BARCELONA",
+          "description": "Embark on a captivating full-day tour of Girona and Figueres. Begin by exploring the charming city of Girona, known for its medieval architecture, winding streets, and historic landmarks. Delve into the city's rich cultural heritage as you stroll through its picturesque alleys and visit iconic sites such as the Cathedral and the Jewish Quarter. Afterwards, journey to Figueres, birthplace of the legendary artist Salvador Dalí, where you'll enjoy a sumptuous lunch at an Indian or local restaurant. Following lunch, immerse yourself in the surreal world of Dalí at the Dalí Theatre-Museum, home to a mesmerizing collection of the artist's works. Marvel at Dalí's masterpieces and eccentric creations as you explore the museum's galleries and exhibitions"
+        },
+        {
+          "title": "DAY 10: BARCELONA-MONTSERRAT-BARCELONA",
+          "description": "Embark on a memorable day tour to Montserrat, through the picturesque landscapes of Catalonia. Marvel at the majestic Montserrat mountain range and its iconic monastery perched high atop the cliffs. Following our visit, indulge in a satisfying lunch at an Indian or local restaurant (Depending on availability), savoring the flavors of the region. Later in the day, we will journey to the renowned wine region for a visit to a prestigious winery, where we will have the opportunity to partake in a delightful wine tasting experience. Immerse yourself in the rich heritage of Catalan winemaking as you sample a selection of fine wines amidst the breathtaking vineyard scenery"
+        },
+        {
+          "title": "DAY 11: TRAVEL TO MADRID BY TRAIN AND EXPLORE THE CITY CENTER",
+          "description": "After Breakfast Check out from hotel and proceed to Madrid by Train \nTravel to Madrid: Take a train from Barcelona to Madrid (approximately 3 hours). \nExplore The City of Madrid and Shopping on Your Own ▪ Visit Puerta del Sol, a bustling square and the symbolic center of Spain. Walk to Plaza Mayor, a grand square with cafes and shops. Stroll down Gran Vía, known for its theaters and shopping. \nOvernight Stay at Madrid"
+        },
+        {
+          "title": "DAY 12: ART AND ROYALTY",
+          "description": "After Breakfast Will Proceed to Madrid City Tour (Hop on Hop off bus) \nPrado Museum: One of the most important art museums in the world, housing masterpieces by Goya, Velázquez, and El Greco. Allow several hours for your visit. \nRoyal Palace: The official residence of the Spanish royal family, with opulent rooms and stunning architecture. Visit the Almudena Cathedral next door. \nRetiro Park: A large and beautiful park ideal for relaxing. Visit the Crystal Palace, an elegant glass pavilion, and take a boat ride on the park's lake. \nEvening Stroll: Walk through the park and enjoy the serene atmosphere. \nOvernight Stay at Madrid"
+        },
+        {
+          "title": "DAY 13: DEPARTURE TO INDIA",
+          "description": "After Breakfast, check-out of the hotel and transfer to Airport on a Private basis. Board your flight to India with the happy memories you have made on your Spain and Portugal Trip. We wish you a safe journey."
+        }
+      ],
+      "inclusions": [
+        "3 Night Accommodation in Lisbon",
+        "2 Night Accommodation in Seville",
+        "2 Night Accommodation in Valencia",
+        "3 Night Accommodation in Barcelona",
+        "2 Night Accommodation in Madrid",
+        "All Sightseeing as Mentioned Above on SIC Basis",
+        "All Airport/ Train Stations Transfer on Private Basis",
+        "Daily Breakfast",
+        "All Private Transfer",
+        "International Flight Tickets",
+        "Internal Trains"
+      ],
+      "exclusions": [
+        "TCS",
+        "All other expenses which is not mentioned above"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/best-of-spain-portugal.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a32dcd2f76dbeac98d97ef",
+  "checkedOn": "2026-09-09"
+}

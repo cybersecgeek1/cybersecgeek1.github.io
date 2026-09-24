@@ -1,0 +1,64 @@
+{
+  "slug": "hong-kong-macau-delights",
+  "description": "This 5N/6D Hong Kong & Macau tour blends Macau’s heritage with Hong Kong’s skyline views, Ocean Park thrills, Disneyland magic, and leisure shopping—perfect for all travelers",
+  "highlights": [
+    "Arrival at Hong Kong → Ferry Transfer to Macau → Hotel Check-in → Leisure. Macau City Tour (Ruins of St. Paul’s, A-Ma Temple, Senado Square, Fisherman’s Wharf, Golden Lotus). Ferry to Hong Kong → City Tour (Peak Tram, Madame Tussauds, Star Ferry Ride, Golden Bauhinia Square, Old Clock Tower, Symphony of Lights). Full-day Ocean Park Tour. Full-day Disneyland with transfers. Free time for shopping → Departure"
+  ],
+  "variants": [
+    {
+      "name": "5 nights / 6 days",
+      "days": 6,
+      "nights": 5,
+      "itinerary": [
+        {
+          "title": "DAY 01: ARRIVAL AT HONG KONG + TRANSFER TO MACAU",
+          "description": "Up on arrival transfer to ferry terminal and transfer to Macau, check in to hotel rest of the day is leisure. INTER CHANGE 11:30 DIRECT FERRY TO MACAO (hotel official check-in time from 3pm/after) Overnight stay at Macau."
+        },
+        {
+          "title": "DAY 02: MFM CITY TOUR",
+          "description": "After breakfast Transfer to city tour Visit, Ruin’s St. Paul’s church - The Ruins of Saint Paul's are the remnants of a 17th-century Catholic religious complex in Santo António, Macau. They include what was originally St. Paul's College and the Church of St. Paul, also known as \"Mater Dei\", a 17th-century Portuguese church dedicated to Saint Paul the Apostle and A-ma temple, Senado Square, Golden Lotus statue, Fisherman’s Wharf"
+        },
+        {
+          "title": "DAY 03: MACAU TO HONG KONG BY FERRY+ CITY TOUR",
+          "description": "After breakfast check out from hotel and transfer to ferry terminal. Pick up from ferry terminal and proceed to Hongkong City tour. (max. 5hrs) Start your tour with a ride on the Peak Tram (one-way) to Victoria Peak, where you can enjoy breathtaking views of Hong Kong's skyline. Visit Madame Tussauds and explore lifelike wax figures of celebrities and historical icons. Next, take a ride on the iconic Star Ferry, a classic way to experience the city's harbor views. Stop by Golden Bauhinia Square, a significant landmark symbolizing Hong Kong's return to China. Continue to the Old Clock Tower, a historical monument from the former Kowloon-Canton Railway. In the evening, witness the spectacular Symphony of Lights show from Victoria Harbour, illuminating the city's skyline with dazzling lights and music. Return to the hotel for an overnight stay. Overnight at Hotel, Hongkong"
+        },
+        {
+          "title": "DAY 04: OCEAN PARK DAY TRIP + ROUND WAY PVT TRSF",
+          "description": "After breakfast transfer to Ocean Park. Ocean Park is one of Hong Kong's top attractions, offering thrilling rides, exotic wildlife, and spectacular shows. The park is divided into two main sections: The Waterfront and The Summit, connected by a cable car and an outdoor escalator, providing easy access to all its attractions. Overnight at Hotel, Hongkong"
+        },
+        {
+          "title": "DAY 05: DISNEY LAND WITH TRANSFERS",
+          "description": "After breakfast transfer to Disney Land. Full day at Disney Land Overnight at Hotel, Hongkong"
+        },
+        {
+          "title": "DAY 06: DEPARTURE",
+          "description": "After breakfast check out from hotel and proceed your free day for shopping. In the evening around 4pm, get transferred to the airport. (keep the luggage in the hotel lobby)"
+        }
+      ],
+      "inclusions": [
+        "02 Nights’ Accommodation at Macau",
+        "03 Nights’ Accommodation at Hong Kong",
+        "Daily breakfast excluding day 01",
+        "Tours as mentioned in the itinerary",
+        "Ocean par and Disney world (normal entry ticket)",
+        "Transfer: Pvt Van Per Indicated Schedule",
+        "PVT TRSF service hours in between 08:00-20:00",
+        "Visa",
+        "International airfare",
+        "Travel insurance",
+        "GST"
+      ],
+      "exclusions": [
+        "Drinks, other than water on activity days",
+        "Lunch & Dinner",
+        "Personal expenses (laundry, telephone, drinks, tip...)",
+        "TCS"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/hong-kong-macau-delights.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a2e0f52f76dbeac98d961f",
+  "checkedOn": "2026-09-09"
+}

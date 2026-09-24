@@ -1,0 +1,78 @@
+{
+  "slug": "china-splendors",
+  "description": "Explore China in 6 Nights / 7 Days with RL Tours & Travels. Visit Beijing’s Great Wall, Forbidden City, Temple of Heaven, and Glass Bridge, then travel by bullet train to Shanghai to see Zhujiajiao Water Town, Yu Garden, Jade Buddha Temple, the Bund, and the Top of Shanghai Observatory. A perfect mix of history, culture, and modern wonders with flights, visa, meals, and transfers included.",
+  "highlights": [
+    "* Arrival in Beijing & hotel transfer",
+    "* Great Wall of China at Mutianyu with cable car ride",
+    "* Photo stop at Bird’s Nest (Olympic Stadium)",
+    "* Tiananmen Square visit",
+    "* Forbidden City tour",
+    "* Temple of Heaven visit",
+    "* Jade Factory experience",
+    "* Beijing Glass Bridge",
+    "* Bullet train ride to Shanghai",
+    "* Zhujiajiao Water Town boat ride",
+    "* Longhua Temple & Pagoda visit",
+    "* Top of Shanghai Observatory (118th floor)",
+    "* Yu Garden & Jade Buddha Temple tour",
+    "* Drive along the Bund & Shanghai city shopping"
+  ],
+  "variants": [
+    {
+      "name": "6 nights / 7 days",
+      "days": 7,
+      "nights": 6,
+      "itinerary": [
+        {
+          "title": "DAY 01: BEIJING",
+          "description": "Upon arrival, our representative will pick up from airport and transfer to hotel. Dinner at Indian restaurant"
+        },
+        {
+          "title": "DAY 02: BEIJING – GREAT WALL OF CHINA – BEIJING",
+          "description": "After breakfast, proceed to North of the Beijing city to see one of world’s seven wonders – The Great Wall of China – one of the largest building-construction projects ever undertaken in ancient world. We reach at Mutianyu and take an enclosed cable car ride to the hilltop. Once we reach the top we get a chance to walk on one of world’s most admired landmark. Then we drive back to the Beijing, on our way back to hotel we take a photo stop at backdrop of Beijing National Stadium – also known as Bird’s Nest is a place where the 2008 Summer Olympics were hosted. Today’s Sightseeing- The Great Wall of China, Photo stop at The Nest Dinner at Indian Restaurant"
+        },
+        {
+          "title": "DAY 03: BEIJING",
+          "description": "Today we explore Beijing City. We take a photo stop Tiananmen Square – cultural heart of Beijing. Then we visit Forbidden City – an imperial palace complex. The architecture of this walled complex adheres rigidly to the traditional Chinese geomantic practice of feng shui. Here we see, Wu Gate, the Hall of Supreme Harmony and the Imperial Garden. Later we visit, Temple of Heaven – large religious complex in the old outer city of Beijing, considered the supreme achievement of traditional Chinese architecture. Its layout symbolizes the belief that heaven is round and earth square. Today’s Sightseeing - Tiananmen Square, Forbidden City, Temple of Heaven Then we visit, Jade Factory to see demonstration of how jade is sculpted into the art and jewelry on display. In the evening, we visit the Glass bridge in Beijing"
+        },
+        {
+          "title": "DAY 04: BEIJING – SHANGHAI",
+          "description": "Today we take a bullet train ride to Shanghai – also known as the oriental Paris and global financial hub located on China’s central coast. Upon arrival, we check in hotel. Leisure day"
+        },
+        {
+          "title": "DAY 05: SHANGHAI",
+          "description": "Today we proceed to Zhujiajiao Water Town – an ancient water town also known as the Pearl Stream, best known for its traditional architecture and bridges built during Ming and Qing Dynasty. Upon arrival, we take a relaxing boat ride through the waterways and admire the charm of Venice of Shanghai. Later we proceed back to Shanghai. Upon arrival, we visit Longhua Temple and Pagoda – the oldest and largest temple of Shanghai was first built in 242 AD. The temple has several halls, the Bell Tower and the Drum Tower. Then we take a photo stop at People’s Square, backdrop of China Art Museum, Oriental Pearl Tower of Shanghai, Jin Mao Tower Followed by visit to Top of Shanghai Observatory at 118th floor of Shanghai Tower. We hop on an elevator which is currently world’s fastest to reach on deck at height of 546 meters to get a 360-degree bird’s eye view of Shanghai’s renowned buildings. Today’s Sightseeing- Zhujiajiao Water Town, Longhua Temple and Pagoda, Top of Shanghai"
+        },
+        {
+          "title": "DAY 06: SHANGHAI",
+          "description": "Then we explore Shanghai city. We visit Jade Buddha Temple – a temple built to accommodate two jade Buddha statue bought by a monk named Huigen from Burma, Yu Garden – also known as Yuyuan Garden is the most famous classical Chinese garden built by Ming dynasty. The garden has maze of many artificial mountains, green trees, dragon walls, rockeries, bridges, traditional buildings, and pavilions. Later we drive past The Bund – a waterfront area famous for its iconic buildings. Free time for shopping in Shanghai. Today’s Sightseeing- Jade Buddha Temple, Yu Garden"
+        },
+        {
+          "title": "DAY 07: SHANGHAI – DEPARTURE",
+          "description": "After breakfast check out from hotel and transfer to airport. Tour ends with R L TOURS AND TRAVELS"
+        }
+      ],
+      "inclusions": [
+        "3Night’s Accommodation in Beijing",
+        "3Night’s Accommodation in Shanghai",
+        "All airport transfers as mentioned by private airconditioned vehicle",
+        "Entrance fee",
+        "Sightseeing according to itinerary",
+        "Bullet train ticket – Beijing – Shanghai",
+        "Airfare",
+        "Breakfast, Lunch & Dinner",
+        "Visa"
+      ],
+      "exclusions": [
+        "Drinks, other than water on activity days",
+        "Personal expenses (laundry, telephone, drinks, tip...)",
+        "Travel insurance"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/china-splendors.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a2cce22f76dbeac98d9584",
+  "checkedOn": "2026-09-09"
+}

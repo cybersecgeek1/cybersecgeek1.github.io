@@ -1,0 +1,52 @@
+{
+  "slug": "sacred-maharashtra",
+  "description": "Join RL Tours and Travels for a 4-day spiritual journey – Shirdi Sai Baba darshan, Shani Shingnapur, Grishneshwar, and Trimbakeshwar Jyotirlingas with sacred sights in Nashik",
+  "highlights": [
+    "* Arrival in Shirdi – Sai Baba Samadhi Mandir, Gurusthan, Chawadi, Dwarakamai, Hanuman Mandir.",
+    "* Shani Shingnapur & Grishneshwar Jyotirlinga – Darshan and blessings at two sacred sites.",
+    "* Nashik Pilgrimage – Trimbakeshwar Jyotirlinga, Sita Gufaa, Muktidham Temple.",
+    "* Departure – Return journey after a blessed trip."
+  ],
+  "variants": [
+    {
+      "name": "3 nights / 4 days",
+      "days": 4,
+      "nights": 3,
+      "itinerary": [
+        {
+          "title": "DAY 1: Shirdi",
+          "description": "Have Breakfast, then proceed to Shirdi by Road. \nReach Shirdi, Hotel Check-in and Fresh up. \nAfter Lunch, then proceed to Special Darshan. \nDarshan Of Sai Samadhi Mandir, Gurusthan, Museum, Chawadi, Dwarakamai, Hanuman Mandir etc \nDinner and Overnight at Hotel."
+        },
+        {
+          "title": "DAY 2 – Shirdi - Shani Shingnapur - Grishneshwar (Jyotirlinga)",
+          "description": "Proceed from Shirdi and visit the temple in Shani Shingnapur. \nAfter darshan, drive to Grishneshwar (Jyotirlinga). \nDinner and Overnight at Hotel in Shirdi."
+        },
+        {
+          "title": "Day 3 - Shirdi - Nashik (Trimbakeshwar)",
+          "description": "Relish a wholesome breakfast, check out from the hotel and proceed to Nashik. \nVisit the Trimbakeshwar Temple (Jyotirlinga), Sita Gufaa, Muktidham Temple and other temples nearby. \nSpend a comfortable overnight stay in Nashik."
+        },
+        {
+          "title": "Day 4 - Departure",
+          "description": "After your morning breakfast, check out from the hotel and after departure from Nashik, have a nice journey back home."
+        }
+      ],
+      "inclusions": [
+        "Onward and Return Flight Fares",
+        "Breakfast only",
+        "Special darshan at Shirdi",
+        "Sightseeing by A/C Vehicle",
+        "Accommodation"
+      ],
+      "exclusions": [
+        "Lunch and Dinner.",
+        "Tea, snacks and mineral water",
+        "Any other expenses not mentioned under the Inclusions"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/sacred-maharashtra.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "689dc57b2f76dbeac98d9083",
+  "checkedOn": "2026-09-09"
+}

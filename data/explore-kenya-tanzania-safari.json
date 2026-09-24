@@ -1,0 +1,95 @@
+{
+  "slug": "explore-kenya-tanzania-safari",
+  "description": "Discover Africa’s wild heart on a 12-day Kenya & Tanzania Safari. Explore Maasai Mara, Serengeti, Ngorongoro, Tarangire, and Amboseli with game drives, village visits, and optional balloon safaris. Stay in premium lodges with full-board dining for an unforgettable blend of comfort and adventure",
+  "highlights": [
+    "* Nairobi – Giraffe Center & city highlights",
+    "* Maasai Mara – 3 nights with daily game drives & optional balloon safari",
+    "* Serengeti – 2 nights with sunrise & full-day safaris",
+    "* Ngorongoro Crater – Full-day safari in the “Eighth Wonder of the World”",
+    "* Tarangire – Elephant herds & baobab landscapes",
+    "* Amboseli – Game drives with Mount Kilimanjaro backdrop",
+    "* Cultural visits – Maasai village experiences"
+  ],
+  "variants": [
+    {
+      "name": "11 nights / 12 days",
+      "days": 12,
+      "nights": 11,
+      "itinerary": [
+        {
+          "title": "DAY 1: ARRIVAL NAIROBI",
+          "description": "Welcome to Kenya!!! Upon arrival in Nairobi, claim your bags and proceed towards arrival hall. Our representative will meet you and assist you with your transfer to hotel."
+        },
+        {
+          "title": "Day 2: Nairobi - Drive to Maasai Mara 3hrs",
+          "description": "After breakfast leave for Maasai Mara Game Reserve by Road. Travel through the Maasai country occasionally coming across Maasai herdsmen with their livestock living harmoniously with the wildlife. After lunch at your residence lodge another game run is planned in these vast rolling grasslands. Here we find the Old Africa of the movies, with rolling grasslands dotted by acacia trees and sweeping plains teeming with Wildlife. No matter how much you have thought about Africa, this is more than you expected."
+        },
+        {
+          "title": "Day 3 & 4:Discover Maasai Mara Game Reserve",
+          "description": "Morning and afternoon game drives or full day game drive with picnic lunch in this magnificent Park. Maasai Mara is famous for the Annual Wildebeest Migration that takes place between the months of July and October. During this time over a million wildebeests accompanied by thousands of other herbivores, migrate from Serengeti National Park to the Mara in search for greener pastures. Hundreds of lions and hyenas follow them picking on the old and weaker ones. The legendary black mane lion is only found in Maasai Mara. The cheetah hunts best in these open grasslands."
+        },
+        {
+          "title": "DAY 5: Kenya-Tanzania",
+          "description": "After breakfast, proceed to Isebania border for your journey to serengeti. Upon arrival at Isebania, our guide will greet you, and your safari journey towards the Serengeti will commence. Enjoy a game drive with a packed lunch, which you will receive from the Kenyan side. Afterward, continue your drive to Serengeti National Park, where you can marvel at the breathtaking wildlife views. Dinner and overnight"
+        },
+        {
+          "title": "DAY 6: SERENGETI",
+          "description": "You have the option to start your day with either a sunrise game drive or an optional book sunrise hot air balloon safari. Following this, enjoy breakfast and embark on a full-day game drive in the Serengeti, with the choice of a packed lunch or a hot lunch provided. Dinner and overnight accommodation"
+        },
+        {
+          "title": "Day 7: Serengeti - Ngorongoro Conservation Area",
+          "description": "After breakfast, you will embark on a game drive with a packed lunch, heading towards the Ngorongoro Conservation Area or Karatu, depending on the accommodation you choose. Optional activities include visits to Olduvai Gorge and a Masai Village. Dinner and overnight"
+        },
+        {
+          "title": "DAY 8 : Ngorongoro Crater",
+          "description": "After breakfast, you will descend into the Crater and enjoy a day game drive with a packed lunch. Dinner and overnight"
+        },
+        {
+          "title": "Day 9: Ngorongoro – Tarangire",
+          "description": "After breakfast, you will begin your journey towards Tarangire National Park for a game drive, with a packed lunch provided. Dinner and overnight"
+        },
+        {
+          "title": "Day 10: Tanzania-Kenya (Amboseli)",
+          "description": "After breakfast proceed to Namanga border with packed lunch from Tanzania, Afternoon game drive enroute to lodge Dinner and overnight in Amboseli"
+        },
+        {
+          "title": "Day 11: Amboseli",
+          "description": "After breakfast proceed for a full day game drive in the park with packed lunch. Dinner and overnight"
+        },
+        {
+          "title": "Day 12: Amboseli - Nairobi JKIA",
+          "description": "After early breakfast, proceed to Nairobi arriving at 1:00pm for your check in to JKIA"
+        }
+      ],
+      "inclusions": [
+        "1 night stay in Nairobi",
+        "3 nights stay in Maasai Mara",
+        "2 night stay in Serengeti",
+        "2 nights stay in Ngorongoro",
+        "1 night stay in Tarangire",
+        "2 nights stay in Amboseli",
+        "visit to giraffe center",
+        "Transport in a 4x4 Safari Landcruiser with open roof (non-ac) for easy game viewing and photography (2 vehicles)",
+        "Water in the vehicle while on safari for game drives",
+        "Services of an English speaking driver guide",
+        "All park entry fees",
+        "Medical emergency air evacuation excluding hospital bills",
+        "International flight tickets",
+        "Visa charges"
+      ],
+      "exclusions": [
+        "Tips & Gratuities to driver and hotel staff",
+        "Travel / medical insurance",
+        "All Items of personal nature i.e., beverages, laundry, telephone, souvenirs etc",
+        "All bank transfer fees while making payments",
+        "The Secure Gateway for all Credit card payments will charge an additional amount of 3% of the total price of the Safari package – if you choose to pay by credit card. Optional activities in Masai Mara & Serengeti Balloon safari in Masai Mara @USD 500 and Serengeti @USD 600 per adult",
+        "Gst & TCS not included"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/explore-kenya-tanzania-safari.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a06b532f76dbeac98d9388",
+  "checkedOn": "2026-09-09"
+}

@@ -1,0 +1,143 @@
+{
+  "slug": "majestic-rockies-alaskan-wonders",
+  "description": "The Canadian Rockies, Vancouver and an Alaska cruise through the Inside Passage.",
+  "highlights": [
+    "* 🚤 Inside Passage Cruise (7 nights with Glacier Bay, Juneau, Skagway, Ketchikan)",
+    "* 🚠 Banff & Jasper National Park tours with Lake Louise & Columbia Icefield Explorer Ride",
+    "* 🍷 Winery tour & tasting in Kelowna",
+    "* 🌺 Butchart Gardens in Victoria",
+    "* 🏔️ Whistler sightseeing & optional floatplane/glacier tours",
+    "* 🐋 Whale watching (optional) near Vancouver & Victoria",
+    "* 🌊 Niagara Falls excursion from Toronto",
+    "* 🗼 CN Tower & Toronto City Tour"
+  ],
+  "variants": [
+    {
+      "name": "21 nights / 22 days",
+      "days": 22,
+      "nights": 21,
+      "itinerary": [
+        {
+          "title": "DAY 1 – VANCOUVER",
+          "description": "Welcome to Vancouver! Your Tour Director is on hand late this afternoon to answer any questions."
+        },
+        {
+          "title": "DAY 2 - VANCOUVER",
+          "description": "This morning, an included city tour highlights Stanley Park, Chinatown, the harbour, beaches, and more. The rest of the day is at leisure; your Tour Director can suggest ways to further explore the city. Maybe take a water taxi to Granville Island with outdoor markets, street musicians, and waterfront cafés or, visit historic Gastown with its steam-powered clock"
+        },
+        {
+          "title": "DAY 3 – VANCOUVER – KELOWNA",
+          "description": "Our journey begins in British Columbia’s fertile valleys and continues through rich mountain forests to Okanagan Lake. Travel along the lake to the resort city of Kelowna, beautifully situated on the lake shore and surrounded by orchards and vineyards. Sample local wines on the included winery tour."
+        },
+        {
+          "title": "DAY 4 – KELOWNA – BANFF NATIONAL PARK",
+          "description": "Motor north through the Okanagan Valley, famous for its peaches and vineyards. Climb up 4,379-foot-high Rogers Pass in Glacier National Park. Take a break at the pass, perfect for photos of the rugged mountains, glaciers, and waterfalls. Enter Yoho National Park and ascend Kicking Horse Pass at 5332 feet. Reach Banff National Park, Canada’s first national park, known for its unparalleled mountain scenery nestled in the heart of the magnificent Canadian Rockies. An orientation tour highlights Banff’s unspoiled beauty."
+        },
+        {
+          "title": "DAY 5 - BANFF NATIONAL PARK",
+          "description": "Enjoy the day exploring Banff, one of Canada’s favorite year-round resorts, and home to 53 species of mammals. The most commonly seen are deer, elk, and big horn sheep. If the timing is right, you may spot black bears or grizzlies. Your Tour Director will also have suggestions for an optional helicopter ride over the Canadian Rockies."
+        },
+        {
+          "title": "DAY 6 - BANFF NATIONAL PARK – LAKE LOUISE – COLUMBIA ICEFIELD – JASPER NATIONAL PARK",
+          "description": "First, to Lake Louise, its turquoise waters a perfect natural mirror that reflects the mountains and glaciers. Precipitous gorges, snowcapped summits, and lakes of exquisite blues and greens come into view as the motorcoach continues northward into Jasper National Park. A highlight today is a stop at the Columbia Icefield to ride the Ice Explorer that travels on ice measuring 750 feet thick. This afternoon, join our optional float trip down the Athabasca River. Enjoy an orientation tour of the town of Jasper upon arrival."
+        },
+        {
+          "title": "DAY 7 - JASPER NATIONAL PARK",
+          "description": "Today, join our optional excursion to Maligne Lake and Spirit Island, and embark on a narrated cruise. The balance of the day is free to enjoy everything Jasper has to offer—from quaint shops to meandering wildlife."
+        },
+        {
+          "title": "DAY 8 - JASPER NATIONAL PARK – MOUNT ROBSON – SUN PEAKS",
+          "description": "Leave Jasper and follow the Fraser River to the base of Mount Robson, the highest mountain in the Canadian Rockies, peaking at 12,972 feet. Continue following the Yellowhead Highway south along the North Thompson River—a route pioneered by fur trappers. Overnight in the mountain resort village of Sun Peaks."
+        },
+        {
+          "title": "DAY 9 - SUN PEAKS – LILLOOET – WHISTLER",
+          "description": "Head south, following the once treacherous Cariboo Wagon Trail. Via Lillooet, “Mile 0 of the Gold Rush Route,” your motorcoach will follow the shores of Seton and Duffey Lakes with a late-afternoon arrival in Whistler."
+        },
+        {
+          "title": "DAY 10 - WHISTLER",
+          "description": "Spend the day in the alpine resort of Whistler, nestled at the base of breathtaking Blackcomb and Whistler Mountain. Enjoy free time to explore many sites of the 2010 Winter Olympics held here. You may decide to join one of the optional excursions, including a flightseeing tour by floatplane over the glaciated peaks, or a gondola ride between Whistler and Blackcomb mountains—the perfect bear-spotting vantage point"
+        },
+        {
+          "title": "DAY 11 – WHISTLER – FERRY CROSSING – VICTORIA",
+          "description": "Set sail across the Strait of Georgia, known for its Mediterranean-type climate. Afternoon sightseeing includes world-famous Butchart Gardens, and then a tour of the beautiful city of Victoria featuring Bastion Square, Thunderbird Park with its unusual collection of totem poles, and the inner harbour."
+        },
+        {
+          "title": "DAY 12 – VICTORIA",
+          "description": "A day at leisure gives you the chance to discover this splendid city, including the Royal British Columbia Museum, shopping on Government Street, or a leisurely stroll around the harbor. Perhaps join the optional wildlife and whale-watching trip cruising the beautiful waters of the San Juan and Gulf Islands, looking for whales, porpoises, seals, and eagles."
+        },
+        {
+          "title": "DAY 13 – VICTORIA – FERRY CROSSING – VANCOUVER (EMBARKATION)",
+          "description": "A scenic ferry crossing to the mainland. Upon arrival, transfer to Canada Place to board Holland America’s MS Koningsdam or MS Zaandam for an unforgettable Inside Passage cruise. Your package price includes Holland America’s ‘Have It All Premium Cruise Package."
+        },
+        {
+          "title": "DAY 14 - SCENIC CRUISING: INSIDE PASSAGE",
+          "description": "Spend the day cruising one of the world’s most spectacular waterways. Located along the coast of British Columbia, the Inside Passage is the longest sheltered inland waterway in the world. Watch the water for orcas and humpback whales."
+        },
+        {
+          "title": "DAY 15 – JUNEAU",
+          "description": "Located at the foot of grand mountain peaks on Gastineau Channel, Alaska’s capital city of Juneau has massive Mendenhall Glacier and the Juneau Icefield at its back door. Visit the rustic shops in town—or get out and kayak, raft, hike, whale watch, flightsee, or fish. There’s no end to the adventure because of the long daylight hours."
+        },
+        {
+          "title": "DAY 16 - SKAGWAY",
+          "description": "Spending one day in Skagway feels like stepping into the Gold Rush era, starting with a relaxed walk through historic downtown and visits to Klondike Gold Rush National Historical Park and Red Onion Saloon to understand its past. By late morning, take the scenic White Pass & Yukon Route Railroad, where you’ll see waterfalls, glaciers, and dramatic mountain views while learning about the stampeders’ journey. After lunch, explore the surrounding wilderness by visiting Yukon Suspension Bridge and Tormented Valley for unique landscapes or hiking part of the Chilkoot Trail for a more active experience. End the day with a peaceful harbor stroll, some shopping, and dinner with fresh seafood while enjoying the long northern sunset, perfectly blending history, nature, and relaxation in a short time."
+        },
+        {
+          "title": "DAY 17 - SCENIC CRUISING: GLACIER BAY",
+          "description": "Glacier Bay has more actively calving tidewater glaciers than anyplace else in the world. How does it feel when a colossal chunk of ice splits off a glacier and crashes into the sea? The sound is like thunder. The impact shoots water hundreds of meters into the air. You hold your breath as you capture the moment on camera, then you wait for it all to happen again"
+        },
+        {
+          "title": "DAY 18 – KETCHIKAN",
+          "description": "Alaska’s “First City” of Ketchikan is so named because it is the first major landfall for most cruisers as they enter the picturesque fjords of the Inside Passage, where the town clings to the banks of the Tongass Narrows, flanked by green forests nurtured by abundant rain. An important hub of the salmon-fishing and packing industries—visitors can try their luck on a sport-fishing excursion or simply savor the fresh seafood at one of the local restaurants. It is also one of the best spots along the Inside Passage to explore the rich cultural sights of Native Alaskan nations like the Tlingit, Haida and Tsimshian"
+        },
+        {
+          "title": "DAY 19 - SCENIC CRUISING: INSIDE PASSAGE",
+          "description": "Arguably one of the greatest cruising routes in the world, the Inside Passage stretches through stunning landscapes, from Misty Fjords National Monument to famed Glacier Bay National Park & Preserve. Sailing the Inside Passage offers opportunities to spot some of Alaska’s most iconic wildlife, with humpback whales and orca plying the bountiful waters alongside the ships, bald eagles soaring overhead and brown bears lumbering on the shoreline."
+        },
+        {
+          "title": "DAY 20 - VANCOUVER (DISEMBARKATION)- FLY TO TORONTO",
+          "description": "Your vacation ends this morning. Please schedule homebound flights after noon. On arrival in Toronto, you will be transferred to your downtown hotel. After checking in with your tour director, the remainder at your leisure to explore the streets of this dynamic city. Discover Toronto’s colorful neighborhoods, take a ride to the top of the CN Tower, experience the lively theatre district and indulge in one of the numerous restaurants"
+        },
+        {
+          "title": "DAY 21 -TORONTO - NIAGARA FALLS TORONTO",
+          "description": "This morning, meet your group at breakfast before setting out to discover the many identities of the Canada’s most cosmopolitan city. After seeing the provincial parliament buildings, the waterfront, the imposing CN Tower and lively Chinatown, we leave the city and head for the Niagara Peninsula. We pass through outlying communities and towns along the shores of Lake Ontario en route to Niagara Falls. Time is allocated to admire the falls and take part in some of Niagara Falls numerous activities"
+        },
+        {
+          "title": "DAY 22 -TORONTO - INDIA",
+          "description": "Enjoy the final meal on the cruise and disembark as soon as you reach Vancouver. Our representative receives you at the port, and escort you back to Vancouver international Airport. Arrival at airport, aboard the flight back home with beautiful memories."
+        }
+      ],
+      "inclusions": [
+        "Incredible sightseeing including Toronto's famous landmarks, witness the beauty and power of the Niagara Falls, discover Quebec's French-speaking cities, Banff National Parks snow capped peaks, sparkling glaciers and emerald green lakes, and explore the cosmopolitan cities of Vancouver and Calgary",
+        "Included flight from Toronto to Calgary",
+        "21 nights accommodation in central 3 star accommodation",
+        "7 nights cruising the Inside Passage and Alaska (operator and gratuities to be confirmed)",
+        "Breakfast daily, 6 lunches and 7 dinners",
+        "English speaking Tour Director throughout Canada",
+        "Airport transfers included on the first day of tour",
+        "Dedicated transportation as outlined in the itinerary",
+        "All entrance fees and activities mentioned in the itinerary",
+        "Visa",
+        "GST",
+        "TCS"
+      ],
+      "exclusions": [
+        "Entrance Fees for any other Activities",
+        "Any expenses not mentioned under the inclusions",
+        "Optional & Add-On tours unless mentioned otherwise",
+        "Porterage at hotels, airports and seaports, tips, laundry, wines, mineral water, telephone charges, all items of personal nature and also food and drinks not forming part of the touring group’s menu",
+        "Anything not specifically mentioned in ‘What Your Tour Price Includes’ box.",
+        "Any change in ROE of Canadian Dollars",
+        "Personal expenses",
+        "Optional activities",
+        "Anything not mentioned in the itinerary",
+        "Travel insurance (highly recommended)",
+        "Tipping/Gratuities"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/majestic-rockies-alaskan-wonders.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a05a5f2f76dbeac98d9350",
+  "checkedOn": "2026-09-09"
+}

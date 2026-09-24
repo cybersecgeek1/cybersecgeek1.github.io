@@ -1,0 +1,69 @@
+{
+  "slug": "best-of-assam-meghalaya",
+  "description": "Discover the magic of Northeast India with our 7-day Assam & Meghalaya tour. From Kaziranga’s wild beauty to Cherrapunji’s living root bridges, explore scenic landscapes, rich cultures, and serene villages — all with expert guides and comfortable stays by R L Tours and Travels.",
+  "highlights": [
+    "Activities"
+  ],
+  "variants": [
+    {
+      "name": "6 nights / 7 days",
+      "days": 7,
+      "nights": 6,
+      "itinerary": [
+        {
+          "title": "DAY 01 | GUWAHATI TO KAZIRANGA",
+          "description": "Meet & greet on arrival at Guwahati Airport / Railway Station & transfer to Kaziranga National Park - is a national park in the Golaghat and Nagaon districts of the state of Assam, India.On arrival check in to the hotel. Rest of the day is free at leisure. Overnight stay at Kaziranga."
+        },
+        {
+          "title": "DAY 02 | KAZIRANGA NATIONAL PARK",
+          "description": "After an early wake up, you will be taken to the riding point in the Central Range (Kohora) for an Elephant Ride. After the ride return back to the Resort. After lunch, Evening drive to the Central Range of the park for a jeep safari."
+        },
+        {
+          "title": "DAY 03 | KAZIRANGA - SHILLONG",
+          "description": "After breakfast drive to Shillong. Evening at leisure. Spend overnight at hotel in Shillong."
+        },
+        {
+          "title": "eakfast drive to Shillong. Evening at leisure. Spend overnight at hotel in Shillong. DAY 04 | SHILLONG – CHERRAPUNJEE – SHILLONG (60 KMS / 2 HRS-ONE WAY)",
+          "description": "After an early breakfast proceed to Cherrapunjee (56 km), the wettest place on earth. Enjoy a pleasant drive to see the roaring waterfalls leaping into deep gorges, including the famed Nohsngithiang falls. The lovely town is also famous for its limestone caves and orange honey. Watch the Dein-Thlen Falls, Noh-Khalikai Falls, Noh-Sngithiang Falls and also drive to the Mawsmai Cave, Thangkharang Park and the Living root Bridge. Return to Shillong. En route visit the Shillong Peak. Overnight at Shillong"
+        },
+        {
+          "title": "DAY 05 | SHILLONG - MAWLYNNONG - SHILLONG",
+          "description": "Early in the morning you may drive to Mawlynnong (90 kms from Shillong), the cleanest village in Asia. Return to Shillong. Visit the Tree House, Living Root Bridge, Sky View Point, Balancing rock.In the evening return to Shillong. Overnight at Shillong."
+        },
+        {
+          "title": "DAY 06 | SHILLONG LOCAL SIGHTSEEING",
+          "description": "After breakfast proceed for full day local sightseeing places covering Elephant Falls, Shillong Peak, Lady Hydari Park, Laitumkhrah Cathedral, Wards Lake, Golf Course, State Museum. Overnight stay at Shillong."
+        },
+        {
+          "title": "DAY 07 | SHILLONG TO GUWAHATI + AIRPORT DEPARTURE",
+          "description": "After breakfast check out from the hotel get transfer to Guwahati Airport for onward journey."
+        }
+      ],
+      "inclusions": [
+        "All Accommodation as mentioned above",
+        "Breakfast & Dinner",
+        "Air Fare",
+        "Transportation",
+        "One trip of Elephant Ride in Kaziranga",
+        "One round of Jeep safari in Kaziranga using jeep",
+        "Forest entry charges"
+      ],
+      "exclusions": [
+        "Lunch",
+        "Tea, snacks and mineral water",
+        "Travel Insurances",
+        "Any upgradation cost",
+        "Any specific service apart from mentioned above",
+        "Any additional activities apart from mentioned above",
+        "Sightseeing entry charges",
+        "Guide services",
+        "Other expenses of personal nature"
+      ]
+    }
+  ],
+  "itineraryFile": null,
+  "itineraryFormat": null,
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "689d920f2f76dbeac98d8e67",
+  "checkedOn": "2026-09-09"
+}

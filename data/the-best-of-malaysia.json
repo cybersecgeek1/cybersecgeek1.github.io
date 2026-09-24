@@ -1,0 +1,76 @@
+{
+  "slug": "the-best-of-malaysia",
+  "description": "A 6-day Malaysian getaway – Langkawi’s beaches, Sky Bridge & mangroves, Genting Highlands, Batu Caves, Kuala Lumpur city highlights, and Sunway Lagoon adventures.",
+  "highlights": [
+    "* Oriental Village Tour – Skybridge, Sky Cab & 3D Art Museum",
+    "* Mangrove Tour in Langkawi",
+    "* Genting Highlands with cable car ride & Batu Caves visit",
+    "* Putrajaya Stopover",
+    "* Kuala Lumpur City Tour – Twin Towers & shopping",
+    "* Sunway Lagoon Theme Park (6 parks access)",
+    "* Free time for shopping & leisure"
+  ],
+  "variants": [
+    {
+      "name": "6 nights / 7 days",
+      "days": 7,
+      "nights": 6,
+      "itinerary": [
+        {
+          "title": "DAY 01: BANGALORE – KUALA LUMPUR – LANGKAWI",
+          "description": "Arrive at Kuala Lumpur International Airport and take a domestic flight to Langkawi. Transfer to the hotel in Langkawi. Free day at leisure"
+        },
+        {
+          "title": "DAY 02: LANGKAWI – ORIENTAL VILLAGE TOUR",
+          "description": "Half-Day Oriental Village Tour, including Skybridge, Sky Cab, Sky Rex, 3D Art Museum, Sky Dome, and SkyGlide. Lunch and dinner at an Indian restaurant. Overnight stay at the hotel in Langkawi."
+        },
+        {
+          "title": "DAY 03: LANGKAWI – MANGROVE TOUR – GENTING HIGHLANDS",
+          "description": "Mangrove Tour (sharing basis). Transfer to Langkawi Airport for your domestic flight to Kuala Lumpur. Transfer to Genting Highlands. Lunch and dinner at an Indian restaurant. Overnight stay at the hotel in Genting Highlands."
+        },
+        {
+          "title": "DAY 04: GENTING HIGHLANDS – KUALA LUMPUR",
+          "description": "Genting Highlands Tour with two-way cable car ride and a photo stop at Batu Caves (30 mins). Transfer to Kuala Lumpur with a photo stop at Putrajaya (30 mins). Lunch and dinner at an Indian restaurant. Overnight stay at the hotel in Kuala Lumpur"
+        },
+        {
+          "title": "DAY 05: KUALA LUMPUR CITY TOUR",
+          "description": "Half-Day Kuala Lumpur City Tour, including Twin Tower Skybridge (subject to availability). Lunch and dinner at an Indian restaurant. Free time for shopping. Overnight stay at the hotel in Kuala Lumpur."
+        },
+        {
+          "title": "DAY 06: KUALA LUMPUR – SUNWAY LAGOON TOUR",
+          "description": "Full-day Sunway Lagoon Tour with 6 park entrance (closed on Tuesdays). Lunch and dinner at an Indian restaurant. Overnight stay at the hotel in Kuala Lumpur."
+        },
+        {
+          "title": "DAY 07: DEPARTURE TO BANGALORE",
+          "description": "Free time for shopping or leisure. Transfer to Kuala Lumpur Airport for your flight back to Bangalore. Overnight stay at the hotel in Kuala Lumpur."
+        }
+      ],
+      "inclusions": [
+        "01 night accommodation @ Genting Highlands",
+        "02 nights accommodation @ Langkawi",
+        "02 nights accommodation @ Kuala Lumpur",
+        "All the tours mentioned in Itinerary",
+        "All meals mentioned in Itinerary",
+        "All Transfer from Airport and to hotel and vice versa",
+        "All Transfers and Tours on Private Basis – A/C Coach ( 25 - 30 Seater) with English Speaking Tour Guide",
+        "TRAVEL INSURANCE",
+        "GST"
+      ],
+      "exclusions": [
+        "Tour guide tips & Driver Tips",
+        "Meals and Beverages if not stated",
+        "Room Service in Hotel",
+        "Items of personal nature not stated",
+        "Early Check-in / Late Check-out",
+        "Tourism Tax RM 10 p/r/n & Heritage RM 3 p/r/n",
+        "Optional tours/services.",
+        "Visa (subject to availability)"
+      ]
+    }
+  ],
+  "itineraryFile": "/itineraries/the-best-of-malaysia.pdf",
+  "itineraryFormat": "PDF",
+  "sourceUrl": "https://api.rltourism.com/api/customer/home/topPackages",
+  "sourceId": "68a81a2f2f76dbeac98d99eb",
+  "checkedOn": "2026-09-09"
+}
